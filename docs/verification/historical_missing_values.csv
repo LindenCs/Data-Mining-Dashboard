@@ -1,0 +1,10 @@
+column,indicator,rows,missing_count,missing_pct,observed_count,observed_min,observed_median,observed_max
+gdp_growth_pct,Current-year real GDP growth (outcome),11250,0,0.0,11250,-64.0471069734517,3.74740799865286,149.972963487965
+growth_lag1_pct,Real GDP growth in year t-1 (annual %),11250,119,1.0577777777777777,11131,-64.0471069734517,3.76564827114278,149.972963487965
+inflation_lag1_pct,Consumer-price inflation in year t-1 (annual %),11250,2471,21.964444444444446,8779,-17.6404240920371,4.8394034987095,65374.0820842087
+credit_lag1_pct_gdp,Domestic credit to private sector in year t-1 (% of GDP),11250,3794,33.724444444444444,7456,0.00772579694202912,27.51653202794615,7600.64128254645
+unemployment_lag1_pct,Unemployment rate in year t-1 (% of labor force),11250,5097,45.306666666666665,6153,0.1,6.312,38.8
+exports_lag1_pct_gdp,Exports of goods and services in year t-1 (% of GDP),11250,2488,22.115555555555556,8762,0.0,29.1685727311712,433.836003770028
+real_interest_lag1_pct,Real interest rate in year t-1 (%),11250,6553,58.248888888888885,4697,-97.693477115506,5.45528455877529,628.319666268084
+log_gdp_per_capita_lag1,Natural log of GDP per capita in year t-1,11250,21,0.18666666666666668,11229,2.468099531471619,7.718174253425547,12.570721210492113
+population_growth_lag1_pct,Population growth in year t-1 (annual %),11250,53,0.47111111111111115,11197,-24.0206,1.6768,24.2348

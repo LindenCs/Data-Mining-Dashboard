@@ -1,0 +1,13 @@
+test_dashboard_starts_empty_and_gates_uploads_and_validation (test_kdd_workflow.DashboardEndToEndTests.test_dashboard_starts_empty_and_gates_uploads_and_validation) ... 2026-12-28 13:48:43.510 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_dashboard_success_replacement_and_failure_clear_stale_state (test_kdd_workflow.DashboardEndToEndTests.test_dashboard_success_replacement_and_failure_clear_stale_state) ... 2026-12-28 13:48:48.106 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_degenerate_valid_file_fails_without_partial_results_or_database_records (test_kdd_workflow.EngineAndReferenceTests.test_degenerate_valid_file_fails_without_partial_results_or_database_records) ... ok
+test_engine_reproduces_verified_results_and_persists_isolated_artifacts (test_kdd_workflow.EngineAndReferenceTests.test_engine_reproduces_verified_results_and_persists_isolated_artifacts) ... ok
+test_reference_hashes_are_documented_and_models_reload (test_kdd_workflow.EngineAndReferenceTests.test_reference_hashes_are_documented_and_models_reload) ... ok
+test_validation_rejects_bad_and_partial_sets_and_accepts_renamed_content (test_kdd_workflow.EngineAndReferenceTests.test_validation_rejects_bad_and_partial_sets_and_accepts_renamed_content) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 29.593s
+
+OK

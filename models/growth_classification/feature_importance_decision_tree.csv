@@ -1,0 +1,17 @@
+model,feature,base_feature,feature_kind,importance,rank,explanation
+decision_tree,growth_lag1_pct,growth_lag1_pct,economic_feature,0.805768615388257,1,Previous-year real GDP growth: captures growth persistence and business-cycle momentum.
+decision_tree,missingindicator_inflation_lag1_pct,inflation_lag1_pct,missingness_indicator,0.09954351560996351,2,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,population_growth_lag1_pct,population_growth_lag1_pct,economic_feature,0.051530468587944155,3,Previous-year population growth: captures demographic pressure and domestic demand growth.
+decision_tree,exports_lag1_pct_gdp,exports_lag1_pct_gdp,economic_feature,0.025854080637959645,4,Previous-year exports (% GDP): captures trade openness and external-demand exposure.
+decision_tree,inflation_lag1_pct,inflation_lag1_pct,economic_feature,0.01730331977587582,5,Previous-year consumer-price inflation: captures prior macroeconomic instability and price pressure.
+decision_tree,credit_lag1_pct_gdp,credit_lag1_pct_gdp,economic_feature,0.0,6,Previous-year domestic credit to the private sector (% GDP): captures financial depth and credit conditions.
+decision_tree,unemployment_lag1_pct,unemployment_lag1_pct,economic_feature,0.0,7,Previous-year unemployment: captures labor-market slack and demand conditions.
+decision_tree,real_interest_lag1_pct,real_interest_lag1_pct,economic_feature,0.0,8,Previous-year real interest rate: captures monetary and financing conditions.
+decision_tree,log_gdp_per_capita_lag1,log_gdp_per_capita_lag1,economic_feature,0.0,9,Log previous-year GDP per capita: captures income and development level.
+decision_tree,missingindicator_growth_lag1_pct,growth_lag1_pct,missingness_indicator,0.0,10,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_credit_lag1_pct_gdp,credit_lag1_pct_gdp,missingness_indicator,0.0,11,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_unemployment_lag1_pct,unemployment_lag1_pct,missingness_indicator,0.0,12,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_exports_lag1_pct_gdp,exports_lag1_pct_gdp,missingness_indicator,0.0,13,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_real_interest_lag1_pct,real_interest_lag1_pct,missingness_indicator,0.0,14,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_log_gdp_per_capita_lag1,log_gdp_per_capita_lag1,missingness_indicator,0.0,15,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.
+decision_tree,missingindicator_population_growth_lag1_pct,population_growth_lag1_pct,missingness_indicator,0.0,16,Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns.

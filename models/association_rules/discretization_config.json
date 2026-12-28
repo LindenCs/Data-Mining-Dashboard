@@ -1,0 +1,393 @@
+{
+  "prepared_at_utc": "2026-12-27T23:37:14.500528+00:00",
+  "random_seed": 42,
+  "source_dataset": {
+    "path": "data\\processed\\ml\\economic_growth_ml_dataset_raw.csv",
+    "description": "Prepared raw country-year economic dataset (actual lagged values; not scaled or imputed)",
+    "raw_rows": 11250,
+    "raw_countries": 214,
+    "raw_year_min": 1961,
+    "raw_year_max": 2025,
+    "raw_duplicate_country_year_rows": 0
+  },
+  "country_aggregate_verification": {
+    "metadata_path": "data\\raw\\ml_training\\wb_official\\gdp_growth\\Metadata_Country_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_10984.csv",
+    "individual_countries_in_metadata": 217,
+    "aggregate_entities_in_metadata": 48,
+    "raw_country_codes_not_in_individual_metadata": [],
+    "raw_aggregate_codes_present": [],
+    "all_retained_entities_are_individual_countries": true
+  },
+  "missing_value_handling": {
+    "strategy": "complete-case deletion across the five selected lagged indicators and the non-missing current-year GDP growth outcome",
+    "imputation_applied": false,
+    "missing_encoded_as_economic_category": false,
+    "explanation": "Missing values are not treated as Low, Medium, or High. Rows missing any selected lagged indicator are excluded before discretization; no imputed or synthetic values are used.",
+    "analysis_rows": 4037,
+    "excluded_rows": 7213,
+    "excluded_pct": 64.11555555555556,
+    "excluded_reason_counts": {
+      "missing_at_least_one_selected_lagged_indicator": 7213,
+      "missing_outcome": 0
+    },
+    "missing_by_indicator_raw": {
+      "Outcome: GDP_Growth_Outcome": {
+        "column": "gdp_growth_pct",
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "Prior_GDP_Growth": {
+        "column": "growth_lag1_pct",
+        "missing_count": 119,
+        "missing_pct": 1.0577777777777777
+      },
+      "Inflation": {
+        "column": "inflation_lag1_pct",
+        "missing_count": 2471,
+        "missing_pct": 21.964444444444446
+      },
+      "Private_Credit": {
+        "column": "credit_lag1_pct_gdp",
+        "missing_count": 3794,
+        "missing_pct": 33.724444444444444
+      },
+      "Unemployment": {
+        "column": "unemployment_lag1_pct",
+        "missing_count": 5097,
+        "missing_pct": 45.306666666666665
+      },
+      "Exports": {
+        "column": "exports_lag1_pct_gdp",
+        "missing_count": 2488,
+        "missing_pct": 22.115555555555556
+      }
+    }
+  },
+  "analysis_population": {
+    "rows": 4037,
+    "countries": 165,
+    "year_min": 1992,
+    "year_max": 2025,
+    "duplicate_country_year_rows": 0,
+    "rows_by_decade": {
+      "1990": 626,
+      "2000": 1126,
+      "2010": 1462,
+      "2020": 823
+    },
+    "outcome_counts": {
+      "Negative/Zero": 558,
+      "Low Positive": 1740,
+      "High Positive": 1739
+    }
+  },
+  "selected_indicators": [
+    {
+      "item_group": "Prior_GDP_Growth",
+      "source_column": "growth_lag1_pct",
+      "definition": "Real GDP growth in year t-1 (annual %)",
+      "source": "Official WDI NY.GDP.MKTP.KD.ZG via prepared raw ML dataset",
+      "timing": "lagged year t-1 antecedent",
+      "categories": [
+        "Negative/Zero",
+        "Low Positive",
+        "High Positive"
+      ]
+    },
+    {
+      "item_group": "Inflation",
+      "source_column": "inflation_lag1_pct",
+      "definition": "Consumer-price inflation in year t-1 (annual %)",
+      "source": "Official WDI FP.CPI.TOTL.ZG via prepared raw ML dataset",
+      "timing": "lagged year t-1 antecedent",
+      "categories": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "item_group": "Private_Credit",
+      "source_column": "credit_lag1_pct_gdp",
+      "definition": "Domestic credit to private sector in year t-1 (% of GDP)",
+      "source": "Official WDI FS.AST.PRVT.GD.ZS via prepared raw ML dataset",
+      "timing": "lagged year t-1 antecedent",
+      "categories": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "item_group": "Unemployment",
+      "source_column": "unemployment_lag1_pct",
+      "definition": "Unemployment in year t-1 (% of labor force)",
+      "source": "Supplied WDI master parquet via prepared raw ML dataset",
+      "timing": "lagged year t-1 antecedent",
+      "categories": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    {
+      "item_group": "Exports",
+      "source_column": "exports_lag1_pct_gdp",
+      "definition": "Exports of goods and services in year t-1 (% of GDP)",
+      "source": "Supplied WDI master parquet via prepared raw ML dataset",
+      "timing": "lagged year t-1 antecedent",
+      "categories": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    }
+  ],
+  "outcome_definition": {
+    "item_group": "GDP_Growth_Outcome",
+    "source_column": "gdp_growth_pct",
+    "definition": "Real GDP growth in prediction year t (annual %); used only as the outcome item, never as an antecedent",
+    "categories": [
+      "Negative/Zero",
+      "Low Positive",
+      "High Positive"
+    ],
+    "negative_zero_rule": "GDP growth <= 0",
+    "positive_split_rule": "Positive growth split at the median of positive growth values in the complete-case analysis dataset"
+  },
+  "discretization": {
+    "method": "Fixed economic zero boundary for GDP growth categories; observed-value tertiles (33.3rd and 66.7th percentiles) for inflation, private-sector credit, unemployment, and exports.",
+    "threshold_fit_dataset": "4,037 complete-case country-year observations (1992\u20132025)",
+    "quantile_interpolation": "linear",
+    "boundary_rule": "Values <= lower threshold are Low; values > lower and <= upper threshold are Medium; values > upper threshold are High. For GDP growth, <= 0 is Negative/Zero, positive values <= positive median are Low Positive, and values above the positive median are High Positive.",
+    "tie_handling": "Boundary comparisons use <=, so values exactly equal to a threshold are assigned to the lower category. Observed values equal to thresholds are reported per indicator. If lower and upper tertile thresholds ever coincide, the Medium category would be empty; no selected indicator produced degenerate thresholds here.",
+    "insufficient_observations_handling": "Rows with any missing selected lagged indicator are excluded before thresholds are computed; no imputation. Thresholds are computed only when the complete-case sample is non-empty and each category is verified non-empty.",
+    "thresholds": {
+      "GDP_Growth_Outcome": {
+        "column": "gdp_growth_pct",
+        "definition": "Current-year real GDP growth (annual %), the outcome item",
+        "kind": "zero_boundary_plus_positive_median",
+        "negative_zero_max": 0.0,
+        "low_positive_max": 4.14356194013767,
+        "high_positive_min_exclusive": 4.14356194013767,
+        "positive_median_reference": 4.14356194013767,
+        "categories": [
+          "Negative/Zero",
+          "Low Positive",
+          "High Positive"
+        ],
+        "category_counts": {
+          "Negative/Zero": 558,
+          "Low Positive": 1740,
+          "High Positive": 1739
+        },
+        "category_pct": {
+          "Negative/Zero": 13.82214515729502,
+          "Low Positive": 43.10131285608125,
+          "High Positive": 43.07654198662373
+        }
+      },
+      "Prior_GDP_Growth": {
+        "column": "growth_lag1_pct",
+        "definition": "Real GDP growth in year t-1 (annual %)",
+        "kind": "zero_boundary_plus_positive_median",
+        "negative_zero_max": 0.0,
+        "low_positive_max": 4.17958419343711,
+        "high_positive_min_exclusive": 4.17958419343711,
+        "positive_median_reference": 4.17958419343711,
+        "categories": [
+          "Negative/Zero",
+          "Low Positive",
+          "High Positive"
+        ],
+        "category_counts": {
+          "Negative/Zero": 568,
+          "Low Positive": 1735,
+          "High Positive": 1734
+        },
+        "category_pct": {
+          "Negative/Zero": 14.069853851870201,
+          "Low Positive": 42.97745850879366,
+          "High Positive": 42.95268763933614
+        }
+      },
+      "Inflation": {
+        "column": "inflation_lag1_pct",
+        "definition": "Consumer-price inflation in year t-1 (annual %)",
+        "kind": "observed_value_tertiles",
+        "low_max_inclusive": 2.3197081766563596,
+        "medium_max_inclusive": 5.8255925948163,
+        "high_min_exclusive": 5.8255925948163,
+        "lower_quantile": 0.3333333333333333,
+        "upper_quantile": 0.6666666666666666,
+        "quantile_interpolation": "linear",
+        "degenerate_thresholds": false,
+        "values_equal_to_low_threshold": 0,
+        "values_equal_to_medium_threshold": 0,
+        "categories": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "category_counts": {
+          "Low": 1346,
+          "Medium": 1345,
+          "High": 1346
+        },
+        "category_pct": {
+          "Low": 33.34159028981917,
+          "Medium": 33.316819420361654,
+          "High": 33.34159028981917
+        }
+      },
+      "Private_Credit": {
+        "column": "credit_lag1_pct_gdp",
+        "definition": "Domestic credit to private sector in year t-1 (% of GDP)",
+        "kind": "observed_value_tertiles",
+        "low_max_inclusive": 23.5451499680575,
+        "medium_max_inclusive": 56.62375953639557,
+        "high_min_exclusive": 56.62375953639557,
+        "lower_quantile": 0.3333333333333333,
+        "upper_quantile": 0.6666666666666666,
+        "quantile_interpolation": "linear",
+        "degenerate_thresholds": false,
+        "values_equal_to_low_threshold": 0,
+        "values_equal_to_medium_threshold": 0,
+        "categories": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "category_counts": {
+          "Low": 1346,
+          "Medium": 1345,
+          "High": 1346
+        },
+        "category_pct": {
+          "Low": 33.34159028981917,
+          "Medium": 33.316819420361654,
+          "High": 33.34159028981917
+        }
+      },
+      "Unemployment": {
+        "column": "unemployment_lag1_pct",
+        "definition": "Unemployment in year t-1 (% of labor force)",
+        "kind": "observed_value_tertiles",
+        "low_max_inclusive": 4.194,
+        "medium_max_inclusive": 8.193666666666667,
+        "high_min_exclusive": 8.193666666666667,
+        "lower_quantile": 0.3333333333333333,
+        "upper_quantile": 0.6666666666666666,
+        "quantile_interpolation": "linear",
+        "degenerate_thresholds": false,
+        "values_equal_to_low_threshold": 0,
+        "values_equal_to_medium_threshold": 0,
+        "categories": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "category_counts": {
+          "Low": 1346,
+          "Medium": 1345,
+          "High": 1346
+        },
+        "category_pct": {
+          "Low": 33.34159028981917,
+          "Medium": 33.316819420361654,
+          "High": 33.34159028981917
+        }
+      },
+      "Exports": {
+        "column": "exports_lag1_pct_gdp",
+        "definition": "Exports of goods and services in year t-1 (% of GDP)",
+        "kind": "observed_value_tertiles",
+        "low_max_inclusive": 25.182727973295798,
+        "medium_max_inclusive": 42.8288992281225,
+        "high_min_exclusive": 42.8288992281225,
+        "lower_quantile": 0.3333333333333333,
+        "upper_quantile": 0.6666666666666666,
+        "quantile_interpolation": "linear",
+        "degenerate_thresholds": false,
+        "values_equal_to_low_threshold": 0,
+        "values_equal_to_medium_threshold": 0,
+        "categories": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "category_counts": {
+          "Low": 1346,
+          "Medium": 1345,
+          "High": 1346
+        },
+        "category_pct": {
+          "Low": 33.34159028981917,
+          "Medium": 33.316819420361654,
+          "High": 33.34159028981917
+        }
+      }
+    },
+    "item_schema": {
+      "item_groups": [
+        "GDP_Growth_Outcome",
+        "Prior_GDP_Growth",
+        "Inflation",
+        "Private_Credit",
+        "Unemployment",
+        "Exports"
+      ],
+      "outcome_items": [
+        "GDP_Growth_Outcome=Negative/Zero",
+        "GDP_Growth_Outcome=Low Positive",
+        "GDP_Growth_Outcome=High Positive"
+      ],
+      "antecedent_item_groups": [
+        "Prior_GDP_Growth",
+        "Inflation",
+        "Private_Credit",
+        "Unemployment",
+        "Exports"
+      ],
+      "total_items": 18,
+      "items_per_transaction": 6,
+      "items": [
+        "GDP_Growth_Outcome=Negative/Zero",
+        "GDP_Growth_Outcome=Low Positive",
+        "GDP_Growth_Outcome=High Positive",
+        "Prior_GDP_Growth=Negative/Zero",
+        "Prior_GDP_Growth=Low Positive",
+        "Prior_GDP_Growth=High Positive",
+        "Inflation=Low",
+        "Inflation=Medium",
+        "Inflation=High",
+        "Private_Credit=Low",
+        "Private_Credit=Medium",
+        "Private_Credit=High",
+        "Unemployment=Low",
+        "Unemployment=Medium",
+        "Unemployment=High",
+        "Exports=Low",
+        "Exports=Medium",
+        "Exports=High"
+      ]
+    }
+  },
+  "one_hot": {
+    "method": "mlxtend.preprocessing.TransactionEncoder",
+    "rows": 4037,
+    "columns": 18,
+    "row_sum_min": 6,
+    "row_sum_max": 6,
+    "row_sum_expected": 6,
+    "missing_cells": 0,
+    "outcome_item_count_per_row": 1
+  },
+  "artifacts": {
+    "transactions_csv": "models\\association_rules\\association_transactions.csv",
+    "one_hot_csv": "models\\association_rules\\transactions_one_hot.csv",
+    "missingness_audit_csv": "models\\association_rules\\missingness_audit.csv",
+    "discretization_config_json": "models\\association_rules\\discretization_config.json",
+    "preparation_summary_json": "models\\association_rules\\data_preparation_summary.json"
+  }
+}

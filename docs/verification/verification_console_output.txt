@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "checks": {
+    "saved_models_reloaded": true,
+    "saved_models_reused_without_retraining": true,
+    "apriori_executed_on_uploaded_data": true,
+    "classification_reproduced": true,
+    "association_reproduced": true,
+    "data_quality_reproduced": true,
+    "lag_cross_checks_passed": true,
+    "integrated_rows": 14328,
+    "warehouse_fact_rows": 14328,
+    "mart_fact_rows": 14328,
+    "database_integrity": true,
+    "interpretation_dynamic": true,
+    "zero_python_warnings": true,
+    "reference_artifacts_unchanged": true,
+    "reference_hashes_match_documentation": true
+  }
+}

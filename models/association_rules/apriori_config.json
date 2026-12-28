@@ -1,0 +1,64 @@
+{
+  "created_at_utc": "2026-12-27T23:47:44.461040+00:00",
+  "random_seed": 42,
+  "library": {
+    "mlxtend": "0.25.0"
+  },
+  "algorithm": "apriori",
+  "association_rule_metric": "confidence",
+  "min_support": 0.015,
+  "min_confidence": 0.3,
+  "min_lift": 1.2,
+  "min_support_observations": 61,
+  "max_len": null,
+  "frequent_itemset_output_columns": [
+    "itemsets",
+    "itemset_length",
+    "support",
+    "n_observations"
+  ],
+  "rule_filtering": {
+    "consequent_must_be_single_growth_outcome_item": true,
+    "outcome_item_must_not_appear_in_antecedent": true,
+    "current_year_gdp_growth_must_not_be_antecedent": true,
+    "min_lift_after_generation": 1.2,
+    "ranking_order": "lift desc, confidence desc, support desc, antecedent_length asc, antecedents asc, consequents asc"
+  },
+  "metric_definitions": {
+    "support": "P(antecedent and consequent) = matching transactions / total transactions",
+    "confidence": "P(consequent | antecedent) = matching transactions / antecedent-matching transactions",
+    "lift": "confidence / P(consequent); lift > 1 means positive association relative to the outcome base rate",
+    "n_observations": "number of transactions containing all antecedent and consequent items"
+  },
+  "threshold_rationale": {
+    "min_support": "1.5% = 61 observations in the 4,037-row complete-case analysis dataset; chosen to keep sufficiently supported patterns while allowing rare negative-growth combinations to appear.",
+    "min_confidence": "30% global confidence floor; because Negative/Zero Growth has only a 13.82% base rate, 30% confidence still implies lift above 2.17 for that outcome. Lift >= 1.20 removes weak positive-class rules.",
+    "min_lift": "1.20 removes rules whose confidence is only marginally above the outcome base rate."
+  },
+  "target_definition": {
+    "outcome_item_group": "GDP_Growth_Outcome",
+    "outcome_items": [
+      "GDP_Growth_Outcome=Negative/Zero",
+      "GDP_Growth_Outcome=Low Positive",
+      "GDP_Growth_Outcome=High Positive"
+    ],
+    "antecedent_groups": [
+      "Prior_GDP_Growth",
+      "Inflation",
+      "Private_Credit",
+      "Unemployment",
+      "Exports"
+    ],
+    "timing": "All antecedent items are lagged year t-1 values; the outcome item is current-year t real GDP growth category."
+  },
+  "artifacts": {
+    "frequent_itemsets": "models\\association_rules\\frequent_itemsets.csv",
+    "all_rules": "models\\association_rules\\association_rules_all.csv",
+    "filtered_ranked_rules": "models\\association_rules\\filtered_ranked_rules.csv",
+    "top_rules_by_outcome": "models\\association_rules\\top_rules_by_outcome.csv",
+    "rule_dominance_analysis": "models\\association_rules\\rule_dominance_analysis.csv",
+    "threshold_sensitivity": "models\\association_rules\\threshold_sensitivity.csv",
+    "report_markdown": "models\\association_rules\\ASSOCIATION_RULES_REPORT.md",
+    "report_json": "models\\association_rules\\association_rules_report.json"
+  }
+}

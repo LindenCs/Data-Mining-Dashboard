@@ -1,0 +1,42 @@
+{
+  "prepared_at_utc": "2026-12-27T23:37:14.500528+00:00",
+  "raw_rows": 11250,
+  "raw_countries": 214,
+  "complete_case_rows": 4037,
+  "excluded_rows": 7213,
+  "excluded_pct": 64.11555555555556,
+  "complete_case_countries": 165,
+  "year_min": 1992,
+  "year_max": 2025,
+  "selected_lagged_indicators": [
+    "growth_lag1_pct",
+    "inflation_lag1_pct",
+    "credit_lag1_pct_gdp",
+    "unemployment_lag1_pct",
+    "exports_lag1_pct_gdp"
+  ],
+  "outcome_column": "gdp_growth_pct",
+  "outcome_counts": {
+    "Negative/Zero": 558,
+    "Low Positive": 1740,
+    "High Positive": 1739
+  },
+  "missing_values_in_complete_case_inputs": 0,
+  "missing_values_in_one_hot": 0,
+  "duplicate_country_year_rows": 0,
+  "all_entities_individual_countries": true,
+  "aggregate_codes_present": [],
+  "one_hot_columns": 18,
+  "one_hot_row_sum_min": 6,
+  "one_hot_row_sum_max": 6,
+  "one_hot_row_sum_expected": 6,
+  "one_hot_each_row_has_one_outcome": true,
+  "one_hot_reload_matches": true,
+  "transaction_item_count": 18,
+  "rows_by_decade": {
+    "1990": 626,
+    "2000": 1126,
+    "2010": 1462,
+    "2020": 823
+  }
+}

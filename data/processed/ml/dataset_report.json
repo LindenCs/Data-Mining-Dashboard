@@ -1,0 +1,1096 @@
+{
+  "prepared_at_utc": "2026-12-27T22:56:28.260239+00:00",
+  "script": "scripts/prepare_ml_dataset.py",
+  "output_dir": "data\\processed\\ml",
+  "source_urls": {
+    "gdp_growth": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+    "inflation": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+    "private_sector_credit": "https://api.worldbank.org/v2/en/indicator/FS.AST.PRVT.GD.ZS?downloadformat=csv"
+  },
+  "parquet_inspection": {
+    "path": "data\\raw\\ml_training\\global_worldbank_wdi_master.parquet",
+    "exists": true,
+    "valid_parquet_magic": true,
+    "bytes": 1073651,
+    "sha256": "defd65b53b4d4aa50e45954a7c481fdadadb9c593e9f24144ebc8d8ff2587f62",
+    "shape": [
+      17490,
+      31
+    ],
+    "columns": [
+      "entity_id",
+      "country_code",
+      "country_name_en",
+      "country_name_ja",
+      "is_country",
+      "entity_type",
+      "region_en",
+      "region_ja",
+      "income_group_en",
+      "income_group_ja",
+      "special_notes",
+      "year",
+      "period_start_date",
+      "period_end_date",
+      "gdp_current_usd",
+      "population_total",
+      "inflation_rate_cpi_pct",
+      "unemployment_rate_pct",
+      "exports_pct_gdp",
+      "real_interest_rate_pct",
+      "gdp_per_capita_usd",
+      "prior_year_gdp_usd",
+      "gdp_growth_rate_pct",
+      "prior_year_population",
+      "population_growth_rate_pct",
+      "source_agency",
+      "source_dataset",
+      "source_url",
+      "license_name",
+      "commercial_use_allowed",
+      "updated_at"
+    ],
+    "dtypes": {
+      "entity_id": "str",
+      "country_code": "str",
+      "country_name_en": "str",
+      "country_name_ja": "str",
+      "is_country": "bool",
+      "entity_type": "str",
+      "region_en": "str",
+      "region_ja": "str",
+      "income_group_en": "str",
+      "income_group_ja": "str",
+      "special_notes": "str",
+      "year": "int64",
+      "period_start_date": "str",
+      "period_end_date": "str",
+      "gdp_current_usd": "float64",
+      "population_total": "float64",
+      "inflation_rate_cpi_pct": "float64",
+      "unemployment_rate_pct": "float64",
+      "exports_pct_gdp": "float64",
+      "real_interest_rate_pct": "float64",
+      "gdp_per_capita_usd": "float64",
+      "prior_year_gdp_usd": "float64",
+      "gdp_growth_rate_pct": "float64",
+      "prior_year_population": "float64",
+      "population_growth_rate_pct": "float64",
+      "source_agency": "str",
+      "source_dataset": "str",
+      "source_url": "str",
+      "license_name": "str",
+      "commercial_use_allowed": "bool",
+      "updated_at": "str"
+    },
+    "year_min": 1960,
+    "year_max": 2025,
+    "n_years": 66,
+    "rows_per_year_min": 265,
+    "rows_per_year_max": 265,
+    "entity_types": {
+      "Country": 14322,
+      "Regional Aggregate": 3168
+    },
+    "is_country_counts": {
+      "True": 14322,
+      "False": 3168
+    },
+    "unique_country_codes": 265,
+    "unique_country_entities": 217,
+    "unique_aggregate_entities": 48,
+    "duplicate_country_year_rows": 0,
+    "duplicate_entity_id_year_rows": 0,
+    "duplicate_full_rows": 0,
+    "missing_country_code": 0,
+    "missing_year": 0,
+    "numeric_missing_all_rows": {
+      "gdp_current_usd": {
+        "missing": 2679,
+        "missing_pct": 15.32,
+        "missing_country_rows_only": 2558,
+        "missing_pct_country_rows_only": 17.86
+      },
+      "population_total": {
+        "missing": 30,
+        "missing_pct": 0.17,
+        "missing_country_rows_only": 30,
+        "missing_pct_country_rows_only": 0.21
+      },
+      "inflation_rate_cpi_pct": {
+        "missing": 5943,
+        "missing_pct": 33.98,
+        "missing_country_rows_only": 5171,
+        "missing_pct_country_rows_only": 36.11
+      },
+      "unemployment_rate_pct": {
+        "missing": 9279,
+        "missing_pct": 53.05,
+        "missing_country_rows_only": 7791,
+        "missing_pct_country_rows_only": 54.4
+      },
+      "exports_pct_gdp": {
+        "missing": 6063,
+        "missing_pct": 34.67,
+        "missing_country_rows_only": 5293,
+        "missing_pct_country_rows_only": 36.96
+      },
+      "real_interest_rate_pct": {
+        "missing": 12709,
+        "missing_pct": 72.66,
+        "missing_country_rows_only": 9541,
+        "missing_pct_country_rows_only": 66.62
+      },
+      "gdp_per_capita_usd": {
+        "missing": 2679,
+        "missing_pct": 15.32,
+        "missing_country_rows_only": 2558,
+        "missing_pct_country_rows_only": 17.86
+      },
+      "prior_year_gdp_usd": {
+        "missing": 2913,
+        "missing_pct": 16.66,
+        "missing_country_rows_only": 2744,
+        "missing_pct_country_rows_only": 19.16
+      },
+      "gdp_growth_rate_pct": {
+        "missing": 2948,
+        "missing_pct": 16.86,
+        "missing_country_rows_only": 2779,
+        "missing_pct_country_rows_only": 19.4
+      },
+      "prior_year_population": {
+        "missing": 295,
+        "missing_pct": 1.69,
+        "missing_country_rows_only": 247,
+        "missing_pct_country_rows_only": 1.72
+      },
+      "population_growth_rate_pct": {
+        "missing": 295,
+        "missing_pct": 1.69,
+        "missing_country_rows_only": 247,
+        "missing_pct_country_rows_only": 1.72
+      }
+    },
+    "credit_related_columns_found": [],
+    "has_column_gdp_growth_rate_pct": true,
+    "has_column_inflation_rate_cpi_pct": true,
+    "has_column_private_sector_credit": false
+  },
+  "official_series_inspection": {
+    "gdp_growth": {
+      "path": "data\\raw\\ml_training\\wb_official\\gdp_growth\\API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_10984.csv",
+      "bytes": 303477,
+      "sha256": "19e76b1886a8dd967976c7612d3569b9b87466c1cade648df42f9473f78168c5",
+      "indicator_code": "NY.GDP.MKTP.KD.ZG",
+      "source_url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+      "wide_shape": [
+        266,
+        70
+      ],
+      "entities_in_wide_file": 266,
+      "years_min": 1960,
+      "years_max": 2025,
+      "n_year_columns": 66,
+      "total_possible_entity_year_cells": 17556,
+      "nonnull_cells": 14400,
+      "nonnull_cells_pct": 82.02,
+      "entities_with_nonnull_values": 262,
+      "duplicate_country_year_rows": 0
+    },
+    "inflation": {
+      "path": "data\\raw\\ml_training\\wb_official\\inflation\\API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_9321.csv",
+      "bytes": 259691,
+      "sha256": "da40493a9c5c4a7c3c6cb123089906ae9e86486387dba9a3841207f8c2cf5780",
+      "indicator_code": "FP.CPI.TOTL.ZG",
+      "source_url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+      "wide_shape": [
+        266,
+        70
+      ],
+      "entities_in_wide_file": 266,
+      "years_min": 1960,
+      "years_max": 2025,
+      "n_year_columns": 66,
+      "total_possible_entity_year_cells": 17556,
+      "nonnull_cells": 11545,
+      "nonnull_cells_pct": 65.76,
+      "entities_with_nonnull_values": 241,
+      "duplicate_country_year_rows": 0
+    },
+    "private_sector_credit": {
+      "path": "data\\raw\\ml_training\\wb_official\\private_sector_credit\\API_FS.AST.PRVT.GD.ZS_DS2_en_csv_v2_11358.csv",
+      "bytes": 235563,
+      "sha256": "1486b0f505dbf83b1f5e1f1b57c344792884354080bc5aff988dc40653bffaaf",
+      "indicator_code": "FS.AST.PRVT.GD.ZS",
+      "source_url": "https://api.worldbank.org/v2/en/indicator/FS.AST.PRVT.GD.ZS?downloadformat=csv",
+      "wide_shape": [
+        266,
+        70
+      ],
+      "entities_in_wide_file": 266,
+      "years_min": 1960,
+      "years_max": 2025,
+      "n_year_columns": 66,
+      "total_possible_entity_year_cells": 17556,
+      "nonnull_cells": 9956,
+      "nonnull_cells_pct": 56.71,
+      "entities_with_nonnull_values": 234,
+      "duplicate_country_year_rows": 0
+    }
+  },
+  "source_reconciliation": {
+    "metadata_inspection": {
+      "path": "data\\raw\\ml_training\\wb_official\\gdp_growth\\Metadata_Country_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_10984.csv",
+      "sha256": "98f1d08f5e65f1a4a744b6c7c7b164c46a905b93fdbf580b8e10ca58cd542909",
+      "rows": 265,
+      "entity_type_counts": {
+        "Country": 217,
+        "Aggregate": 48
+      },
+      "regions": {
+        "Europe & Central Asia": 58,
+        "nan": 48,
+        "Sub-Saharan Africa": 48,
+        "Latin America & Caribbean": 42,
+        "East Asia & Pacific": 37,
+        "Middle East & North Africa": 23,
+        "South Asia": 6,
+        "North America": 3
+      },
+      "income_groups": {
+        "High income": 86,
+        "Upper middle income": 59,
+        "nan": 48,
+        "Lower middle income": 47,
+        "Low income": 25
+      }
+    },
+    "parquet_codes_not_in_metadata": [],
+    "metadata_codes_not_in_parquet": [],
+    "official_extra_codes_not_in_metadata_or_parquet": [],
+    "inflation_check": {
+      "parquet_vs_official_rows": {
+        "overlap_rows": 11535,
+        "pearson_corr": 0.9999999725899079,
+        "mae": 0.00373268665340545,
+        "median_abs_diff": 0.0,
+        "max_abs_diff": 3.81784928270354,
+        "within_0_01_pct": 98.93
+      }
+    },
+    "gdp_growth_check": {
+      "parquet_vs_official_real_gdp_growth_rows": {
+        "overlap_rows": 14278,
+        "pearson_corr": 0.4512092326920936,
+        "mae": 8.80013427912411,
+        "median_abs_diff": 5.773081877641605,
+        "max_abs_diff": 312.070927317142,
+        "within_0_01_pct": 0.17
+      },
+      "parquet_vs_implied_nominal_usd_growth": {
+        "rows": 14542,
+        "pearson_corr": 0.9999999831412458,
+        "mae": 0.0024961230159185346,
+        "max_abs_diff": 0.005000000000000782,
+        "within_0_01_pct": 100.0,
+        "diagnosis": "parquet gdp_growth_rate_pct is nominal GDP growth in current USD, not WDI real GDP growth"
+      }
+    },
+    "credit_in_parquet": {
+      "present": false,
+      "reason": "No private-sector-credit/bank/loan/finance column exists in the parquet schema",
+      "resolution": "Downloaded official WDI FS.AST.PRVT.GD.ZS (1960-2025) and joined on country_code + exact prior year"
+    },
+    "gdp_growth_resolution": "Did not use parquet gdp_growth_rate_pct because it equals nominal current-USD GDP growth; downloaded and used official WDI NY.GDP.MKTP.KD.ZG real GDP growth"
+  },
+  "population_and_target": {
+    "country_entities": 217,
+    "aggregate_entities_excluded": 48,
+    "raw_parquet_rows": 17490,
+    "aggregate_rows_excluded": 3168,
+    "country_year_grid_rows": 14322,
+    "target_available_rows": 11420,
+    "target_missing_rows_excluded": 2902,
+    "countries_with_target": 214,
+    "countries_without_any_target": [
+      "GIB",
+      "PRK",
+      "VGB"
+    ],
+    "rows_before_feature_threshold": 11420,
+    "rows_excluded_insufficient_features": 170,
+    "min_observed_lag_features_required": 3,
+    "observed_feature_count_distribution_before_filter": {
+      "0": 3,
+      "1": 24,
+      "2": 143,
+      "3": 857,
+      "4": 897,
+      "5": 1791,
+      "6": 2197,
+      "7": 2956,
+      "8": 2552
+    },
+    "duplicate_rows_removed": 0,
+    "final_usable_rows": 11250,
+    "final_countries": 214,
+    "year_min": 1961,
+    "year_max": 2025,
+    "n_years": 65,
+    "rows_by_year": {
+      "1961": 53,
+      "1962": 109,
+      "1963": 109,
+      "1964": 109,
+      "1965": 109,
+      "1966": 110,
+      "1967": 115,
+      "1968": 116,
+      "1969": 117,
+      "1970": 117,
+      "1971": 125,
+      "1972": 140,
+      "1973": 140,
+      "1974": 140,
+      "1975": 141,
+      "1976": 142,
+      "1977": 144,
+      "1978": 147,
+      "1979": 149,
+      "1980": 150,
+      "1981": 157,
+      "1982": 161,
+      "1983": 163,
+      "1984": 163,
+      "1985": 164,
+      "1986": 166,
+      "1987": 167,
+      "1988": 168,
+      "1989": 172,
+      "1990": 173,
+      "1991": 186,
+      "1992": 194,
+      "1993": 195,
+      "1994": 195,
+      "1995": 196,
+      "1996": 197,
+      "1997": 197,
+      "1998": 198,
+      "1999": 199,
+      "2000": 199,
+      "2001": 199,
+      "2002": 200,
+      "2003": 204,
+      "2004": 204,
+      "2005": 204,
+      "2006": 204,
+      "2007": 204,
+      "2008": 205,
+      "2009": 209,
+      "2010": 210,
+      "2011": 210,
+      "2012": 209,
+      "2013": 209,
+      "2014": 210,
+      "2015": 210,
+      "2016": 209,
+      "2017": 209,
+      "2018": 210,
+      "2019": 209,
+      "2020": 210,
+      "2021": 209,
+      "2022": 209,
+      "2023": 204,
+      "2024": 200,
+      "2025": 198
+    },
+    "nonpositive_gdp_per_capita_lag_rows_dropped_from_log_feature": 0
+  },
+  "exclusions": [
+    {
+      "reason": "Regional/economic aggregate entities excluded (not individual countries)",
+      "rows_or_entities": 48,
+      "unit": "entities",
+      "parquet_rows_excluded": 3168
+    },
+    {
+      "reason": "Country-year rows with missing official GDP growth target",
+      "rows_or_entities": 2902,
+      "unit": "country-year rows",
+      "parquet_rows_excluded": 2902,
+      "countries_with_no_target_at_all": [
+        "GIB",
+        "PRK",
+        "VGB"
+      ]
+    },
+    {
+      "reason": "Insufficient lagged predictor coverage (<3 of 8 observed)",
+      "rows_or_entities": 170,
+      "unit": "country-year rows",
+      "parquet_rows_excluded": 170,
+      "breakdown_by_observed_feature_count": {
+        "0": 3,
+        "1": 24,
+        "2": 143
+      },
+      "breakdown_by_year": {
+        "1961": 54,
+        "1962": 3,
+        "1963": 3,
+        "1964": 3,
+        "1965": 3,
+        "1966": 5,
+        "1967": 3,
+        "1968": 3,
+        "1969": 2,
+        "1970": 2,
+        "1971": 17,
+        "1972": 2,
+        "1973": 2,
+        "1974": 2,
+        "1975": 2,
+        "1976": 3,
+        "1977": 2,
+        "1978": 4,
+        "1979": 2,
+        "1980": 2,
+        "1981": 4,
+        "1982": 2,
+        "1983": 2,
+        "1984": 2,
+        "1985": 4,
+        "1986": 3,
+        "1987": 4,
+        "1988": 6,
+        "1989": 3,
+        "1990": 3,
+        "1991": 8,
+        "1998": 1,
+        "2001": 1,
+        "2007": 1,
+        "2008": 1,
+        "2015": 1,
+        "2016": 1,
+        "2017": 1,
+        "2018": 1,
+        "2019": 1,
+        "2021": 1
+      }
+    },
+    {
+      "reason": "Duplicate country-year rows removed",
+      "rows_or_entities": 0,
+      "unit": "country-year rows",
+      "parquet_rows_excluded": 0
+    }
+  ],
+  "features": {
+    "selected_features": [
+      "growth_lag1_pct",
+      "inflation_lag1_pct",
+      "credit_lag1_pct_gdp",
+      "unemployment_lag1_pct",
+      "exports_lag1_pct_gdp",
+      "real_interest_lag1_pct",
+      "log_gdp_per_capita_lag1",
+      "population_growth_lag1_pct"
+    ],
+    "feature_definitions": [
+      {
+        "feature": "growth_lag1_pct",
+        "definition": "Real GDP growth, annual %, in year t-1",
+        "source": "Official WDI NY.GDP.MKTP.KD.ZG",
+        "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+        "rationale": "Short-run growth persistence and business-cycle momentum; prior-year value is known before year t"
+      },
+      {
+        "feature": "inflation_lag1_pct",
+        "definition": "Consumer-price inflation, annual %, in year t-1",
+        "source": "Official WDI FP.CPI.TOTL.ZG",
+        "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+        "rationale": "Prior macroeconomic instability and price pressure"
+      },
+      {
+        "feature": "credit_lag1_pct_gdp",
+        "definition": "Domestic credit to private sector, % of GDP, in year t-1",
+        "source": "Official WDI FS.AST.PRVT.GD.ZS",
+        "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+        "rationale": "Financial depth and private-sector credit conditions"
+      },
+      {
+        "feature": "unemployment_lag1_pct",
+        "definition": "Unemployment rate, % of labor force, in year t-1",
+        "source": "Supplied WDI master parquet column unemployment_rate_pct",
+        "transformation": "Explicit lag on country_code and exact year t-1",
+        "rationale": "Prior labor-market slack and demand conditions"
+      },
+      {
+        "feature": "exports_lag1_pct_gdp",
+        "definition": "Exports of goods and services, % of GDP, in year t-1",
+        "source": "Supplied WDI master parquet column exports_pct_gdp",
+        "transformation": "Explicit lag on country_code and exact year t-1",
+        "rationale": "Trade openness and external-demand exposure"
+      },
+      {
+        "feature": "real_interest_lag1_pct",
+        "definition": "Real interest rate, %, in year t-1",
+        "source": "Supplied WDI master parquet column real_interest_rate_pct",
+        "transformation": "Explicit lag on country_code and exact year t-1",
+        "rationale": "Prior monetary and financing conditions"
+      },
+      {
+        "feature": "log_gdp_per_capita_lag1",
+        "definition": "Natural log of GDP per capita (current US$) in year t-1",
+        "source": "Supplied WDI master parquet column gdp_per_capita_usd",
+        "transformation": "Explicit lag on country_code and exact year t-1, then ln(x) for x > 0",
+        "rationale": "Income and development level, with log transform to reduce right skew"
+      },
+      {
+        "feature": "population_growth_lag1_pct",
+        "definition": "Population growth, annual %, in year t-1",
+        "source": "Supplied WDI master parquet column population_growth_rate_pct",
+        "transformation": "Explicit lag on country_code and exact year t-1",
+        "rationale": "Demographic change and domestic demand pressure"
+      }
+    ],
+    "excluded_as_features": [
+      "Current-year GDP growth (target leakage)",
+      "Parquet gdp_growth_rate_pct (verified nominal current-USD growth, not official real GDP growth)",
+      "Current-year inflation, credit, unemployment, exports, real interest rate, GDP per capita, population growth (use lagged t-1 values instead)",
+      "Identifiers country_code, country_name, region, income_group, and year (retained for traceability and splitting, not used as predictors to prevent memorization and current-classification leakage)",
+      "Any target-derived variable"
+    ],
+    "categorical_features": [],
+    "encoding_note": "All selected predictors are numeric; no categorical encoder was required. Identifiers and static region/income metadata are excluded from the model feature matrix."
+  },
+  "target": {
+    "definition": "Positive Growth if GDP growth > 0; Zero/Negative Growth if GDP growth <= 0",
+    "source_indicator": "Official WDI NY.GDP.MKTP.KD.ZG (GDP growth, annual %)",
+    "continuous_stats": {
+      "count": 11250,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 3.6330757894259476,
+      "std": 6.733570511200063,
+      "min": -64.0471069734517,
+      "p01": -15.382183089659911,
+      "p05": -5.441705015560688,
+      "p25": 1.193870385304335,
+      "median": 3.74740799865286,
+      "p75": 6.233209352957887,
+      "p95": 11.652408495667276,
+      "p99": 21.964530709806244,
+      "max": 149.972963487965,
+      "iqr_lower": -6.365138066175994,
+      "iqr_upper": 13.792217804438216,
+      "iqr_outlier_count": 823,
+      "iqr_outlier_pct": 7.32
+    },
+    "class_counts_overall": {
+      "Positive Growth": 9279,
+      "Zero/Negative Growth": 1971
+    },
+    "class_pct_overall": {
+      "Positive Growth": 82.48,
+      "Zero/Negative Growth": 17.52
+    },
+    "exact_zero_growth_rows_in_zero_negative_class": 16,
+    "strictly_negative_growth_rows_in_zero_negative_class": 1955,
+    "class_by_split": {
+      "train": {
+        "Positive Growth": 6043,
+        "Zero/Negative Growth": 1264
+      },
+      "validation": {
+        "Positive Growth": 1722,
+        "Zero/Negative Growth": 363
+      },
+      "test": {
+        "Positive Growth": 1514,
+        "Zero/Negative Growth": 344
+      }
+    }
+  },
+  "missing_values": {
+    "feature_cells_total": 90000,
+    "feature_cells_missing_before": 20596,
+    "feature_cells_missing_before_pct": 22.88,
+    "rows_with_any_missing_before": 8698,
+    "rows_with_any_missing_before_pct": 77.32,
+    "rows_complete_before": 2552,
+    "feature_cells_missing_after_processed": 0,
+    "by_feature": {
+      "growth_lag1_pct": {
+        "overall_missing": 119,
+        "overall_missing_pct": 1.06,
+        "train_missing": 112,
+        "validation_missing": 6,
+        "test_missing": 1,
+        "imputed_in_preprocessing": 119
+      },
+      "inflation_lag1_pct": {
+        "overall_missing": 2471,
+        "overall_missing_pct": 21.96,
+        "train_missing": 2000,
+        "validation_missing": 232,
+        "test_missing": 239,
+        "imputed_in_preprocessing": 2471
+      },
+      "credit_lag1_pct_gdp": {
+        "overall_missing": 3794,
+        "overall_missing_pct": 33.72,
+        "train_missing": 3006,
+        "validation_missing": 415,
+        "test_missing": 373,
+        "imputed_in_preprocessing": 3794
+      },
+      "unemployment_lag1_pct": {
+        "overall_missing": 5097,
+        "overall_missing_pct": 45.31,
+        "train_missing": 4613,
+        "validation_missing": 253,
+        "test_missing": 231,
+        "imputed_in_preprocessing": 5097
+      },
+      "exports_lag1_pct_gdp": {
+        "overall_missing": 2488,
+        "overall_missing_pct": 22.12,
+        "train_missing": 1950,
+        "validation_missing": 304,
+        "test_missing": 234,
+        "imputed_in_preprocessing": 2488
+      },
+      "real_interest_lag1_pct": {
+        "overall_missing": 6553,
+        "overall_missing_pct": 58.25,
+        "train_missing": 4968,
+        "validation_missing": 722,
+        "test_missing": 863,
+        "imputed_in_preprocessing": 6553
+      },
+      "log_gdp_per_capita_lag1": {
+        "overall_missing": 21,
+        "overall_missing_pct": 0.19,
+        "train_missing": 18,
+        "validation_missing": 0,
+        "test_missing": 3,
+        "imputed_in_preprocessing": 21
+      },
+      "population_growth_lag1_pct": {
+        "overall_missing": 53,
+        "overall_missing_pct": 0.47,
+        "train_missing": 53,
+        "validation_missing": 0,
+        "test_missing": 0,
+        "imputed_in_preprocessing": 53
+      }
+    },
+    "by_split": {
+      "train": {
+        "rows": 7307,
+        "rows_with_any_missing": 6517,
+        "missing_cells": 16720
+      },
+      "validation": {
+        "rows": 2085,
+        "rows_with_any_missing": 1084,
+        "missing_cells": 1932
+      },
+      "test": {
+        "rows": 1858,
+        "rows_with_any_missing": 1097,
+        "missing_cells": 1944
+      }
+    }
+  },
+  "feature_distributions": {
+    "growth_lag1_pct": {
+      "count": 11131,
+      "missing": 119,
+      "missing_pct": 1.06,
+      "mean": 3.6347203360544893,
+      "std": 6.792466716448448,
+      "min": -64.0471069734517,
+      "p01": -15.70880666769505,
+      "p05": -5.4967100872036845,
+      "p25": 1.1835935829724349,
+      "median": 3.76564827114278,
+      "p75": 6.25628640606886,
+      "p95": 11.75784126137515,
+      "p99": 22.187573453234254,
+      "max": 149.972963487965,
+      "iqr_lower": -6.425445651672202,
+      "iqr_upper": 13.865325640713497,
+      "iqr_outlier_count": 815,
+      "iqr_outlier_pct": 7.32
+    },
+    "inflation_lag1_pct": {
+      "count": 8779,
+      "missing": 2471,
+      "missing_pct": 21.96,
+      "mean": 32.90418384020353,
+      "std": 797.5934295100104,
+      "min": -17.6404240920371,
+      "p01": -2.8097320558811507,
+      "p05": -0.2441250644657063,
+      "p25": 2.1488078290077253,
+      "median": 4.8394034987095,
+      "p75": 10.0849072934749,
+      "p95": 35.72556820852926,
+      "p99": 213.51984684489156,
+      "max": 65374.0820842087,
+      "iqr_lower": -9.755341367693038,
+      "iqr_upper": 21.989056490175663,
+      "iqr_outlier_count": 817,
+      "iqr_outlier_pct": 9.31
+    },
+    "credit_lag1_pct_gdp": {
+      "count": 7456,
+      "missing": 3794,
+      "missing_pct": 33.72,
+      "mean": 49.68475060338122,
+      "std": 143.46648398190615,
+      "min": 0.00772579694202912,
+      "p01": 1.6966691539673289,
+      "p05": 4.005587427916888,
+      "p25": 13.339269684181499,
+      "median": 27.51653202794615,
+      "p75": 53.92638894358865,
+      "p95": 133.830436793913,
+      "p99": 234.01838763596203,
+      "max": 7600.64128254645,
+      "iqr_lower": -47.541409204929224,
+      "iqr_upper": 114.80706783269937,
+      "iqr_outlier_count": 573,
+      "iqr_outlier_pct": 7.69
+    },
+    "unemployment_lag1_pct": {
+      "count": 6153,
+      "missing": 5097,
+      "missing_pct": 45.31,
+      "mean": 8.001963432471966,
+      "std": 5.999600437183067,
+      "min": 0.1,
+      "p01": 0.611,
+      "p05": 1.3030000000000002,
+      "p25": 3.633,
+      "median": 6.312,
+      "p75": 10.83,
+      "p95": 19.894399999999997,
+      "p99": 27.604079999999982,
+      "max": 38.8,
+      "iqr_lower": -7.1625000000000005,
+      "iqr_upper": 21.625500000000002,
+      "iqr_outlier_count": 208,
+      "iqr_outlier_pct": 3.38
+    },
+    "exports_lag1_pct_gdp": {
+      "count": 8762,
+      "missing": 2488,
+      "missing_pct": 22.12,
+      "mean": 36.380420808133636,
+      "std": 28.812647811491463,
+      "min": 0.0,
+      "p01": 4.025676964563483,
+      "p05": 8.242984769305144,
+      "p25": 18.074258184551653,
+      "median": 29.1685727311712,
+      "p75": 46.070328084601755,
+      "p95": 83.89344480374741,
+      "p99": 166.81799171369272,
+      "max": 433.836003770028,
+      "iqr_lower": -23.9198466655235,
+      "iqr_upper": 88.06443293467692,
+      "iqr_outlier_count": 362,
+      "iqr_outlier_pct": 4.13
+    },
+    "real_interest_lag1_pct": {
+      "count": 4697,
+      "missing": 6553,
+      "missing_pct": 58.25,
+      "mean": 5.349797476709275,
+      "std": 15.553108949686747,
+      "min": -97.693477115506,
+      "p01": -42.583993503808756,
+      "p05": -10.398257576655858,
+      "p25": 1.60543979164839,
+      "median": 5.45528455877529,
+      "p75": 9.66489579668665,
+      "p95": 21.104766711574193,
+      "p99": 40.704816423502415,
+      "max": 628.319666268084,
+      "iqr_lower": -10.483744215909,
+      "iqr_upper": 21.754079804244043,
+      "iqr_outlier_count": 450,
+      "iqr_outlier_pct": 9.58
+    },
+    "log_gdp_per_capita_lag1": {
+      "count": 11229,
+      "missing": 21,
+      "missing_pct": 0.19,
+      "mean": 7.801430205467438,
+      "std": 1.7499485397407142,
+      "min": 2.468099531471619,
+      "p01": 4.2964632081208745,
+      "p05": 5.098840482866313,
+      "p25": 6.4547424845092145,
+      "median": 7.718174253425547,
+      "p75": 9.140372739850118,
+      "p95": 10.715148043436205,
+      "p99": 11.378900038723206,
+      "max": 12.570721210492113,
+      "iqr_lower": 2.426297101497859,
+      "iqr_upper": 13.168818122861474,
+      "iqr_outlier_count": 0,
+      "iqr_outlier_pct": 0.0
+    },
+    "population_growth_lag1_pct": {
+      "count": 11197,
+      "missing": 53,
+      "missing_pct": 0.47,
+      "mean": 1.694711315530946,
+      "std": 1.7116124049028718,
+      "min": -24.0206,
+      "p01": -1.795948,
+      "p05": -0.5017399999999997,
+      "p25": 0.6055,
+      "median": 1.6768,
+      "p75": 2.6647,
+      "p95": 3.9425799999999995,
+      "p99": 6.2541,
+      "max": 24.2348,
+      "iqr_lower": -2.4832999999999994,
+      "iqr_upper": 5.753499999999999,
+      "iqr_outlier_count": 229,
+      "iqr_outlier_pct": 2.05
+    }
+  },
+  "outliers": {
+    "per_feature_iqr_outliers": {
+      "growth_lag1_pct": {
+        "count": 815,
+        "pct": 7.24
+      },
+      "inflation_lag1_pct": {
+        "count": 817,
+        "pct": 7.26
+      },
+      "credit_lag1_pct_gdp": {
+        "count": 573,
+        "pct": 5.09
+      },
+      "unemployment_lag1_pct": {
+        "count": 208,
+        "pct": 1.85
+      },
+      "exports_lag1_pct_gdp": {
+        "count": 362,
+        "pct": 3.22
+      },
+      "real_interest_lag1_pct": {
+        "count": 450,
+        "pct": 4.0
+      },
+      "log_gdp_per_capita_lag1": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "population_growth_lag1_pct": {
+        "count": 229,
+        "pct": 2.04
+      }
+    },
+    "rows_with_any_iqr_outlier": 2906,
+    "rows_with_any_iqr_outlier_pct": 25.83,
+    "handling": "No rows removed and no values capped/winsorized. Extreme macroeconomic observations are retained; train-only median imputation, missing indicators, and StandardScaler are used. Tree-based models are recommended for robustness to residual skew."
+  },
+  "split_strategy": {
+    "method": "Chronological year-based holdout; no random shuffling; no country-group holdout",
+    "bounds": {
+      "train": [
+        1961,
+        2006
+      ],
+      "validation": [
+        2007,
+        2016
+      ],
+      "test": [
+        2017,
+        2025
+      ]
+    },
+    "split_stats": {
+      "train": {
+        "rows": 7307,
+        "countries": 205,
+        "year_min": 1961,
+        "year_max": 2006,
+        "positive_growth": 6043,
+        "positive_growth_pct": 82.7,
+        "zero_negative_growth": 1264,
+        "zero_negative_growth_pct": 17.3,
+        "rows_with_any_missing_feature": 6517,
+        "rows_complete_features": 790
+      },
+      "validation": {
+        "rows": 2085,
+        "countries": 212,
+        "year_min": 2007,
+        "year_max": 2016,
+        "positive_growth": 1722,
+        "positive_growth_pct": 82.59,
+        "zero_negative_growth": 363,
+        "zero_negative_growth_pct": 17.41,
+        "rows_with_any_missing_feature": 1084,
+        "rows_complete_features": 1001
+      },
+      "test": {
+        "rows": 1858,
+        "countries": 211,
+        "year_min": 2017,
+        "year_max": 2025,
+        "positive_growth": 1514,
+        "positive_growth_pct": 81.49,
+        "zero_negative_growth": 344,
+        "zero_negative_growth_pct": 18.51,
+        "rows_with_any_missing_feature": 1097,
+        "rows_complete_features": 761
+      }
+    },
+    "limitations": [
+      "Temporal dependence and autocorrelation within countries mean validation/test observations are not independent of training history.",
+      "Splits are not grouped by country: countries appear across multiple splits, so performance on unseen countries is not evaluated.",
+      "Global shocks (e.g., 2008-09 crisis, COVID-19 in 2020) affect many countries in the same year and can make validation/test years structurally different from training.",
+      "Class imbalance (about 82% positive growth) persists across splits; any balancing must be applied to the training set only after splitting.",
+      "Early training years have lower predictor coverage, so train-only median imputation affects training data more heavily than later splits.",
+      "2025 values in the official series are the latest available and may be revised or incomplete for some countries (198 of 217 country targets in 2025).",
+      "A single chronological holdout is sensitive to the specific boundary years; rolling-origin or expanding-window validation could be used later for more robust model selection."
+    ]
+  },
+  "preprocessing": {
+    "fit_on": "training split only (1961-2006)",
+    "pipeline_steps": [
+      "SimpleImputer(strategy='median', add_indicator=True) fitted on training features",
+      "StandardScaler fitted on imputed training features"
+    ],
+    "train_rows_used_for_fit": 7307,
+    "feature_names_processed": [
+      "growth_lag1_pct",
+      "inflation_lag1_pct",
+      "credit_lag1_pct_gdp",
+      "unemployment_lag1_pct",
+      "exports_lag1_pct_gdp",
+      "real_interest_lag1_pct",
+      "log_gdp_per_capita_lag1",
+      "population_growth_lag1_pct",
+      "missingindicator_growth_lag1_pct",
+      "missingindicator_inflation_lag1_pct",
+      "missingindicator_credit_lag1_pct_gdp",
+      "missingindicator_unemployment_lag1_pct",
+      "missingindicator_exports_lag1_pct_gdp",
+      "missingindicator_real_interest_lag1_pct",
+      "missingindicator_log_gdp_per_capita_lag1",
+      "missingindicator_population_growth_lag1_pct"
+    ],
+    "imputer_medians_from_training": {
+      "growth_lag1_pct": 3.9653556360191,
+      "inflation_lag1_pct": 6.2100670945581,
+      "credit_lag1_pct_gdp": 20.9520963761566,
+      "unemployment_lag1_pct": 6.86,
+      "exports_lag1_pct_gdp": 25.6189888987303,
+      "real_interest_lag1_pct": 5.95043566244905,
+      "log_gdp_per_capita_lag1": 7.093379708614813,
+      "population_growth_lag1_pct": 1.9971
+    },
+    "missing_indicator_features_from_training": [
+      "growth_lag1_pct",
+      "inflation_lag1_pct",
+      "credit_lag1_pct_gdp",
+      "unemployment_lag1_pct",
+      "exports_lag1_pct_gdp",
+      "real_interest_lag1_pct",
+      "log_gdp_per_capita_lag1",
+      "population_growth_lag1_pct"
+    ],
+    "scaler_mean_from_training": {
+      "growth_lag1_pct": 3.9424513344018366,
+      "inflation_lag1_pct": 25.91406260700454,
+      "credit_lag1_pct_gdp": 34.643352013708345,
+      "unemployment_lag1_pct": 7.405352675516628,
+      "exports_lag1_pct_gdp": 30.384092443477527,
+      "real_interest_lag1_pct": 5.754707423177995,
+      "log_gdp_per_capita_lag1": 7.2579708856247045,
+      "population_growth_lag1_pct": 1.9253309429314354,
+      "missingindicator_growth_lag1_pct": 0.015327767893800465,
+      "missingindicator_inflation_lag1_pct": 0.2737101409607226,
+      "missingindicator_credit_lag1_pct_gdp": 0.41138634186396605,
+      "missingindicator_unemployment_lag1_pct": 0.6313124401259067,
+      "missingindicator_exports_lag1_pct_gdp": 0.2668673874367045,
+      "missingindicator_real_interest_lag1_pct": 0.679895990146435,
+      "missingindicator_log_gdp_per_capita_lag1": 0.002463391268646503,
+      "missingindicator_population_growth_lag1_pct": 0.007253318735459148
+    },
+    "scaler_scale_from_training": {
+      "growth_lag1_pct": 7.071006663960541,
+      "inflation_lag1_pct": 352.7656570011716,
+      "credit_lag1_pct_gdp": 132.46827414442896,
+      "unemployment_lag1_pct": 3.793129014381406,
+      "exports_lag1_pct_gdp": 21.480831804765888,
+      "real_interest_lag1_pct": 11.073601987669264,
+      "log_gdp_per_capita_lag1": 1.6321701248284182,
+      "population_growth_lag1_pct": 1.6742630121420554,
+      "missingindicator_growth_lag1_pct": 0.1228528690149084,
+      "missingindicator_inflation_lag1_pct": 0.4458619738169919,
+      "missingindicator_credit_lag1_pct_gdp": 0.49208497192227896,
+      "missingindicator_unemployment_lag1_pct": 0.4824490056660706,
+      "missingindicator_exports_lag1_pct_gdp": 0.4423224897734824,
+      "missingindicator_real_interest_lag1_pct": 0.466516272737869,
+      "missingindicator_log_gdp_per_capita_lag1": 0.04957139267868173,
+      "missingindicator_population_growth_lag1_pct": 0.08485698617545277
+    },
+    "processed_missing_cells_by_split": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "balancing": "None applied. No oversampling/undersampling before or after the split; classifiers not trained. Future balancing, if needed, must use the training split only.",
+    "outlier_handling": "None removed/capped. Extreme values inspected and retained; see outliers section."
+  },
+  "validation_checks": {
+    "parquet_valid_and_readable": true,
+    "metadata_matches_parquet_classification": true,
+    "duplicate_country_year_rows_in_final": true,
+    "only_individual_countries": true,
+    "target_binary_no_missing": true,
+    "min_observed_features_threshold_enforced": true,
+    "lag_features_use_exact_prior_year_only": true,
+    "no_current_year_target_in_features": true,
+    "splits_disjoint_by_year": true,
+    "splits_chronological": true,
+    "preprocessor_fit_on_train_only": true,
+    "processed_features_no_missing": true,
+    "processed_features_finite": true,
+    "pipeline_reload_matches_saved_processed": true,
+    "rows_sum_to_splits": true,
+    "all_parquet_rows_accounted_for": true,
+    "classifier_trained": false,
+    "resampling_or_balancing_applied": false,
+    "warehouse_and_mart_untouched": true
+  },
+  "artifacts": {
+    "raw_full_csv": "data\\processed\\ml\\economic_growth_ml_dataset_raw.csv",
+    "raw_full_parquet": "data\\processed\\ml\\economic_growth_ml_dataset_raw.parquet",
+    "train_raw_csv": "data\\processed\\ml\\train_raw.csv",
+    "validation_raw_csv": "data\\processed\\ml\\validation_raw.csv",
+    "test_raw_csv": "data\\processed\\ml\\test_raw.csv",
+    "train_processed_csv": "data\\processed\\ml\\train_processed.csv",
+    "validation_processed_csv": "data\\processed\\ml\\validation_processed.csv",
+    "test_processed_csv": "data\\processed\\ml\\test_processed.csv",
+    "preprocessing_pipeline_joblib": "data\\processed\\ml\\preprocessing_pipeline.joblib",
+    "report_json": "data\\processed\\ml\\dataset_report.json",
+    "report_markdown": "data\\processed\\ml\\DATASET_REPORT.md"
+  }
+}

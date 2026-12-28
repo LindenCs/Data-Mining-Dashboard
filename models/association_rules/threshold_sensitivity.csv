@@ -1,0 +1,8 @@
+parameter_tested,min_support,min_confidence,min_lift,frequent_itemsets,rules_generated,outcome_consequent_rules,final_rules,negative_zero_rules,low_positive_rules,high_positive_rules
+min_support,0.015,0.3,1.2,998,2970,428,227,3,101,123
+min_support,0.02,0.3,1.2,757,2082,313,177,0,85,92
+min_support,0.03,0.3,1.2,546,1397,215,109,0,51,58
+min_support,0.05,0.3,1.2,265,625,105,52,0,24,28
+min_confidence,0.015,0.3,1.2,998,2970,428,227,3,101,123
+min_confidence,0.015,0.4,1.2,998,1587,332,224,0,101,123
+min_confidence,0.015,0.5,1.2,998,837,237,224,0,101,123

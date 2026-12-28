@@ -1,0 +1,999 @@
+itemsets,itemset_length,support,n_observations
+GDP_Growth_Outcome=Low Positive,1,0.4310131285608125,1740
+GDP_Growth_Outcome=High Positive,1,0.4307654198662373,1739
+Prior_GDP_Growth=Low Positive,1,0.4297745850879366,1735
+Prior_GDP_Growth=High Positive,1,0.4295268763933614,1734
+Exports=High,1,0.33341590289819173,1346
+Exports=Low,1,0.33341590289819173,1346
+Inflation=High,1,0.33341590289819173,1346
+Inflation=Low,1,0.33341590289819173,1346
+Private_Credit=High,1,0.33341590289819173,1346
+Private_Credit=Low,1,0.33341590289819173,1346
+Unemployment=High,1,0.33341590289819173,1346
+Unemployment=Low,1,0.33341590289819173,1346
+Exports=Medium,1,0.33316819420361654,1345
+Inflation=Medium,1,0.33316819420361654,1345
+Private_Credit=Medium,1,0.33316819420361654,1345
+Unemployment=Medium,1,0.33316819420361654,1345
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive,2,0.27867228139707706,1125
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive,2,0.2613326727768145,1055
+Exports=Low & Private_Credit=Low,2,0.18355214268020809,741
+GDP_Growth_Outcome=Low Positive & Private_Credit=High,2,0.18157047312360663,733
+Prior_GDP_Growth=Low Positive & Private_Credit=High,2,0.1808273470398811,730
+GDP_Growth_Outcome=High Positive & Private_Credit=Low,2,0.17413921228635126,703
+Prior_GDP_Growth=High Positive & Private_Credit=Low,2,0.17389150359177608,702
+Inflation=High & Prior_GDP_Growth=High Positive,2,0.17265296011890016,697
+Prior_GDP_Growth=High Positive & Unemployment=Low,2,0.17190983403517462,694
+Inflation=Low & Prior_GDP_Growth=Low Positive,2,0.17042358186772355,688
+GDP_Growth_Outcome=Low Positive & Inflation=Low,2,0.16943274708942282,684
+Inflation=High & Private_Credit=Low,2,0.1676987862273966,677
+GDP_Growth_Outcome=High Positive & Inflation=High,2,0.1672033688382462,675
+Inflation=Low & Private_Credit=High,2,0.16621253405994552,671
+GDP_Growth_Outcome=High Positive & Unemployment=Low,2,0.1652216992816448,667
+Exports=Low & GDP_Growth_Outcome=High Positive,2,0.162744612335893,657
+Exports=High & Private_Credit=High,2,0.16076294277929154,649
+Exports=Low & Prior_GDP_Growth=High Positive,2,0.15729502105523904,635
+Prior_GDP_Growth=High Positive & Private_Credit=Medium,2,0.1565518949715135,632
+GDP_Growth_Outcome=High Positive & Private_Credit=Medium,2,0.15580876888778797,629
+Exports=Medium & Prior_GDP_Growth=Low Positive,2,0.15333168194203617,619
+GDP_Growth_Outcome=Low Positive & Unemployment=High,2,0.15283626455288582,617
+Prior_GDP_Growth=Low Positive & Unemployment=High,2,0.15060688630170918,608
+Prior_GDP_Growth=Low Positive & Unemployment=Medium,2,0.15060688630170918,608
+Exports=Medium & GDP_Growth_Outcome=Low Positive,2,0.15035917760713402,607
+GDP_Growth_Outcome=Low Positive & Unemployment=Medium,2,0.15035917760713402,607
+Exports=Low & Inflation=High,2,0.1493683428288333,603
+Exports=High & GDP_Growth_Outcome=Low Positive,2,0.14887292543968295,601
+Inflation=Medium & Prior_GDP_Growth=High Positive,2,0.14887292543968295,601
+Exports=High & Prior_GDP_Growth=Low Positive,2,0.14590042110478077,589
+GDP_Growth_Outcome=High Positive & Inflation=Medium,2,0.14268020807530343,576
+Inflation=Medium & Prior_GDP_Growth=Low Positive,2,0.14243249938072827,575
+GDP_Growth_Outcome=Low Positive & Inflation=Medium,2,0.1409462472132772,569
+Prior_GDP_Growth=Negative/Zero,1,0.140698538518702,568
+Exports=High & Prior_GDP_Growth=High Positive,2,0.14020312112955166,566
+Exports=Medium & Unemployment=High,2,0.13921228635125094,562
+Exports=Low & Unemployment=Low,2,0.1384691602675254,559
+GDP_Growth_Outcome=Negative/Zero,1,0.1382214515729502,558
+Private_Credit=Low & Unemployment=Low,2,0.1382214515729502,558
+Exports=High & Inflation=Low,2,0.13673519940549914,552
+GDP_Growth_Outcome=Low Positive & Private_Credit=Medium,2,0.13648749071092395,551
+GDP_Growth_Outcome=High Positive & Unemployment=Medium,2,0.1359920733217736,549
+Private_Credit=High & Unemployment=Medium,2,0.13500123854347287,545
+Exports=Medium & GDP_Growth_Outcome=High Positive,2,0.13475352984889769,544
+Prior_GDP_Growth=Low Positive & Private_Credit=Medium,2,0.13475352984889769,544
+Exports=High & GDP_Growth_Outcome=High Positive,2,0.1332672776814466,538
+Prior_GDP_Growth=High Positive & Unemployment=Medium,2,0.13277186029229626,536
+Exports=Medium & Prior_GDP_Growth=High Positive,2,0.13202873420857072,533
+Exports=Low & GDP_Growth_Outcome=Low Positive,2,0.13178102551399554,532
+Exports=Low & Prior_GDP_Growth=Low Positive,2,0.13054248204111965,527
+Exports=High & Unemployment=Medium,2,0.13004706465196927,525
+GDP_Growth_Outcome=High Positive & Unemployment=High,2,0.12955164726281893,523
+Prior_GDP_Growth=Low Positive & Unemployment=Low,2,0.1285608124845182,519
+GDP_Growth_Outcome=Low Positive & Unemployment=Low,2,0.12781768640079266,516
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.1263314342333416,510
+Inflation=High & Unemployment=High,2,0.12558830814961605,507
+Prior_GDP_Growth=High Positive & Unemployment=High,2,0.12484518206589051,504
+Inflation=Medium & Private_Credit=Medium,2,0.12385434728758979,500
+Inflation=Medium & Unemployment=Low,2,0.12335892989843944,498
+Private_Credit=Medium & Unemployment=High,2,0.12187267773098835,492
+Exports=Medium & Private_Credit=Medium,2,0.12162496903641318,491
+Inflation=Low & Unemployment=Medium,2,0.12162496903641318,491
+GDP_Growth_Outcome=High Positive & Inflation=Low,2,0.12088184295268764,488
+Inflation=Medium & Private_Credit=High,2,0.12088184295268764,488
+GDP_Growth_Outcome=Low Positive & Inflation=High,2,0.12063413425811247,487
+Exports=Medium & Private_Credit=High,2,0.11989100817438691,484
+Inflation=High & Private_Credit=Medium,2,0.11939559078523657,482
+Exports=High & Inflation=Medium,2,0.11840475600693584,478
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.11840475600693584,478
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.1176616299232103,475
+Inflation=High & Prior_GDP_Growth=Low Positive,2,0.11691850383948477,472
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive,2,0.11617537775575923,469
+Exports=Medium & Inflation=Low,2,0.11543225167203369,466
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive,3,0.11543225167203369,466
+Exports=High & Private_Credit=Medium,2,0.11444141689373297,462
+Prior_GDP_Growth=Low Positive & Private_Credit=Low,2,0.11419370819915779,461
+Private_Credit=Medium & Unemployment=Medium,2,0.1139459995045826,460
+GDP_Growth_Outcome=Low Positive & Private_Credit=Low,2,0.11295516472628189,456
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.11245974733713153,454
+Exports=Medium & Inflation=Medium,2,0.11196432994798118,452
+Private_Credit=Low & Unemployment=High,2,0.11097349516968046,448
+Inflation=Low & Prior_GDP_Growth=High Positive,2,0.10800099083477831,436
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive,3,0.10800099083477831,436
+Inflation=Low & Unemployment=Low,2,0.10725786475105276,433
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive,2,0.10701015605647758,432
+Inflation=Medium & Unemployment=Medium,2,0.10651473866732722,430
+Exports=Medium & Inflation=High,2,0.10577161258360168,427
+Exports=High & Unemployment=Low,2,0.10527619519445132,425
+Inflation=High & Unemployment=Medium,2,0.10502848649987614,424
+Inflation=Low & Unemployment=High,2,0.10453306911072578,422
+Exports=Medium & Unemployment=Medium,2,0.10428536041615061,421
+Inflation=Medium & Unemployment=High,2,0.10329452563784988,417
+Exports=Low & Inflation=Medium,2,0.10279910824869953,415
+Inflation=High & Unemployment=Low,2,0.10279910824869953,415
+GDP_Growth_Outcome=High Positive & Private_Credit=High,2,0.1008174386920981,407
+Private_Credit=High & Unemployment=High,2,0.10056972999752291,406
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High,3,0.10007431260837256,404
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.09982660391379737,403
+Prior_GDP_Growth=High Positive & Private_Credit=High,2,0.09908347783007183,400
+Exports=Low & Unemployment=Medium,2,0.09883576913549666,399
+Exports=High & Unemployment=High,2,0.09809264305177112,396
+Private_Credit=High & Unemployment=Low,2,0.09784493435719593,395
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Low,3,0.09759722566262076,394
+Private_Credit=Medium & Unemployment=Low,2,0.09734951696804559,393
+Exports=Low & Private_Credit=Medium,2,0.0971018082734704,392
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.09660639088432003,390
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.09635868218974486,389
+Exports=Low & Unemployment=High,2,0.09611097349516969,388
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.09611097349516969,388
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive,3,0.09611097349516969,388
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,3,0.09611097349516969,388
+Exports=Low & Inflation=High & Private_Credit=Low,3,0.09289076046569235,375
+Exports=Low & Private_Credit=Low & Unemployment=Low,3,0.09239534307654199,373
+Exports=Medium & Private_Credit=Low,2,0.09165221699281645,370
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.09165221699281645,370
+Inflation=Low & Private_Credit=Medium,2,0.08991825613079019,363
+Exports=Medium & Unemployment=Low,2,0.08967054743621501,362
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive,3,0.08942283874163984,361
+Inflation=Medium & Private_Credit=Low,2,0.08843200396333911,357
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low,3,0.08818429526876394,356
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.08768887787961357,354
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.08719346049046321,352
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.08719346049046321,352
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive,3,0.08595491701758731,347
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive,3,0.08471637354471141,342
+Private_Credit=Low & Unemployment=Medium,2,0.08422095615556106,340
+Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,3,0.08223928659895963,332
+Exports=Low & Inflation=Low,2,0.0812484518206589,328
+GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=Low,3,0.0812484518206589,328
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.08050532573693336,325
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High,3,0.07976219965320783,322
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=High,3,0.07901907356948229,319
+Exports=High & Inflation=Low & Private_Credit=High,3,0.07877136487490712,318
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive,3,0.07852365618033193,317
+GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Medium,3,0.07852365618033193,317
+Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,3,0.07852365618033193,317
+Exports=High & Inflation=High,2,0.07827594748575675,316
+Inflation=Low & Private_Credit=Low,2,0.07728511270745603,312
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.07654198662373049,309
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive,3,0.07579886054000495,306
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.07381719098340352,298
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.07332177359425315,296
+Inflation=Low & Private_Credit=High & Unemployment=Medium,3,0.07257864751052762,293
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.07208323012137725,291
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.07010156056477583,283
+Exports=Medium & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.06985385187020064,282
+Exports=High & Private_Credit=High & Unemployment=Medium,3,0.06960614317562547,281
+Exports=Low & GDP_Growth_Outcome=High Positive & Unemployment=Low,3,0.06960614317562547,281
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=High,3,0.06960614317562547,281
+Exports=Low & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.06935843448105028,280
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Unemployment=High,3,0.06836759970274957,276
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.06836759970274957,276
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low,3,0.0681198910081744,275
+Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.06762447361902403,273
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive,3,0.06712905622987367,271
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Medium,3,0.0668813475352985,270
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.06638593014614813,268
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.06638593014614813,268
+Exports=High & Private_Credit=High & Unemployment=Low,3,0.0656428040624226,265
+Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.0656428040624226,265
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Low,3,0.0653950953678474,264
+Exports=High & GDP_Growth_Outcome=Low Positive & Unemployment=Medium,3,0.06415655189497152,259
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.06415655189497152,259
+Exports=Medium & Inflation=Low & Private_Credit=High,3,0.06390884320039633,258
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.06341342581124597,256
+Exports=High & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.0631657171166708,255
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=Low,3,0.06291800842209562,254
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High,3,0.06291800842209562,254
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low,3,0.06242259103294526,252
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.062174882338370076,251
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.06167946494921972,249
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive,2,0.06143175625464454,248
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.06118404756006936,247
+Exports=High & Inflation=Medium & Private_Credit=High,3,0.060688630170919,245
+Exports=High & Inflation=Low & Unemployment=Medium,3,0.06044092147634382,244
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.06044092147634382,244
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Medium,3,0.06019321278176864,243
+Exports=Medium & Private_Credit=High & Unemployment=High,3,0.05994550408719346,242
+Inflation=High & Private_Credit=Low & Unemployment=Low,3,0.05994550408719346,242
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.0594500866980431,240
+Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.05920237800346792,239
+Inflation=High & Private_Credit=Low & Unemployment=High,3,0.05895466930889274,238
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium,3,0.058706960614317565,237
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.05845925191974238,236
+Exports=High & Private_Credit=Low,2,0.0582115432251672,235
+GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=High,3,0.0582115432251672,235
+Prior_GDP_Growth=Negative/Zero & Unemployment=High,2,0.05796383453059202,234
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low,3,0.05796383453059202,234
+GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Medium,3,0.057716125836016846,233
+Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.057716125836016846,233
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.057716125836016846,233
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.057716125836016846,233
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.057716125836016846,233
+Exports=Low & Inflation=High & Unemployment=High,3,0.05722070844686648,231
+Exports=Medium & Inflation=Low & Unemployment=High,3,0.056477582363140946,228
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive,3,0.056229873668565765,227
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.05598216497399059,226
+Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.05573445627941541,225
+Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.05548674758484023,224
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.055239038890265046,223
+Exports=High & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.055239038890265046,223
+Exports=Low & GDP_Growth_Outcome=Low Positive & Unemployment=Low,3,0.055239038890265046,223
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive,4,0.055239038890265046,223
+Inflation=Low & Prior_GDP_Growth=Negative/Zero,2,0.05499133019568987,222
+GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Low,3,0.05499133019568987,222
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=High,3,0.05474362150111469,221
+Exports=Low & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.05474362150111469,221
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=Medium,3,0.05474362150111469,221
+GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=High,3,0.05474362150111469,221
+Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,3,0.05474362150111469,221
+Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,3,0.05474362150111469,221
+GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=High,3,0.05449591280653951,220
+GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Medium,3,0.054000495417389154,218
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=High,3,0.054000495417389154,218
+Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,3,0.054000495417389154,218
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive,3,0.05375278672281397,217
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero,2,0.05350507802823879,216
+Prior_GDP_Growth=Negative/Zero & Private_Credit=High,2,0.05350507802823879,216
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High,3,0.053009660639088435,214
+Exports=Low & Private_Credit=High,2,0.052761951944513254,213
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.05251424324993807,212
+GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=High,3,0.05251424324993807,212
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High,3,0.05201882586078772,210
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.05201882586078772,210
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.051771117166212535,209
+Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,3,0.051771117166212535,209
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.051771117166212535,209
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=Low,4,0.051771117166212535,209
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.051771117166212535,209
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium,3,0.051523408471637354,208
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium,3,0.051523408471637354,208
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.051523408471637354,208
+Exports=High & GDP_Growth_Outcome=Negative/Zero,2,0.05127569977706217,207
+Exports=Low & GDP_Growth_Outcome=High Positive & Unemployment=Medium,3,0.05127569977706217,207
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=High,2,0.051027991082487,206
+GDP_Growth_Outcome=Negative/Zero & Unemployment=High,2,0.051027991082487,206
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low,3,0.051027991082487,206
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Medium,3,0.051027991082487,206
+GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=High,3,0.051027991082487,206
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Medium,3,0.051027991082487,206
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Medium,3,0.05078028238791182,205
+Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,3,0.05078028238791182,205
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium,3,0.050532573693336635,204
+Exports=Low & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.050532573693336635,204
+Exports=High & GDP_Growth_Outcome=High Positive & Unemployment=Low,3,0.050284864998761454,203
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.050284864998761454,203
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=Medium,3,0.05003715630418628,202
+Exports=Low & Inflation=High & Unemployment=Low,3,0.05003715630418628,202
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium,3,0.05003715630418628,202
+Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,2,0.0497894476096111,201
+Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.0497894476096111,201
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low,4,0.0497894476096111,201
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium,2,0.04954173891503592,200
+Exports=Medium & GDP_Growth_Outcome=High Positive & Unemployment=High,3,0.04954173891503592,200
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium,3,0.04954173891503592,200
+Exports=Medium & Inflation=High & Private_Credit=Low,3,0.049294030220460736,199
+GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Low,3,0.049294030220460736,199
+Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.049294030220460736,199
+Exports=Medium & Inflation=Medium & Private_Credit=Medium,3,0.04904632152588556,198
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.04904632152588556,198
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=High Positive,3,0.04879861283131038,197
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.04879861283131038,197
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.04879861283131038,197
+Exports=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.04879861283131038,197
+Inflation=High & Private_Credit=Low & Unemployment=Medium,3,0.04879861283131038,197
+Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,3,0.04879861283131038,197
+Exports=Medium & Private_Credit=Medium & Unemployment=High,3,0.0485509041367352,196
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Low,3,0.0485509041367352,196
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Unemployment=Medium,3,0.04830319544216002,195
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Low,3,0.04830319544216002,195
+GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=High,3,0.04830319544216002,195
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.04830319544216002,195
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero,2,0.04805548674758484,194
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=Low,3,0.04805548674758484,194
+Inflation=Low & Private_Credit=High & Unemployment=High,3,0.04805548674758484,194
+Inflation=Medium & Private_Credit=High & Unemployment=Medium,3,0.04805548674758484,194
+Exports=Medium & Prior_GDP_Growth=Negative/Zero,2,0.04780777805300966,193
+Exports=High & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.04780777805300966,193
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=High,3,0.04780777805300966,193
+Inflation=High & Private_Credit=Medium & Unemployment=High,3,0.04780777805300966,193
+Exports=Low & Inflation=High & Private_Credit=Medium,3,0.04756006935843448,192
+Exports=Low & Inflation=Medium & Private_Credit=Low,3,0.04756006935843448,192
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.04756006935843448,192
+Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,3,0.04756006935843448,192
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.04756006935843448,192
+Exports=High & Prior_GDP_Growth=Negative/Zero,2,0.0473123606638593,191
+Exports=High & Private_Credit=Medium & Unemployment=Medium,3,0.0473123606638593,191
+Exports=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.0473123606638593,191
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.0473123606638593,191
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.0473123606638593,191
+GDP_Growth_Outcome=Negative/Zero & Unemployment=Medium,2,0.04681694327470894,189
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium,3,0.04681694327470894,189
+Exports=Low & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.04681694327470894,189
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=Low,2,0.04632152588555858,187
+Inflation=High & Private_Credit=High,2,0.04632152588555858,187
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.04632152588555858,187
+GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=High,3,0.04632152588555858,187
+Exports=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.046073817190983406,186
+Exports=Low & Private_Credit=Low & Unemployment=Medium,3,0.046073817190983406,186
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High & Unemployment=Medium,4,0.046073817190983406,186
+Exports=High & GDP_Growth_Outcome=Low Positive & Unemployment=High,3,0.045826108496408224,185
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.045826108496408224,185
+Exports=Low & Prior_GDP_Growth=Negative/Zero,2,0.04557839980183304,184
+GDP_Growth_Outcome=Negative/Zero & Inflation=High,2,0.04557839980183304,184
+Inflation=Low & Private_Credit=High & Unemployment=Low,3,0.04557839980183304,184
+Prior_GDP_Growth=Negative/Zero & Private_Credit=Low,2,0.04533069110725786,183
+Exports=Medium & GDP_Growth_Outcome=High Positive & Unemployment=Low,3,0.04533069110725786,183
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.04533069110725786,183
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.04533069110725786,183
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero,2,0.04508298241268269,182
+Exports=Low & Private_Credit=Low & Unemployment=High,3,0.04508298241268269,182
+GDP_Growth_Outcome=Low Positive & Private_Credit=Low & Unemployment=Low,3,0.04508298241268269,182
+Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.04508298241268269,182
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,4,0.04508298241268269,182
+Exports=High & GDP_Growth_Outcome=High Positive & Unemployment=Medium,3,0.044835273718107506,181
+Exports=Medium & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.044835273718107506,181
+GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=Low,3,0.044835273718107506,181
+GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Low,3,0.044835273718107506,181
+Inflation=Medium & Private_Credit=Medium & Unemployment=Low,3,0.044835273718107506,181
+Exports=High & Inflation=Medium & Unemployment=Low,3,0.044587565023532325,180
+Exports=Low & Inflation=Medium & Unemployment=Low,3,0.044587565023532325,180
+GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=Medium,3,0.044587565023532325,180
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Medium,3,0.04433985632895714,179
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.04433985632895714,179
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High,4,0.04433985632895714,179
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Medium,3,0.04409214763438197,178
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.04409214763438197,178
+Inflation=High & Prior_GDP_Growth=Negative/Zero,2,0.04384443893980679,177
+Exports=Low & Inflation=Low & Unemployment=Low,3,0.04384443893980679,177
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=High Positive,3,0.04384443893980679,177
+GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=Medium,3,0.04384443893980679,177
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.04384443893980679,177
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,4,0.04384443893980679,177
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.04384443893980679,177
+Exports=High & Inflation=Low & Prior_GDP_Growth=High Positive,3,0.043596730245231606,176
+Exports=High & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.043596730245231606,176
+Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,3,0.043596730245231606,176
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.043596730245231606,176
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive,3,0.043349021550656425,175
+GDP_Growth_Outcome=Negative/Zero & Inflation=Low,2,0.04310131285608125,174
+Exports=High & Inflation=Low & Private_Credit=Medium,3,0.04310131285608125,174
+Exports=Low & Inflation=Low & Private_Credit=Low,3,0.04310131285608125,174
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.04310131285608125,174
+Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,3,0.04285360416150607,173
+Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,3,0.04260589546693089,172
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Negative/Zero,2,0.04211047807778053,170
+Exports=Low & Inflation=High & Unemployment=Medium,3,0.04211047807778053,170
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Low,3,0.04211047807778053,170
+Inflation=Medium & Prior_GDP_Growth=Negative/Zero,2,0.04186276938320535,169
+Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium,2,0.04186276938320535,169
+Exports=Low & GDP_Growth_Outcome=High Positive & Unemployment=High,3,0.04186276938320535,169
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.04186276938320535,169
+Inflation=High & Private_Credit=Medium & Unemployment=Medium,3,0.04186276938320535,169
+Exports=Medium & Inflation=Medium & Unemployment=High,3,0.04161506068863017,168
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Medium,3,0.04161506068863017,168
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,3,0.04161506068863017,168
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.041367351994054995,167
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.041367351994054995,167
+Exports=Low & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.04111964329947981,166
+Exports=Medium & Inflation=High & Unemployment=High,3,0.04111964329947981,166
+Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=High,3,0.04111964329947981,166
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High,4,0.04111964329947981,166
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=Medium,2,0.04087193460490463,165
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.04087193460490463,165
+Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.04087193460490463,165
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.04087193460490463,165
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,3,0.04062422591032945,164
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.04062422591032945,164
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.04062422591032945,164
+GDP_Growth_Outcome=Negative/Zero & Unemployment=Low,2,0.040376517215754276,163
+Exports=High & Inflation=High & Prior_GDP_Growth=High Positive,3,0.040376517215754276,163
+Exports=High & Inflation=Low & Unemployment=Low,3,0.040376517215754276,163
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive,3,0.040376517215754276,163
+Exports=Medium & Inflation=High & Private_Credit=Medium,3,0.040376517215754276,163
+Exports=Medium & Private_Credit=High & Unemployment=Medium,3,0.040376517215754276,163
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.040376517215754276,163
+Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.040376517215754276,163
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.040376517215754276,163
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.040128808521179095,162
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive,3,0.039881099826603914,161
+Exports=High & Inflation=Medium & Private_Credit=Medium,3,0.039881099826603914,161
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Medium,3,0.039881099826603914,161
+Exports=Medium & GDP_Growth_Outcome=High Positive & Unemployment=Medium,3,0.039881099826603914,161
+Exports=Medium & Inflation=Medium & Private_Credit=High,3,0.039881099826603914,161
+Exports=Medium & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.039881099826603914,161
+GDP_Growth_Outcome=Low Positive & Private_Credit=Low & Unemployment=High,3,0.039881099826603914,161
+Inflation=Medium & Private_Credit=Medium & Unemployment=High,3,0.039881099826603914,161
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.039881099826603914,161
+Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.03963339113202873,160
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive,3,0.03938568243745356,159
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.03938568243745356,159
+Inflation=Medium & Private_Credit=Low & Unemployment=Low,3,0.03938568243745356,159
+Exports=High & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.039137973742878376,158
+GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=Medium,3,0.039137973742878376,158
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Medium,3,0.039137973742878376,158
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.039137973742878376,158
+Inflation=Medium & Private_Credit=High & Unemployment=Low,3,0.039137973742878376,158
+Inflation=Medium & Private_Credit=Medium & Unemployment=Medium,3,0.039137973742878376,158
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.039137973742878376,158
+Exports=Low & GDP_Growth_Outcome=Negative/Zero,2,0.038890265048303195,157
+Exports=High & GDP_Growth_Outcome=Low Positive & Unemployment=Low,3,0.038890265048303195,157
+Exports=High & Inflation=Medium & Unemployment=Medium,3,0.038890265048303195,157
+Exports=High & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.038890265048303195,157
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Low,3,0.038890265048303195,157
+Exports=Medium & Private_Credit=Medium & Unemployment=Medium,3,0.038890265048303195,157
+Inflation=Low & Private_Credit=Low & Unemployment=Low,3,0.038890265048303195,157
+Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Low,3,0.038890265048303195,157
+Exports=High & Inflation=Low & Private_Credit=High & Unemployment=Medium,4,0.038890265048303195,157
+Exports=Low & GDP_Growth_Outcome=Low Positive & Unemployment=High,3,0.038642556353728014,156
+Exports=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.038642556353728014,156
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.038642556353728014,156
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Low,3,0.03839484765915284,155
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=High,3,0.03839484765915284,155
+Exports=Medium & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.03839484765915284,155
+Exports=High & GDP_Growth_Outcome=High Positive & Unemployment=High,3,0.03814713896457766,154
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=High,3,0.03814713896457766,154
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.03814713896457766,154
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,4,0.03814713896457766,154
+Exports=Low & GDP_Growth_Outcome=Low Positive & Unemployment=Medium,3,0.03789943027000248,153
+GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=Low,3,0.03789943027000248,153
+GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=Low,3,0.037651721575427295,152
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.037651721575427295,152
+Exports=High & Private_Credit=Medium & Unemployment=High,3,0.03740401288085212,151
+GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=Medium,3,0.03740401288085212,151
+Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Low,3,0.03740401288085212,151
+Exports=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.03715630418627694,150
+GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=Low,3,0.03715630418627694,150
+Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.03715630418627694,150
+Exports=Low & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.03690859549170176,149
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive,3,0.03690859549170176,149
+GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=Medium,3,0.03690859549170176,149
+GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=High,3,0.03690859549170176,149
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.03666088679712658,148
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.0364131781025514,147
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.0364131781025514,147
+Exports=Medium & Inflation=Medium & Unemployment=Medium,3,0.03616546940797622,146
+Exports=High & Inflation=Low & Unemployment=High,3,0.03591776071340104,145
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium,3,0.03591776071340104,145
+Exports=Low & Private_Credit=Medium & Unemployment=High,3,0.03591776071340104,145
+Exports=Medium & Inflation=Low & Unemployment=Medium,3,0.03591776071340104,145
+Exports=Medium & Private_Credit=Low & Unemployment=Low,3,0.03591776071340104,145
+Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Medium,3,0.03591776071340104,145
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=High,3,0.03567005201882586,144
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=High,4,0.03567005201882586,144
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=High,3,0.035422343324250684,143
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.035422343324250684,143
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.035422343324250684,143
+Exports=High & Private_Credit=Low & Unemployment=High,3,0.0351746346296755,142
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive,4,0.0351746346296755,142
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.0351746346296755,142
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,5,0.0351746346296755,142
+Exports=High & Inflation=Medium & Unemployment=High,3,0.03492692593510032,141
+Exports=Low & Inflation=Medium & Private_Credit=Medium,3,0.03492692593510032,141
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.03492692593510032,141
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.03492692593510032,141
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=High Positive,2,0.03467921724052514,140
+Exports=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.03467921724052514,140
+GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=Low,3,0.03467921724052514,140
+Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Medium,3,0.03467921724052514,140
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.03467921724052514,140
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=High Positive,3,0.034431508545949965,139
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,4,0.034431508545949965,139
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.034431508545949965,139
+Exports=Low & Inflation=High & Private_Credit=Low & Unemployment=Low,4,0.034431508545949965,139
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,5,0.034431508545949965,139
+Exports=Medium & Inflation=Medium & Unemployment=Low,3,0.034183799851374784,138
+Exports=Medium & Private_Credit=Medium & Unemployment=Low,3,0.034183799851374784,138
+Inflation=Low & Private_Credit=Medium & Unemployment=High,3,0.034183799851374784,138
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,4,0.034183799851374784,138
+Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.0339360911567996,137
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.0339360911567996,137
+Exports=Medium & Inflation=Low & Private_Credit=High & Unemployment=High,4,0.0339360911567996,137
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.0339360911567996,137
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.0339360911567996,137
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive,3,0.03368838246222442,136
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Unemployment=Low,3,0.03368838246222442,136
+Inflation=Medium & Private_Credit=High & Unemployment=High,3,0.03368838246222442,136
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.03368838246222442,136
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,4,0.03368838246222442,136
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=Low & Unemployment=Low,4,0.03368838246222442,136
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.03368838246222442,136
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low & Unemployment=Low,4,0.03368838246222442,136
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.03368838246222442,136
+Exports=Low & Private_Credit=Medium & Unemployment=Low,3,0.03344067376764925,135
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.03344067376764925,135
+Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.033192965073074066,134
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.033192965073074066,134
+Prior_GDP_Growth=Negative/Zero & Unemployment=Low,2,0.032945256378498884,133
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive,3,0.032945256378498884,133
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=High,3,0.032945256378498884,133
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.032945256378498884,133
+Inflation=Low & Private_Credit=Medium & Unemployment=Medium,3,0.032945256378498884,133
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.0326975476839237,132
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.0326975476839237,132
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive,4,0.0326975476839237,132
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.0326975476839237,132
+Exports=Medium & Inflation=High & Unemployment=Low,3,0.03244983898934853,131
+GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=Medium,3,0.03244983898934853,131
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Medium,4,0.03244983898934853,131
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.03244983898934853,131
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.03244983898934853,131
+Exports=Medium & Inflation=High & Unemployment=Medium,3,0.03220213029477335,130
+Exports=Medium & Inflation=Low & Private_Credit=Medium,3,0.03220213029477335,130
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=High Positive,3,0.03220213029477335,130
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.031954421600198166,129
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=High,3,0.031954421600198166,129
+Exports=High & Inflation=High & Private_Credit=Medium,3,0.03145900421104781,127
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Low,3,0.03145900421104781,127
+Exports=Low & Inflation=Medium & Unemployment=Medium,3,0.03145900421104781,127
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.03145900421104781,127
+Exports=Low & Inflation=High & Private_Credit=Low & Unemployment=High,4,0.03145900421104781,127
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,4,0.03145900421104781,127
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.03145900421104781,127
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.03121129551647263,126
+Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium,3,0.03121129551647263,126
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.03121129551647263,126
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.030963586821897447,125
+Exports=High & Inflation=High & Unemployment=Medium,3,0.03071587812732227,124
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=Low,3,0.03071587812732227,124
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.03071587812732227,124
+Exports=Medium & Private_Credit=Low & Unemployment=High,3,0.03071587812732227,124
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low,4,0.03071587812732227,124
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,5,0.03071587812732227,124
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=High,4,0.030468169432747088,123
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,4,0.030468169432747088,123
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,4,0.030468169432747088,123
+Exports=Low & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.03022046073817191,122
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,4,0.03022046073817191,122
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.03022046073817191,122
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High,5,0.03022046073817191,122
+Exports=Low & Inflation=Low & Prior_GDP_Growth=High Positive,3,0.02997275204359673,121
+Inflation=Low & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.02997275204359673,121
+Exports=Low & Inflation=Low & Private_Credit=Low & Unemployment=Low,4,0.02997275204359673,121
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High & Unemployment=High,4,0.02997275204359673,121
+Exports=High & Private_Credit=Medium & Unemployment=Low,3,0.02972504334902155,120
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.02972504334902155,120
+Inflation=High & Private_Credit=Medium & Unemployment=Low,3,0.02972504334902155,120
+Inflation=Medium & Private_Credit=Low & Unemployment=High,3,0.02972504334902155,120
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive,4,0.02972504334902155,120
+Exports=High & Inflation=Low & Private_Credit=High & Unemployment=Low,4,0.02972504334902155,120
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.02972504334902155,120
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.02972504334902155,120
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.02972504334902155,120
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.02972504334902155,120
+Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Medium,3,0.02947733465444637,119
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Low,4,0.02947733465444637,119
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.02947733465444637,119
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=High,3,0.02922962595987119,118
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,3,0.02898191726529601,117
+Exports=High & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.02898191726529601,117
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.02898191726529601,117
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low & Unemployment=Medium,4,0.02898191726529601,117
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.02898191726529601,117
+GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=High,3,0.028734208570720832,116
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.028734208570720832,116
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=Low,3,0.02848649987614565,115
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.02848649987614565,115
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,4,0.02848649987614565,115
+Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=High,3,0.028238791181570473,114
+Exports=High & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.027991082486995295,113
+GDP_Growth_Outcome=Low Positive & Private_Credit=Low & Unemployment=Medium,3,0.027991082486995295,113
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.027991082486995295,113
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High,4,0.027991082486995295,113
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.027991082486995295,113
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Low,4,0.027991082486995295,113
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.027991082486995295,113
+Exports=Low & Inflation=Medium & Private_Credit=Low & Unemployment=Low,4,0.027991082486995295,113
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,4,0.027991082486995295,113
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,5,0.027991082486995295,113
+Exports=Low & Private_Credit=Medium & Unemployment=Medium,3,0.027743373792420114,112
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Low,3,0.027743373792420114,112
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.027743373792420114,112
+Exports=High & Inflation=Medium & Private_Credit=High & Unemployment=Low,4,0.027495665097844936,111
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive,4,0.027495665097844936,111
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High & Unemployment=Medium,4,0.027495665097844936,111
+Exports=High & Inflation=High & Unemployment=High,3,0.027247956403269755,110
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Low,3,0.027247956403269755,110
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.027247956403269755,110
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=Low,4,0.027247956403269755,110
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Low,4,0.027247956403269755,110
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Private_Credit=High,3,0.027000247708694577,109
+Exports=Low & Inflation=High & Private_Credit=Low & Unemployment=Medium,4,0.027000247708694577,109
+Exports=Low & Inflation=Medium & Unemployment=High,3,0.026752539014119395,108
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.026752539014119395,108
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.026752539014119395,108
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Low & Unemployment=Low,4,0.026752539014119395,108
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,4,0.026752539014119395,108
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,4,0.026752539014119395,108
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive,4,0.026504830319544218,107
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.026504830319544218,107
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Medium,4,0.026504830319544218,107
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Medium,4,0.026257121624969036,106
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.026257121624969036,106
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,4,0.026257121624969036,106
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Low,4,0.02600941293039386,105
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=High,4,0.02600941293039386,105
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.02600941293039386,105
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low,4,0.02600941293039386,105
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.02600941293039386,105
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=High,4,0.025761704235818677,104
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,4,0.025761704235818677,104
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.025761704235818677,104
+Exports=High & Inflation=High & Private_Credit=Low,3,0.0255139955412435,103
+Exports=High & Private_Credit=High & Unemployment=High,3,0.0255139955412435,103
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.0255139955412435,103
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low & Unemployment=High,4,0.0255139955412435,103
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.0255139955412435,103
+Exports=Low & Inflation=Low & Unemployment=Medium,3,0.025266286846668318,102
+Exports=Low & Prior_GDP_Growth=Negative/Zero & Private_Credit=Low,3,0.025266286846668318,102
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.025266286846668318,102
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Low,4,0.025266286846668318,102
+Exports=Low & Private_Credit=High & Unemployment=Medium,3,0.02501857815209314,101
+Exports=Medium & Private_Credit=Low & Unemployment=Medium,3,0.02501857815209314,101
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive,4,0.02501857815209314,101
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.02501857815209314,101
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.02501857815209314,101
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,5,0.02501857815209314,101
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.02477086945751796,100
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Negative/Zero,3,0.02477086945751796,100
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.02477086945751796,100
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Low,4,0.02477086945751796,100
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive,4,0.02477086945751796,100
+Exports=Medium & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.02452316076294278,99
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=Medium,4,0.02452316076294278,99
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.02452316076294278,99
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium & Unemployment=Low,4,0.02452316076294278,99
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.02452316076294278,99
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High & Unemployment=Medium,5,0.02452316076294278,99
+Exports=High & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.0242754520683676,98
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.0242754520683676,98
+Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=High,3,0.0242754520683676,98
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.0242754520683676,98
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.0242754520683676,98
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,5,0.0242754520683676,98
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High & Unemployment=Low,4,0.02402774337379242,97
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.02402774337379242,97
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.02378003467921724,96
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.02378003467921724,96
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive,3,0.023532325984642062,95
+Exports=Low & Inflation=Low & Private_Credit=High,3,0.023532325984642062,95
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive,3,0.023532325984642062,95
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,4,0.023532325984642062,95
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.023532325984642062,95
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.023532325984642062,95
+Exports=High & Inflation=Medium & Private_Credit=High & Unemployment=Medium,4,0.02328461729006688,94
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Medium & Unemployment=High,4,0.02328461729006688,94
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.02328461729006688,94
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.02328461729006688,94
+Exports=High & Inflation=Low & Prior_GDP_Growth=Negative/Zero,3,0.023036908595491703,93
+Exports=Low & GDP_Growth_Outcome=Negative/Zero & Private_Credit=Low,3,0.023036908595491703,93
+Exports=Medium & Inflation=Low & Unemployment=Low,3,0.023036908595491703,93
+Exports=Medium & Inflation=Medium & Private_Credit=Low,3,0.023036908595491703,93
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.023036908595491703,93
+GDP_Growth_Outcome=Negative/Zero & Inflation=Low & Prior_GDP_Growth=Low Positive,3,0.023036908595491703,93
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive & Unemployment=Medium,3,0.023036908595491703,93
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.023036908595491703,93
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.023036908595491703,93
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,5,0.023036908595491703,93
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=Low & Unemployment=High,3,0.02278919990091652,92
+Inflation=Low & Private_Credit=Medium & Unemployment=Low,3,0.02278919990091652,92
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,4,0.02278919990091652,92
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=Low,4,0.02278919990091652,92
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,4,0.02278919990091652,92
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Medium & Unemployment=Medium,4,0.02278919990091652,92
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium & Prior_GDP_Growth=Low Positive,3,0.022541491206341344,91
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.022541491206341344,91
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.022541491206341344,91
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.022541491206341344,91
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=High,4,0.022541491206341344,91
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium & Private_Credit=High,3,0.022293782511766162,90
+Inflation=High & Prior_GDP_Growth=Negative/Zero & Private_Credit=Low,3,0.022293782511766162,90
+Inflation=Low & Private_Credit=Low & Unemployment=High,3,0.022293782511766162,90
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.022293782511766162,90
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.022293782511766162,90
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=High,4,0.022293782511766162,90
+Exports=Low & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.022293782511766162,90
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=High,4,0.022293782511766162,90
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.022293782511766162,90
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.022293782511766162,90
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.022293782511766162,90
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=High,4,0.022293782511766162,90
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low & Unemployment=High,4,0.022046073817190984,89
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Low,4,0.021798365122615803,88
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.021798365122615803,88
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.021798365122615803,88
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Low,4,0.021798365122615803,88
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=High & Unemployment=High,5,0.021798365122615803,88
+GDP_Growth_Outcome=Negative/Zero & Inflation=High & Private_Credit=Low,3,0.021550656428040625,87
+Prior_GDP_Growth=Negative/Zero & Private_Credit=High & Unemployment=High,3,0.021550656428040625,87
+Exports=High & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.021550656428040625,87
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.021550656428040625,87
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,4,0.021550656428040625,87
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive,4,0.021550656428040625,87
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=High,4,0.021550656428040625,87
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.021550656428040625,87
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.021550656428040625,87
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Medium,4,0.021550656428040625,87
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.021550656428040625,87
+Exports=High & Inflation=High & Private_Credit=High,3,0.021302947733465444,86
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Unemployment=High,3,0.021302947733465444,86
+Inflation=Low & Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,3,0.021302947733465444,86
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.021302947733465444,86
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=High,4,0.021302947733465444,86
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.021302947733465444,86
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium,4,0.021302947733465444,86
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High,4,0.021302947733465444,86
+Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.021302947733465444,86
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Unemployment=Medium,3,0.021055239038890266,85
+Prior_GDP_Growth=Negative/Zero & Private_Credit=Low & Unemployment=High,3,0.021055239038890266,85
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.021055239038890266,85
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Medium,4,0.021055239038890266,85
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,4,0.021055239038890266,85
+Exports=High & Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,3,0.020807530344315085,84
+Exports=Medium & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.020807530344315085,84
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=High,3,0.020807530344315085,84
+Inflation=Low & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.020807530344315085,84
+Exports=Low & Inflation=High & Private_Credit=Medium & Unemployment=High,4,0.020807530344315085,84
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Medium,4,0.020807530344315085,84
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.020807530344315085,84
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.020807530344315085,84
+GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=Low & Unemployment=Low,4,0.020807530344315085,84
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low & Unemployment=Low,4,0.020807530344315085,84
+Prior_GDP_Growth=Negative/Zero & Private_Credit=High & Unemployment=Medium,3,0.020559821649739907,83
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Medium,4,0.020559821649739907,83
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,5,0.020559821649739907,83
+Exports=High & Inflation=High & Unemployment=Low,3,0.020312112955164725,82
+Exports=Low & Inflation=High & Prior_GDP_Growth=Negative/Zero,3,0.020312112955164725,82
+Exports=Low & Inflation=Medium & Private_Credit=High,3,0.020312112955164725,82
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=High,4,0.020312112955164725,82
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.020312112955164725,82
+Exports=Medium & Inflation=High & Private_Credit=Low & Unemployment=Low,4,0.020312112955164725,82
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.020312112955164725,82
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.020312112955164725,82
+Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.020312112955164725,82
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Inflation=Medium,3,0.020064404260589547,81
+GDP_Growth_Outcome=Negative/Zero & Inflation=High & Unemployment=High,3,0.020064404260589547,81
+Inflation=High & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.020064404260589547,81
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.020064404260589547,81
+Exports=Medium & Inflation=Low & Private_Credit=High & Unemployment=Medium,4,0.020064404260589547,81
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.020064404260589547,81
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,5,0.020064404260589547,81
+GDP_Growth_Outcome=Negative/Zero & Inflation=Low & Private_Credit=High,3,0.019816695566014366,80
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive & Unemployment=High,3,0.019816695566014366,80
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.019816695566014366,80
+Exports=High & Inflation=Low & Private_Credit=Medium & Unemployment=Medium,4,0.019816695566014366,80
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=Low,4,0.019816695566014366,80
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=Low,4,0.019816695566014366,80
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Low,4,0.019816695566014366,80
+Exports=Low & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.019816695566014366,80
+Exports=Low & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.019816695566014366,80
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.019816695566014366,80
+GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=High & Unemployment=Medium,4,0.019816695566014366,80
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,5,0.019816695566014366,80
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,5,0.019816695566014366,80
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero,3,0.019568986871439188,79
+Exports=Medium & Private_Credit=High & Unemployment=Low,3,0.019568986871439188,79
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.019568986871439188,79
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.019568986871439188,79
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Medium,4,0.019568986871439188,79
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive,4,0.019568986871439188,79
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.019568986871439188,79
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.019568986871439188,79
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,5,0.019568986871439188,79
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,5,0.019568986871439188,79
+Exports=High & GDP_Growth_Outcome=Low Positive & Private_Credit=Low,3,0.019321278176864007,78
+Exports=Medium & Inflation=Low & Private_Credit=Low,3,0.019321278176864007,78
+Inflation=Medium & Private_Credit=Low & Unemployment=Medium,3,0.019321278176864007,78
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Medium,4,0.019321278176864007,78
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium,4,0.019321278176864007,78
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Medium & Unemployment=High,4,0.019321278176864007,78
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,4,0.019321278176864007,78
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=High,4,0.019321278176864007,78
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Low,5,0.019321278176864007,78
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low & Unemployment=Low,5,0.019321278176864007,78
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low,5,0.019321278176864007,78
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.019321278176864007,78
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,3,0.01907356948228883,77
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=High & Unemployment=Medium,3,0.01907356948228883,77
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.01907356948228883,77
+Exports=High & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.01907356948228883,77
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive,4,0.01907356948228883,77
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive,4,0.01907356948228883,77
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.01907356948228883,77
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,4,0.01907356948228883,77
+GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=High,3,0.018825860787713648,76
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=Negative/Zero,3,0.018825860787713648,76
+Inflation=High & Private_Credit=High & Unemployment=High,3,0.018825860787713648,76
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=Low Positive,4,0.018825860787713648,76
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.018825860787713648,76
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Low,4,0.018825860787713648,76
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,4,0.018825860787713648,76
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.018825860787713648,76
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,5,0.018825860787713648,76
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=High,3,0.01857815209313847,75
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive & Unemployment=Low,3,0.01857815209313847,75
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=Medium,4,0.01857815209313847,75
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Medium,4,0.01857815209313847,75
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Medium,4,0.01857815209313847,75
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.01857815209313847,75
+Exports=Medium & Inflation=Medium & Private_Credit=Medium & Unemployment=Low,4,0.01857815209313847,75
+Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.01857815209313847,75
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01857815209313847,75
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Medium & Unemployment=High,4,0.01857815209313847,75
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.01857815209313847,75
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.01857815209313847,75
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.01857815209313847,75
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,6,0.01857815209313847,75
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Private_Credit=High,3,0.01833044339856329,74
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.01833044339856329,74
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=High & Unemployment=Low,3,0.01833044339856329,74
+Exports=High & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low,4,0.01833044339856329,74
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.01833044339856329,74
+Exports=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.01833044339856329,74
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,4,0.01833044339856329,74
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.01833044339856329,74
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.01833044339856329,74
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.01833044339856329,74
+Exports=Medium & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.01833044339856329,74
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.01833044339856329,74
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium & Unemployment=Medium,4,0.01833044339856329,74
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,5,0.01833044339856329,74
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Low & Unemployment=Low,5,0.01833044339856329,74
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Inflation=Medium,3,0.01808273470398811,73
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium,4,0.01808273470398811,73
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.01808273470398811,73
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=High,4,0.01808273470398811,73
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low,5,0.01808273470398811,73
+Exports=High & Inflation=Medium & Private_Credit=Low,3,0.01783502600941293,72
+Exports=Low & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.01783502600941293,72
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,3,0.01783502600941293,72
+GDP_Growth_Outcome=Negative/Zero & Prior_GDP_Growth=Negative/Zero & Private_Credit=Low,3,0.01783502600941293,72
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=High,3,0.01783502600941293,72
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=Low,4,0.01783502600941293,72
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=Medium,4,0.01783502600941293,72
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=High,4,0.01783502600941293,72
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Low & Unemployment=Low,4,0.01783502600941293,72
+Exports=High & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.01783502600941293,72
+Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.01783502600941293,72
+Exports=Low & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.01783502600941293,72
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=High,4,0.01783502600941293,72
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.01783502600941293,72
+Exports=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.01783502600941293,72
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High & Unemployment=High,4,0.01783502600941293,72
+Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Low,4,0.01783502600941293,72
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Inflation=Low,3,0.01758731731483775,71
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Negative/Zero,3,0.01758731731483775,71
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,3,0.01758731731483775,71
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,3,0.01758731731483775,71
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Private_Credit=Medium,4,0.01758731731483775,71
+Exports=High & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01758731731483775,71
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Low & Unemployment=Low,4,0.01758731731483775,71
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.01758731731483775,71
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Medium,4,0.01758731731483775,71
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.01758731731483775,71
+Exports=Medium & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.01758731731483775,71
+Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.01758731731483775,71
+Exports=Medium & Inflation=Medium & Private_Credit=High & Unemployment=High,4,0.01758731731483775,71
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=High & Unemployment=Low,4,0.01758731731483775,71
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,5,0.01758731731483775,71
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero,3,0.01733960862026257,70
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium & Unemployment=High,3,0.01733960862026257,70
+Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium & Unemployment=Medium,3,0.01733960862026257,70
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Low,4,0.01733960862026257,70
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01733960862026257,70
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low,4,0.01733960862026257,70
+Exports=Medium & Inflation=High & Private_Credit=Medium & Unemployment=High,4,0.01733960862026257,70
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01733960862026257,70
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,4,0.01733960862026257,70
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,5,0.01733960862026257,70
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,5,0.01733960862026257,70
+Exports=Medium & Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium,3,0.017091899925687392,69
+Inflation=Medium & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.017091899925687392,69
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Low,4,0.017091899925687392,69
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.017091899925687392,69
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low,5,0.017091899925687392,69
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Private_Credit=Medium,3,0.01684419123111221,68
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01684419123111221,68
+Exports=Low & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=High,4,0.01684419123111221,68
+Exports=Medium & GDP_Growth_Outcome=High Positive & Inflation=High & Unemployment=Medium,4,0.01684419123111221,68
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Medium,4,0.01684419123111221,68
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.01684419123111221,68
+GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Medium & Unemployment=High,4,0.01684419123111221,68
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.01684419123111221,68
+GDP_Growth_Outcome=Low Positive & Inflation=Medium & Private_Credit=Medium & Unemployment=Medium,4,0.01684419123111221,68
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.01684419123111221,68
+Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=High & Unemployment=Medium,4,0.01684419123111221,68
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Medium,5,0.01684419123111221,68
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,5,0.01684419123111221,68
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero,3,0.016596482536537033,67
+Exports=Low & GDP_Growth_Outcome=Negative/Zero & Inflation=High,3,0.016596482536537033,67
+Exports=Medium & Inflation=Medium & Prior_GDP_Growth=Negative/Zero,3,0.016596482536537033,67
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.016596482536537033,67
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.016596482536537033,67
+Exports=Low & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium,4,0.016596482536537033,67
+Exports=Low & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.016596482536537033,67
+Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.016596482536537033,67
+Exports=Medium & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.016596482536537033,67
+GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.016596482536537033,67
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Low,4,0.016596482536537033,67
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Low,5,0.016596482536537033,67
+Exports=Low & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Low,5,0.016596482536537033,67
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,5,0.016596482536537033,67
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero,3,0.01634877384196185,66
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium & Unemployment=Medium,3,0.01634877384196185,66
+Exports=High & GDP_Growth_Outcome=High Positive & Inflation=Low & Prior_GDP_Growth=Low Positive,4,0.01634877384196185,66
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.01634877384196185,66
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=High Positive,4,0.01634877384196185,66
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=High & Unemployment=High,4,0.01634877384196185,66
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.01634877384196185,66
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,5,0.01634877384196185,66
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Low,5,0.01634877384196185,66
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,5,0.01634877384196185,66
+Exports=High & GDP_Growth_Outcome=Negative/Zero & Unemployment=Low,3,0.016101065147386674,65
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Unemployment=Medium,3,0.016101065147386674,65
+Exports=Medium & Inflation=High & Private_Credit=High,3,0.016101065147386674,65
+GDP_Growth_Outcome=Negative/Zero & Private_Credit=Medium & Unemployment=Medium,3,0.016101065147386674,65
+Inflation=Low & Private_Credit=Low & Unemployment=Medium,3,0.016101065147386674,65
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Private_Credit=High,4,0.016101065147386674,65
+Exports=Low & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.016101065147386674,65
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium,4,0.016101065147386674,65
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Medium,4,0.016101065147386674,65
+Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Low,4,0.016101065147386674,65
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.016101065147386674,65
+Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Medium,4,0.016101065147386674,65
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=High & Private_Credit=Low & Unemployment=Medium,5,0.016101065147386674,65
+GDP_Growth_Outcome=Negative/Zero & Inflation=High & Prior_GDP_Growth=Low Positive,3,0.015853356452811492,64
+GDP_Growth_Outcome=Negative/Zero & Inflation=High & Prior_GDP_Growth=Negative/Zero,3,0.015853356452811492,64
+GDP_Growth_Outcome=Negative/Zero & Inflation=Medium & Unemployment=Low,3,0.015853356452811492,64
+Inflation=Medium & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.015853356452811492,64
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=High,4,0.015853356452811492,64
+Exports=Medium & Inflation=Medium & Private_Credit=Medium & Unemployment=High,4,0.015853356452811492,64
+GDP_Growth_Outcome=High Positive & Inflation=Medium & Private_Credit=Medium & Unemployment=High,4,0.015853356452811492,64
+Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=Low,4,0.015853356452811492,64
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=High,4,0.015853356452811492,64
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium,5,0.015853356452811492,64
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=High,5,0.015853356452811492,64
+Exports=High & Prior_GDP_Growth=Negative/Zero & Unemployment=High,3,0.015605647758236314,63
+Exports=Low & GDP_Growth_Outcome=Negative/Zero & Unemployment=High,3,0.015605647758236314,63
+Exports=Medium & Prior_GDP_Growth=Negative/Zero & Unemployment=Medium,3,0.015605647758236314,63
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero & Private_Credit=High,3,0.015605647758236314,63
+GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium,3,0.015605647758236314,63
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Negative/Zero,3,0.015605647758236314,63
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium,3,0.015605647758236314,63
+GDP_Growth_Outcome=Negative/Zero & Inflation=Low & Unemployment=Medium,3,0.015605647758236314,63
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=High,4,0.015605647758236314,63
+Exports=High & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.015605647758236314,63
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Medium & Unemployment=High,4,0.015605647758236314,63
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Low,4,0.015605647758236314,63
+GDP_Growth_Outcome=High Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.015605647758236314,63
+Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.015605647758236314,63
+Exports=Low & GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Low,5,0.015605647758236314,63
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium,5,0.015605647758236314,63
+Exports=Medium & GDP_Growth_Outcome=Negative/Zero & Inflation=High,3,0.015357939063661135,62
+Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium & Unemployment=High,3,0.015357939063661135,62
+Exports=High & GDP_Growth_Outcome=Low Positive & Inflation=Medium & Unemployment=Low,4,0.015357939063661135,62
+Exports=High & GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.015357939063661135,62
+Exports=High & Inflation=Low & Prior_GDP_Growth=High Positive & Private_Credit=Medium,4,0.015357939063661135,62
+Exports=High & Inflation=Medium & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.015357939063661135,62
+Exports=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,4,0.015357939063661135,62
+Exports=Low & GDP_Growth_Outcome=High Positive & Inflation=Medium & Unemployment=Medium,4,0.015357939063661135,62
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=Low & Unemployment=Medium,4,0.015357939063661135,62
+Exports=Low & Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Low,4,0.015357939063661135,62
+Exports=Medium & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=Low Positive & Unemployment=High,4,0.015357939063661135,62
+Exports=Medium & GDP_Growth_Outcome=High Positive & Private_Credit=High & Unemployment=High,4,0.015357939063661135,62
+Exports=Medium & GDP_Growth_Outcome=Low Positive & Inflation=Low & Private_Credit=Medium,4,0.015357939063661135,62
+Exports=Medium & Inflation=High & Private_Credit=Low & Unemployment=High,4,0.015357939063661135,62
+Exports=Medium & Inflation=Low & Private_Credit=Medium & Unemployment=High,4,0.015357939063661135,62
+Exports=Medium & Inflation=Medium & Private_Credit=High & Unemployment=Medium,4,0.015357939063661135,62
+Exports=Low & Private_Credit=High & Unemployment=High,3,0.015110230369085955,61
+GDP_Growth_Outcome=Negative/Zero & Inflation=High & Private_Credit=Medium,3,0.015110230369085955,61
+Inflation=Medium & Prior_GDP_Growth=Negative/Zero & Private_Credit=Medium,3,0.015110230369085955,61
+Exports=High & GDP_Growth_Outcome=High Positive & Private_Credit=Low & Unemployment=High,4,0.015110230369085955,61
+Exports=High & Inflation=High & Private_Credit=Medium & Unemployment=Medium,4,0.015110230369085955,61
+Exports=High & Inflation=Low & Prior_GDP_Growth=High Positive & Unemployment=Medium,4,0.015110230369085955,61
+Exports=High & Inflation=Medium & Prior_GDP_Growth=Low Positive & Unemployment=Low,4,0.015110230369085955,61
+Exports=Low & GDP_Growth_Outcome=Low Positive & Private_Credit=Medium & Unemployment=Low,4,0.015110230369085955,61
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Low,4,0.015110230369085955,61
+GDP_Growth_Outcome=Low Positive & Inflation=High & Prior_GDP_Growth=Low Positive & Unemployment=Medium,4,0.015110230369085955,61
+GDP_Growth_Outcome=Low Positive & Inflation=High & Private_Credit=Low & Unemployment=Medium,4,0.015110230369085955,61
+GDP_Growth_Outcome=Low Positive & Prior_GDP_Growth=Low Positive & Private_Credit=Low & Unemployment=Medium,4,0.015110230369085955,61
+Inflation=Medium & Prior_GDP_Growth=Low Positive & Private_Credit=Medium & Unemployment=Medium,4,0.015110230369085955,61
+Exports=Low & GDP_Growth_Outcome=High Positive & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High,5,0.015110230369085955,61

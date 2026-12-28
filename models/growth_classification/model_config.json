@@ -1,0 +1,212 @@
+{
+  "created_at_utc": "2026-12-27T23:10:58.856657+00:00",
+  "script": "scripts/train_evaluate_models.py",
+  "random_state": 42,
+  "test_used_for_selection": false,
+  "selection_metric": "macro_f1",
+  "selection_tiebreakers": [
+    "balanced_accuracy",
+    "zero_negative_f1",
+    "accuracy"
+  ],
+  "selection_rule": "Highest validation macro F1; tie-break by validation balanced accuracy, then validation Zero/Negative F1, then validation accuracy, then fixed model-name order.",
+  "class_weight": "balanced",
+  "resampling": "none",
+  "probability_threshold": 0.5,
+  "decision_rule": "Predict Positive Growth when predicted probability of Positive Growth >= 0.5, otherwise Zero/Negative Growth (default sklearn predict).",
+  "class_labels": {
+    "0": "Zero/Negative Growth",
+    "1": "Positive Growth"
+  },
+  "feature_names": [
+    "growth_lag1_pct",
+    "inflation_lag1_pct",
+    "credit_lag1_pct_gdp",
+    "unemployment_lag1_pct",
+    "exports_lag1_pct_gdp",
+    "real_interest_lag1_pct",
+    "log_gdp_per_capita_lag1",
+    "population_growth_lag1_pct",
+    "missingindicator_growth_lag1_pct",
+    "missingindicator_inflation_lag1_pct",
+    "missingindicator_credit_lag1_pct_gdp",
+    "missingindicator_unemployment_lag1_pct",
+    "missingindicator_exports_lag1_pct_gdp",
+    "missingindicator_real_interest_lag1_pct",
+    "missingindicator_log_gdp_per_capita_lag1",
+    "missingindicator_population_growth_lag1_pct"
+  ],
+  "raw_feature_columns": [
+    "growth_lag1_pct",
+    "inflation_lag1_pct",
+    "credit_lag1_pct_gdp",
+    "unemployment_lag1_pct",
+    "exports_lag1_pct_gdp",
+    "real_interest_lag1_pct",
+    "log_gdp_per_capita_lag1",
+    "population_growth_lag1_pct"
+  ],
+  "n_features": 16,
+  "preprocessing_pipeline": {
+    "source_path": "data\\processed\\ml\\preprocessing_pipeline.joblib",
+    "copied_reference_path": "models\\growth_classification\\preprocessing_pipeline_reference.joblib",
+    "sha256": "e994d3922a3033a67fe2d9931e262dddeb96aead297761e47b8cb6902cca050a",
+    "note": "Fitted previously on training data only; loaded and verified to reproduce all processed splits. Models take its 16 processed feature columns in exact order."
+  },
+  "baseline": {
+    "majority_class": 1,
+    "majority_class_label": "Positive Growth",
+    "majority_class_source": "training split only"
+  },
+  "models": {
+    "decision_tree": {
+      "model_path": "models\\growth_classification\\decision_tree_best.joblib",
+      "selected_params": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      },
+      "grid_size": 144,
+      "selected_validation_rank": 1,
+      "selected_validation_metrics": {
+        "val_accuracy": 0.7961630695443646,
+        "val_balanced_accuracy": 0.6613609967268503,
+        "val_macro_f1": 0.6563175705157418,
+        "val_zero_negative_f1": 0.4370860927152318,
+        "val_zero_negative_recall": 0.45454545454545453,
+        "val_zero_negative_precision": 0.42091836734693877,
+        "val_positive_f1": 0.8755490483162518
+      }
+    },
+    "random_forest": {
+      "model_path": "models\\growth_classification\\random_forest_best.joblib",
+      "selected_params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "class_weight": "balanced"
+      },
+      "grid_size": 96,
+      "selected_validation_rank": 1,
+      "selected_validation_metrics": {
+        "val_accuracy": 0.8206235011990408,
+        "val_balanced_accuracy": 0.5707254681755791,
+        "val_macro_f1": 0.58224043715847,
+        "val_zero_negative_f1": 0.26666666666666666,
+        "val_zero_negative_recall": 0.18732782369146006,
+        "val_zero_negative_precision": 0.46258503401360546,
+        "val_positive_f1": 0.8978142076502732
+      }
+    }
+  },
+  "selected_model_based_on_validation": "decision_tree",
+  "versions": {
+    "python": "3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]",
+    "scikit_learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "data_check": {
+    "processed_dir": "data\\processed\\ml",
+    "split_sizes": {
+      "train": 7307,
+      "validation": 2085,
+      "test": 1858
+    },
+    "split_years": {
+      "train": {
+        "min": 1961,
+        "max": 2006,
+        "countries": 205
+      },
+      "validation": {
+        "min": 2007,
+        "max": 2016,
+        "countries": 212
+      },
+      "test": {
+        "min": 2017,
+        "max": 2025,
+        "countries": 211
+      }
+    },
+    "class_counts": {
+      "train": {
+        "Zero/Negative Growth": 1264,
+        "Positive Growth": 6043
+      },
+      "validation": {
+        "Zero/Negative Growth": 363,
+        "Positive Growth": 1722
+      },
+      "test": {
+        "Zero/Negative Growth": 344,
+        "Positive Growth": 1514
+      }
+    },
+    "feature_columns": [
+      "growth_lag1_pct",
+      "inflation_lag1_pct",
+      "credit_lag1_pct_gdp",
+      "unemployment_lag1_pct",
+      "exports_lag1_pct_gdp",
+      "real_interest_lag1_pct",
+      "log_gdp_per_capita_lag1",
+      "population_growth_lag1_pct",
+      "missingindicator_growth_lag1_pct",
+      "missingindicator_inflation_lag1_pct",
+      "missingindicator_credit_lag1_pct_gdp",
+      "missingindicator_unemployment_lag1_pct",
+      "missingindicator_exports_lag1_pct_gdp",
+      "missingindicator_real_interest_lag1_pct",
+      "missingindicator_log_gdp_per_capita_lag1",
+      "missingindicator_population_growth_lag1_pct"
+    ],
+    "raw_feature_columns": [
+      "growth_lag1_pct",
+      "inflation_lag1_pct",
+      "credit_lag1_pct_gdp",
+      "unemployment_lag1_pct",
+      "exports_lag1_pct_gdp",
+      "real_interest_lag1_pct",
+      "log_gdp_per_capita_lag1",
+      "population_growth_lag1_pct"
+    ],
+    "n_features": 16,
+    "pipeline_steps": [
+      "imputer",
+      "scaler"
+    ],
+    "pipeline_sha256": "e994d3922a3033a67fe2d9931e262dddeb96aead297761e47b8cb6902cca050a",
+    "pipeline_feature_names_match_processed": true,
+    "pipeline_consistency": {
+      "train": {
+        "rows": 7307,
+        "pipeline_reproduces_processed": true,
+        "processed_missing_cells": 0,
+        "processed_finite": true
+      },
+      "validation": {
+        "rows": 2085,
+        "pipeline_reproduces_processed": true,
+        "processed_missing_cells": 0,
+        "processed_finite": true
+      },
+      "test": {
+        "rows": 1858,
+        "pipeline_reproduces_processed": true,
+        "processed_missing_cells": 0,
+        "processed_finite": true
+      }
+    },
+    "target_mapping": {
+      "0": "Zero/Negative Growth",
+      "1": "Positive Growth"
+    },
+    "test_used_for_selection": false
+  }
+}

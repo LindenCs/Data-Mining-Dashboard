@@ -1,0 +1,113 @@
+{
+  "raw_lagged_economic_features": [
+    "growth_lag1_pct",
+    "inflation_lag1_pct",
+    "credit_lag1_pct_gdp",
+    "unemployment_lag1_pct",
+    "exports_lag1_pct_gdp",
+    "real_interest_lag1_pct",
+    "log_gdp_per_capita_lag1",
+    "population_growth_lag1_pct"
+  ],
+  "model_input_features": [
+    "growth_lag1_pct",
+    "inflation_lag1_pct",
+    "credit_lag1_pct_gdp",
+    "unemployment_lag1_pct",
+    "exports_lag1_pct_gdp",
+    "real_interest_lag1_pct",
+    "log_gdp_per_capita_lag1",
+    "population_growth_lag1_pct",
+    "missingindicator_growth_lag1_pct",
+    "missingindicator_inflation_lag1_pct",
+    "missingindicator_credit_lag1_pct_gdp",
+    "missingindicator_unemployment_lag1_pct",
+    "missingindicator_exports_lag1_pct_gdp",
+    "missingindicator_real_interest_lag1_pct",
+    "missingindicator_log_gdp_per_capita_lag1",
+    "missingindicator_population_growth_lag1_pct"
+  ],
+  "n_model_input_features": 16,
+  "feature_notes": {
+    "economic_features_first_8": "First 8 columns are the imputed and StandardScaler-transformed lagged predictors.",
+    "missing_indicators_next_8": "Final 8 columns are StandardScaler-transformed missing indicators learned on the training split.",
+    "feature_order_must_be_preserved": true
+  },
+  "class_labels": {
+    "0": "Zero/Negative Growth",
+    "1": "Positive Growth"
+  },
+  "positive_class_id": 1,
+  "zero_negative_class_id": 0,
+  "positive_class_definition": "GDP growth > 0",
+  "zero_negative_class_definition": "GDP growth <= 0",
+  "dataset_feature_definitions": [
+    {
+      "feature": "growth_lag1_pct",
+      "definition": "Real GDP growth, annual %, in year t-1",
+      "source": "Official WDI NY.GDP.MKTP.KD.ZG",
+      "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+      "rationale": "Short-run growth persistence and business-cycle momentum; prior-year value is known before year t"
+    },
+    {
+      "feature": "inflation_lag1_pct",
+      "definition": "Consumer-price inflation, annual %, in year t-1",
+      "source": "Official WDI FP.CPI.TOTL.ZG",
+      "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+      "rationale": "Prior macroeconomic instability and price pressure"
+    },
+    {
+      "feature": "credit_lag1_pct_gdp",
+      "definition": "Domestic credit to private sector, % of GDP, in year t-1",
+      "source": "Official WDI FS.AST.PRVT.GD.ZS",
+      "transformation": "Explicit lag on country_code and exact year t-1; no interpolation",
+      "rationale": "Financial depth and private-sector credit conditions"
+    },
+    {
+      "feature": "unemployment_lag1_pct",
+      "definition": "Unemployment rate, % of labor force, in year t-1",
+      "source": "Supplied WDI master parquet column unemployment_rate_pct",
+      "transformation": "Explicit lag on country_code and exact year t-1",
+      "rationale": "Prior labor-market slack and demand conditions"
+    },
+    {
+      "feature": "exports_lag1_pct_gdp",
+      "definition": "Exports of goods and services, % of GDP, in year t-1",
+      "source": "Supplied WDI master parquet column exports_pct_gdp",
+      "transformation": "Explicit lag on country_code and exact year t-1",
+      "rationale": "Trade openness and external-demand exposure"
+    },
+    {
+      "feature": "real_interest_lag1_pct",
+      "definition": "Real interest rate, %, in year t-1",
+      "source": "Supplied WDI master parquet column real_interest_rate_pct",
+      "transformation": "Explicit lag on country_code and exact year t-1",
+      "rationale": "Prior monetary and financing conditions"
+    },
+    {
+      "feature": "log_gdp_per_capita_lag1",
+      "definition": "Natural log of GDP per capita (current US$) in year t-1",
+      "source": "Supplied WDI master parquet column gdp_per_capita_usd",
+      "transformation": "Explicit lag on country_code and exact year t-1, then ln(x) for x > 0",
+      "rationale": "Income and development level, with log transform to reduce right skew"
+    },
+    {
+      "feature": "population_growth_lag1_pct",
+      "definition": "Population growth, annual %, in year t-1",
+      "source": "Supplied WDI master parquet column population_growth_rate_pct",
+      "transformation": "Explicit lag on country_code and exact year t-1",
+      "rationale": "Demographic change and domestic demand pressure"
+    }
+  ],
+  "feature_explanations": {
+    "growth_lag1_pct": "Previous-year real GDP growth: captures growth persistence and business-cycle momentum.",
+    "inflation_lag1_pct": "Previous-year consumer-price inflation: captures prior macroeconomic instability and price pressure.",
+    "credit_lag1_pct_gdp": "Previous-year domestic credit to the private sector (% GDP): captures financial depth and credit conditions.",
+    "unemployment_lag1_pct": "Previous-year unemployment: captures labor-market slack and demand conditions.",
+    "exports_lag1_pct_gdp": "Previous-year exports (% GDP): captures trade openness and external-demand exposure.",
+    "real_interest_lag1_pct": "Previous-year real interest rate: captures monetary and financing conditions.",
+    "log_gdp_per_capita_lag1": "Log previous-year GDP per capita: captures income and development level.",
+    "population_growth_lag1_pct": "Previous-year population growth: captures demographic pressure and domestic demand growth.",
+    "missingindicator": "Indicates that the prior-year raw value was missing and was median-imputed from training data; reflects systematic data-availability patterns."
+  }
+}

@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
+
+# Runtime-generated dashboard execution artifacts
+data/execution_runs/
+
+# SQLite runtime sidecar files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Temporary scratch files
+*.tmp
+tmp/
+.tmp_alt/

@@ -1,0 +1,522 @@
+{
+  "execution_id": "development-verification-20261228T102230Z",
+  "generated_at_utc": "2026-12-28T10:22:30.755471+00:00",
+  "all_passed": true,
+  "checks": {
+    "saved_models_reloaded": true,
+    "saved_models_reused_without_retraining": true,
+    "apriori_executed_on_uploaded_data": true,
+    "classification_reproduced": true,
+    "association_reproduced": true,
+    "data_quality_reproduced": true,
+    "lag_cross_checks_passed": true,
+    "integrated_rows": 14328,
+    "warehouse_fact_rows": 14328,
+    "mart_fact_rows": 14328,
+    "database_integrity": true,
+    "interpretation_dynamic": true,
+    "zero_python_warnings": true,
+    "reference_artifacts_unchanged": true,
+    "reference_hashes_match_documentation": true
+  },
+  "dataset_hashes": {
+    "historical_economic_growth_kdd_dataset.csv": "4195d673a487a166c554cdc31257cb408cf9a8d8bc0bf68db64763f44d5c384e",
+    "world_bank_inflation_FP.CPI.TOTL.ZG.csv": "da40493a9c5c4a7c3c6cb123089906ae9e86486387dba9a3841207f8c2cf5780",
+    "world_bank_private_sector_credit_FS.AST.PRVT.GD.ZS.csv": "1486b0f505dbf83b1f5e1f1b57c344792884354080bc5aff988dc40653bffaaf"
+  },
+  "saved_model_reload": {
+    "preprocessing_pipeline": true,
+    "decision_tree": true,
+    "random_forest": true
+  },
+  "classification_checks": [
+    {
+      "model": "baseline_majority",
+      "split": "validation",
+      "actual": {
+        "accuracy": 0.8258992805755395,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.4523246650906225
+      },
+      "reference": {
+        "accuracy": 0.8258992805755395,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.4523246650906225
+      },
+      "confusion_matrix_actual": [
+        [
+          0,
+          363
+        ],
+        [
+          0,
+          1722
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          0,
+          363
+        ],
+        [
+          0,
+          1722
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "model": "baseline_majority",
+      "split": "test",
+      "actual": {
+        "accuracy": 0.8148546824542519,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.4489916963226572
+      },
+      "reference": {
+        "accuracy": 0.8148546824542519,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.4489916963226572
+      },
+      "confusion_matrix_actual": [
+        [
+          0,
+          344
+        ],
+        [
+          0,
+          1514
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          0,
+          344
+        ],
+        [
+          0,
+          1514
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "model": "decision_tree",
+      "split": "validation",
+      "actual": {
+        "accuracy": 0.7961630695443646,
+        "balanced_accuracy": 0.6613609967268503,
+        "macro_f1": 0.6563175705157418
+      },
+      "reference": {
+        "accuracy": 0.7961630695443646,
+        "balanced_accuracy": 0.6613609967268503,
+        "macro_f1": 0.6563175705157418
+      },
+      "confusion_matrix_actual": [
+        [
+          165,
+          198
+        ],
+        [
+          227,
+          1495
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          165,
+          198
+        ],
+        [
+          227,
+          1495
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "model": "decision_tree",
+      "split": "test",
+      "actual": {
+        "accuracy": 0.7163616792249731,
+        "balanced_accuracy": 0.5754757918343523,
+        "macro_f1": 0.5679342418266708
+      },
+      "reference": {
+        "accuracy": 0.7163616792249731,
+        "balanced_accuracy": 0.5754757918343523,
+        "macro_f1": 0.5679342418266708
+      },
+      "confusion_matrix_actual": [
+        [
+          121,
+          223
+        ],
+        [
+          304,
+          1210
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          121,
+          223
+        ],
+        [
+          304,
+          1210
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "model": "random_forest",
+      "split": "validation",
+      "actual": {
+        "accuracy": 0.8206235011990408,
+        "balanced_accuracy": 0.5707254681755791,
+        "macro_f1": 0.58224043715847
+      },
+      "reference": {
+        "accuracy": 0.8206235011990408,
+        "balanced_accuracy": 0.5707254681755791,
+        "macro_f1": 0.58224043715847
+      },
+      "confusion_matrix_actual": [
+        [
+          68,
+          295
+        ],
+        [
+          79,
+          1643
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          68,
+          295
+        ],
+        [
+          79,
+          1643
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "model": "random_forest",
+      "split": "test",
+      "actual": {
+        "accuracy": 0.7944025834230355,
+        "balanced_accuracy": 0.5503517557064299,
+        "macro_f1": 0.5540803735452368
+      },
+      "reference": {
+        "accuracy": 0.7944025834230355,
+        "balanced_accuracy": 0.5503517557064299,
+        "macro_f1": 0.5540803735452368
+      },
+      "confusion_matrix_actual": [
+        [
+          56,
+          288
+        ],
+        [
+          94,
+          1420
+        ]
+      ],
+      "confusion_matrix_reference": [
+        [
+          56,
+          288
+        ],
+        [
+          94,
+          1420
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "association_check": {
+    "counts": {
+      "frequent_itemsets": 998,
+      "frequent_itemsets_by_length": {
+        "1": 18,
+        "2": 135,
+        "3": 442,
+        "4": 356,
+        "5": 46,
+        "6": 1
+      },
+      "generated_rules": 2970,
+      "outcome_consequent_rules": 428,
+      "filtered_ranked_rules": 227,
+      "by_outcome": {
+        "GDP_Growth_Outcome=Negative/Zero": {
+          "count": 3,
+          "max_support": 0.01833044339856329,
+          "max_confidence": 0.39344262295081966,
+          "max_lift": 2.846465714789353,
+          "min_support": 0.015853356452811492,
+          "min_confidence": 0.3162393162393162,
+          "min_lift": 2.287917777165089
+        },
+        "GDP_Growth_Outcome=Low Positive": {
+          "count": 101,
+          "max_support": 0.2613326727768145,
+          "max_confidence": 0.8068181818181819,
+          "max_lift": 1.8719109195402301,
+          "min_support": 0.015605647758236314,
+          "min_confidence": 0.5178571428571429,
+          "min_lift": 1.2014880952380953
+        },
+        "GDP_Growth_Outcome=High Positive": {
+          "count": 123,
+          "max_support": 0.27867228139707706,
+          "max_confidence": 0.7676767676767676,
+          "max_lift": 1.782122548079995,
+          "min_support": 0.015110230369085955,
+          "min_confidence": 0.5187969924812029,
+          "min_lift": 1.2043608157829881
+        }
+      }
+    },
+    "dataset": {
+      "source": "uploaded historical dataset",
+      "raw_rows": 11250,
+      "raw_countries": 214,
+      "raw_year_min": 1961,
+      "raw_year_max": 2025,
+      "analysis_rows": 4037,
+      "excluded_rows": 7213,
+      "excluded_pct": 64.11555555555556,
+      "analysis_countries": 165,
+      "year_min": 1992,
+      "year_max": 2025,
+      "outcome_counts": {
+        "Negative/Zero": 558,
+        "Low Positive": 1740,
+        "High Positive": 1739
+      },
+      "missing_strategy": "complete-case deletion across the five selected lagged indicators and the non-missing current-year GDP growth outcome",
+      "all_entities_individual_countries": true
+    },
+    "same_rule_order": true,
+    "same_observation_counts": true,
+    "max_abs_differences": {
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    "saved_reference_rules_loaded": false,
+    "passed": true
+  },
+  "database_validation": {
+    "warehouse": {
+      "tables": [
+        "dim_country",
+        "dim_year",
+        "fact_economic_indicators",
+        "staging_historical_kdd_dataset",
+        "staging_wb_inflation",
+        "staging_wb_private_sector_credit"
+      ],
+      "row_counts": {
+        "dim_country": 262,
+        "dim_year": 66,
+        "fact_economic_indicators": 14328,
+        "staging_historical_kdd_dataset": 11250,
+        "staging_wb_inflation": 266,
+        "staging_wb_private_sector_credit": 266
+      },
+      "fact_rows": 14328,
+      "duplicate_fact_keys": 0,
+      "all_measures_null_rows": 0,
+      "orphan_country_keys": 0,
+      "orphan_year_keys": 0
+    },
+    "mart": {
+      "tables": [
+        "Dim_Country",
+        "Dim_Year",
+        "Fact_Economic_Indicators"
+      ],
+      "row_counts": {
+        "Dim_Country": 262,
+        "Dim_Year": 66,
+        "Fact_Economic_Indicators": 14328
+      },
+      "fact_rows": 14328,
+      "duplicate_fact_keys": 0,
+      "foreign_key_violations": 0,
+      "country_entity_types": {
+        "Aggregate": 48,
+        "Country": 214
+      },
+      "country_view_rows": 11600,
+      "aggregate_view_rows": 2728,
+      "all_measures_null_rows": 0,
+      "year_min": 1960,
+      "year_max": 2025,
+      "missing_preserved": true
+    },
+    "errors": []
+  },
+  "database_table_counts": {
+    "business_warehouse.db": {
+      "staging_historical_kdd_dataset": 11250,
+      "staging_wb_inflation": 266,
+      "staging_wb_private_sector_credit": 266,
+      "dim_country": 262,
+      "dim_year": 66,
+      "fact_economic_indicators": 14328
+    },
+    "economic_analysis_mart.db": {
+      "Dim_Year": 66,
+      "Dim_Country": 262,
+      "Fact_Economic_Indicators": 14328
+    }
+  },
+  "preparation": {
+    "missing_summary": "                       column  ...  observed_max\n0              gdp_growth_pct  ...    149.972963\n1             growth_lag1_pct  ...    149.972963\n2          inflation_lag1_pct  ...  65374.082084\n3         credit_lag1_pct_gdp  ...   7600.641283\n4       unemployment_lag1_pct  ...     38.800000\n5        exports_lag1_pct_gdp  ...    433.836004\n6      real_interest_lag1_pct  ...    628.319666\n7     log_gdp_per_capita_lag1  ...     12.570721\n8  population_growth_lag1_pct  ...     24.234800\n\n[9 rows x 9 columns]",
+    "outlier_summary": {
+      "outlier_cells": 3454,
+      "unique_rows_with_outliers": 2906,
+      "rows_with_outliers_pct": 25.83111111111111,
+      "treatment": "reported and retained; no rows removed or values capped (historical macroeconomic extremes represent genuine episodes)"
+    },
+    "outcome_outlier_summary": {
+      "outlier_cells": 823,
+      "unique_rows_with_outliers": 823,
+      "rows_with_outliers_pct": 7.315555555555556,
+      "treatment": "reported and retained; no rows removed or values capped (historical macroeconomic extremes represent genuine episodes)"
+    },
+    "cross_checks": {
+      "inflation": {
+        "overlap_rows": 11250,
+        "observed_pairs": 8779,
+        "missing_pairs": 2471,
+        "matching_values": 8779,
+        "mismatched_values": 0,
+        "matching_pct": 100.0,
+        "max_abs_diff": 0.0,
+        "all_observed_values_match": true,
+        "lag_rule": "uploaded official year t-1 value compared with prepared historical lagged column at year t (missing pairs excluded from the match rate)"
+      },
+      "private_sector_credit": {
+        "overlap_rows": 11250,
+        "observed_pairs": 7456,
+        "missing_pairs": 3794,
+        "matching_values": 7456,
+        "mismatched_values": 0,
+        "matching_pct": 100.0,
+        "max_abs_diff": 0.0,
+        "all_observed_values_match": true,
+        "lag_rule": "uploaded official year t-1 value compared with prepared historical lagged column at year t (missing pairs excluded from the match rate)"
+      }
+    },
+    "treatment": {
+      "missing_features": "Rows with fewer than 3 observed lagged predictors are unusable and excluded; remaining missing values are handled inside the saved classification preprocessing pipeline and excluded from complete-case association mining. No imputation is fit on uploaded data.",
+      "outliers": "Reported with IQR diagnostics and retained without removal or capping to preserve genuine historical macroeconomic extremes.",
+      "duplicates": "Duplicate country-year rows are identified and only the first occurrence is retained.",
+      "identifiers": "Country codes must be three uppercase letters, years must be valid, and every retained row must represent an individual country with region and income-group metadata."
+    }
+  },
+  "transformation": {
+    "common_keys": [
+      "Country Code",
+      "Year"
+    ],
+    "measures": [
+      "GDP Growth",
+      "Inflation",
+      "Private Sector Credit"
+    ],
+    "grain": "one entity-year row",
+    "rows": 14328,
+    "entities": 262,
+    "years": 66,
+    "year_min": 1960,
+    "year_max": 2025,
+    "all_null_measure_rows_dropped": true,
+    "missing_preserved_as_null": true,
+    "lag_cross_checks": {
+      "inflation": {
+        "overlap_rows": 11250,
+        "observed_pairs": 8779,
+        "missing_pairs": 2471,
+        "matching_values": 8779,
+        "mismatched_values": 0,
+        "matching_pct": 100.0,
+        "max_abs_diff": 0.0,
+        "all_observed_values_match": true,
+        "lag_rule": "uploaded official year t-1 value compared with prepared historical lagged column at year t (missing pairs excluded from the match rate)"
+      },
+      "private_sector_credit": {
+        "overlap_rows": 11250,
+        "observed_pairs": 7456,
+        "missing_pairs": 3794,
+        "matching_values": 7456,
+        "mismatched_values": 0,
+        "matching_pct": 100.0,
+        "max_abs_diff": 0.0,
+        "all_observed_values_match": true,
+        "lag_rule": "uploaded official year t-1 value compared with prepared historical lagged column at year t (missing pairs excluded from the match rate)"
+      }
+    }
+  },
+  "interpretation": {
+    "data_quality_findings": [
+      "The uploaded historical panel contains 11,250 raw rows across 214 countries (1961\u20132025); 11,250 rows remained usable after validation (0 unusable, 0.00%).",
+      "Duplicate country-year rows detected: 0; rows with fewer than 3 observed lagged predictors excluded: 0; label/outcome inconsistencies: 0; recomputed chronological split mismatches: 0.",
+      "IQR diagnostics flag 3,454 outlier cells across 2,906 rows (25.83%); these are reported and retained, not capped or removed.",
+      "WDI inflation and private-sector credit series were validated and integrated on Country Code + Year; inflation missing cells: 34.24%, private-sector credit missing cells: 43.29%. Missing measures remain SQL NULL in the warehouse and mart."
+    ],
+    "classification_findings": [
+      "Saved Decision Tree model reused without retraining: validation accuracy 0.7962, balanced accuracy 0.6614, macro F1 0.6563; test accuracy 0.7164, balanced accuracy 0.5755, macro F1 0.5679.",
+      "Majority baseline (majority class learned from the current training split: Positive Growth) test macro F1 0.4490 and balanced accuracy 0.5000; the model's minority-class (Zero/Negative Growth) test recall is 0.3517 versus baseline 0.0000.",
+      "Decision Tree test macro F1 0.5679 versus Random Forest 0.5541; validation macro F1 was 0.6563 (Decision Tree) versus 0.5822 (Random Forest).",
+      "Top saved Decision Tree feature importances: growth_lag1_pct (0.8058); missingindicator_inflation_lag1_pct (0.0995); population_growth_lag1_pct (0.0515).",
+      "Training vs test accuracy gap: Decision Tree 0.7538 \u2192 0.7164; Random Forest 0.9993 \u2192 0.7944.",
+      "The saved Random Forest shows a large train-to-test accuracy gap, consistent with overfitting; the reference workflow selected the Decision Tree on validation macro F1."
+    ],
+    "association_findings": [
+      "Negative/Zero: 3 filtered rule(s); top-ranked: Prior_GDP_Growth=Negative/Zero & Private_Credit=Low -> GDP_Growth_Outcome=Negative/Zero (support 1.78%, confidence 39.3%, lift 2.85, N=72).",
+      "Low Positive: 101 filtered rule(s); top-ranked: Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium -> GDP_Growth_Outcome=Low Positive (support 3.52%, confidence 80.7%, lift 1.87, N=142).",
+      "High Positive: 123 filtered rule(s); top-ranked: Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium -> GDP_Growth_Outcome=High Positive (support 1.88%, confidence 76.8%, lift 1.78, N=76).",
+      "Apriori was executed fresh on the uploaded data: 998 frequent itemsets, 2,970 generated rules, 227 filtered/ranked outcome-consequent rules (min support 0.015, min confidence 0.3, min lift 1.2).",
+      "Complete-case mining retained 4,037 of 11,250 rows (35.88%), covering 165 of 214 countries and 1992\u20132025.",
+      "Dominance diagnostics: max top-country share 37.7%, max top-decade share 73.6%, max top-year share 18.2%; 15 rule(s) exceed 20% top-country share and 56 exceed 50% top-decade share.",
+      "Threshold sensitivity: filtered rules fall from 227 at min support 0.015 to 52 at min support 0.05 (Negative/Zero rules 3 \u2192 0), indicating sensitivity of rarer patterns."
+    ],
+    "limitations": [
+      "Classification metrics evaluate saved reference models on the uploaded panel's chronological splits; they do not constitute retraining or prove causal relationships.",
+      "Historical lagged predictors have substantial missingness; the saved classification pipeline imputes using training-reference medians, while Apriori uses complete-case deletion, so the two analyses use different samples.",
+      "Association rules are descriptive, sample-dependent, and not causal; complete-case selection can bias toward better-reporting countries and later years.",
+      "Outliers are retained because extreme macroeconomic episodes are real historical observations; metrics and rules can be sensitive to them.",
+      "World Bank historical values include revisions and provisional recent-year values; results are conditional on the uploaded dataset versions.",
+      "Apriori thresholds are fixed by the established methodology; threshold sensitivity shows how counts change under stricter support/confidence settings.",
+      "The saved model schema requires exactly the eight lagged macroeconomic features; if uploaded data use a different feature schema, the saved model cannot be applied."
+    ],
+    "business_implications": [
+      "Classification provides a reproducible screening view of whether lagged macroeconomic conditions are associated with positive versus zero/negative GDP growth, but minority-class recall and class imbalance limit operational use.",
+      "Association rules highlight recurring combinations of prior-year growth, inflation, private credit, unemployment, and exports linked to growth categories; these patterns are candidates for further investigation, not causal claims.",
+      "Data-quality reporting shows where incomplete reporting constrains analysis, especially for associations involving lagged labor-market and credit indicators.",
+      "The warehouse and data mart preserve country-year measures for business intelligence queries over the uploaded historical coverage while keeping missing values distinct from zero."
+    ],
+    "generated_from_execution_id": "development-verification-20261228T102230Z"
+  },
+  "pipeline_meta": {
+    "model_retrained": false,
+    "saved_model_reuse_only": true,
+    "apriori_executed_on_uploaded_data": true,
+    "saved_reference_rules_loaded": false,
+    "reference_association_artifacts_modified": false,
+    "reference_classification_artifacts_modified": false
+  },
+  "warnings": []
+}

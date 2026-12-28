@@ -1,0 +1,360 @@
+{
+  "generated_at_utc": "2026-12-28T10:22:37.272804+00:00",
+  "dataset": {
+    "source": "uploaded historical dataset",
+    "raw_rows": 11250,
+    "raw_countries": 214,
+    "raw_year_min": 1961,
+    "raw_year_max": 2025,
+    "analysis_rows": 4037,
+    "excluded_rows": 7213,
+    "excluded_pct": 64.11555555555556,
+    "analysis_countries": 165,
+    "year_min": 1992,
+    "year_max": 2025,
+    "outcome_counts": {
+      "Negative/Zero": 558,
+      "Low Positive": 1740,
+      "High Positive": 1739
+    },
+    "missing_strategy": "complete-case deletion across the five selected lagged indicators and the non-missing current-year GDP growth outcome",
+    "all_entities_individual_countries": true
+  },
+  "apriori_configuration": {
+    "library": {
+      "mlxtend": "0.25.0"
+    },
+    "min_support": 0.015,
+    "min_confidence": 0.3,
+    "min_lift": 1.2,
+    "min_support_observations": 61,
+    "max_len": null,
+    "random_seed": 42
+  },
+  "counts": {
+    "frequent_itemsets": 998,
+    "frequent_itemsets_by_length": {
+      "1": 18,
+      "2": 135,
+      "3": 442,
+      "4": 356,
+      "5": 46,
+      "6": 1
+    },
+    "generated_rules": 2970,
+    "outcome_consequent_rules": 428,
+    "filtered_ranked_rules": 227,
+    "by_outcome": {
+      "GDP_Growth_Outcome=Negative/Zero": {
+        "count": 3,
+        "max_support": 0.01833044339856329,
+        "max_confidence": 0.39344262295081966,
+        "max_lift": 2.846465714789353,
+        "min_support": 0.015853356452811492,
+        "min_confidence": 0.3162393162393162,
+        "min_lift": 2.287917777165089
+      },
+      "GDP_Growth_Outcome=Low Positive": {
+        "count": 101,
+        "max_support": 0.2613326727768145,
+        "max_confidence": 0.8068181818181819,
+        "max_lift": 1.8719109195402301,
+        "min_support": 0.015605647758236314,
+        "min_confidence": 0.5178571428571429,
+        "min_lift": 1.2014880952380953
+      },
+      "GDP_Growth_Outcome=High Positive": {
+        "count": 123,
+        "max_support": 0.27867228139707706,
+        "max_confidence": 0.7676767676767676,
+        "max_lift": 1.782122548079995,
+        "min_support": 0.015110230369085955,
+        "min_confidence": 0.5187969924812029,
+        "min_lift": 1.2043608157829881
+      }
+    }
+  },
+  "top_rules_by_outcome": [
+    {
+      "outcome": "GDP_Growth_Outcome=Negative/Zero",
+      "rank_within_outcome": 1,
+      "antecedents": "Prior_GDP_Growth=Negative/Zero & Private_Credit=Low",
+      "consequents": "GDP_Growth_Outcome=Negative/Zero",
+      "support": 0.01783502600941293,
+      "confidence": 0.39344262295081966,
+      "lift": 2.846465714789353,
+      "n_observations": 72
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Negative/Zero",
+      "rank_within_outcome": 2,
+      "antecedents": "Inflation=High & Prior_GDP_Growth=Negative/Zero",
+      "consequents": "GDP_Growth_Outcome=Negative/Zero",
+      "support": 0.015853356452811492,
+      "confidence": 0.36158192090395475,
+      "lift": 2.61596095822449,
+      "n_observations": 64
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Negative/Zero",
+      "rank_within_outcome": 3,
+      "antecedents": "Prior_GDP_Growth=Negative/Zero & Unemployment=High",
+      "consequents": "GDP_Growth_Outcome=Negative/Zero",
+      "support": 0.01833044339856329,
+      "confidence": 0.3162393162393162,
+      "lift": 2.287917777165089,
+      "n_observations": 74
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Low Positive",
+      "rank_within_outcome": 1,
+      "antecedents": "Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=Low Positive",
+      "support": 0.0351746346296755,
+      "confidence": 0.8068181818181819,
+      "lift": 1.8719109195402301,
+      "n_observations": 142
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Low Positive",
+      "rank_within_outcome": 2,
+      "antecedents": "Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High",
+      "consequents": "GDP_Growth_Outcome=Low Positive",
+      "support": 0.03022046073817191,
+      "confidence": 0.7721518987341772,
+      "lift": 1.7914811581550998,
+      "n_observations": 122
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Low Positive",
+      "rank_within_outcome": 3,
+      "antecedents": "Exports=Medium & Inflation=Low & Prior_GDP_Growth=Low Positive & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=Low Positive",
+      "support": 0.015605647758236314,
+      "confidence": 0.7682926829268293,
+      "lift": 1.7825273338940286,
+      "n_observations": 63
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Low Positive",
+      "rank_within_outcome": 4,
+      "antecedents": "Exports=High & Inflation=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=Low Positive",
+      "support": 0.01857815209313847,
+      "confidence": 0.7653061224489797,
+      "lift": 1.775598170302604,
+      "n_observations": 75
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=Low Positive",
+      "rank_within_outcome": 5,
+      "antecedents": "Exports=Low & Prior_GDP_Growth=Low Positive & Private_Credit=High",
+      "consequents": "GDP_Growth_Outcome=Low Positive",
+      "support": 0.0242754520683676,
+      "confidence": 0.7596899224806202,
+      "lift": 1.7625679408357837,
+      "n_observations": 98
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=High Positive",
+      "rank_within_outcome": 1,
+      "antecedents": "Exports=Low & Inflation=High & Prior_GDP_Growth=High Positive & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=High Positive",
+      "support": 0.018825860787713648,
+      "confidence": 0.7676767676767676,
+      "lift": 1.782122548079995,
+      "n_observations": 76
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=High Positive",
+      "rank_within_outcome": 2,
+      "antecedents": "Inflation=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low",
+      "consequents": "GDP_Growth_Outcome=High Positive",
+      "support": 0.019321278176864007,
+      "confidence": 0.75,
+      "lift": 1.7410868315123635,
+      "n_observations": 78
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=High Positive",
+      "rank_within_outcome": 3,
+      "antecedents": "Exports=Medium & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Low",
+      "consequents": "GDP_Growth_Outcome=High Positive",
+      "support": 0.017091899925687392,
+      "confidence": 0.7419354838709677,
+      "lift": 1.7223654677326607,
+      "n_observations": 69
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=High Positive",
+      "rank_within_outcome": 4,
+      "antecedents": "Exports=Low & Prior_GDP_Growth=High Positive & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=High Positive",
+      "support": 0.034431508545949965,
+      "confidence": 0.7354497354497355,
+      "lift": 1.707309132841048,
+      "n_observations": 139
+    },
+    {
+      "outcome": "GDP_Growth_Outcome=High Positive",
+      "rank_within_outcome": 5,
+      "antecedents": "Inflation=High & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=Medium",
+      "consequents": "GDP_Growth_Outcome=High Positive",
+      "support": 0.019568986871439188,
+      "confidence": 0.7314814814814815,
+      "lift": 1.6980970332034164,
+      "n_observations": 79
+    }
+  ],
+  "dominance_summary": {
+    "rules_analyzed": 227,
+    "max_top_country_share": 0.3770491803278688,
+    "max_top_country_share_rule": "Exports=Low & Prior_GDP_Growth=High Positive & Private_Credit=Low & Unemployment=High -> GDP_Growth_Outcome=High Positive",
+    "max_top_decade_share": 0.7355371900826446,
+    "max_top_decade_share_rule": "Inflation=Low & Private_Credit=High & Unemployment=High -> GDP_Growth_Outcome=Low Positive",
+    "max_top_year_share": 0.18181818181818182,
+    "max_top_year_share_rule": "Inflation=High & Prior_GDP_Growth=Low Positive & Private_Credit=Medium -> GDP_Growth_Outcome=Low Positive",
+    "rules_with_top_country_share_over_20pct": 15,
+    "rules_with_top_decade_share_over_50pct": 56,
+    "outcome_summary": {
+      "GDP_Growth_Outcome=Negative/Zero": {
+        "rules": 3,
+        "max_top_country_share": 0.125,
+        "max_top_decade_share": 0.43243243243243246,
+        "median_n_countries": 34.0
+      },
+      "GDP_Growth_Outcome=Low Positive": {
+        "rules": 101,
+        "max_top_country_share": 0.29850746268656714,
+        "max_top_decade_share": 0.7355371900826446,
+        "median_n_countries": 35.0
+      },
+      "GDP_Growth_Outcome=High Positive": {
+        "rules": 123,
+        "max_top_country_share": 0.3770491803278688,
+        "max_top_decade_share": 0.5945945945945946,
+        "median_n_countries": 33.0
+      }
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "parameter_tested": "min_support",
+      "min_support": 0.015,
+      "min_confidence": 0.3,
+      "min_lift": 1.2,
+      "frequent_itemsets": 998,
+      "rules_generated": 2970,
+      "outcome_consequent_rules": 428,
+      "final_rules": 227,
+      "negative_zero_rules": 3,
+      "low_positive_rules": 101,
+      "high_positive_rules": 123
+    },
+    {
+      "parameter_tested": "min_support",
+      "min_support": 0.02,
+      "min_confidence": 0.3,
+      "min_lift": 1.2,
+      "frequent_itemsets": 757,
+      "rules_generated": 2082,
+      "outcome_consequent_rules": 313,
+      "final_rules": 177,
+      "negative_zero_rules": 0,
+      "low_positive_rules": 85,
+      "high_positive_rules": 92
+    },
+    {
+      "parameter_tested": "min_support",
+      "min_support": 0.03,
+      "min_confidence": 0.3,
+      "min_lift": 1.2,
+      "frequent_itemsets": 546,
+      "rules_generated": 1397,
+      "outcome_consequent_rules": 215,
+      "final_rules": 109,
+      "negative_zero_rules": 0,
+      "low_positive_rules": 51,
+      "high_positive_rules": 58
+    },
+    {
+      "parameter_tested": "min_support",
+      "min_support": 0.05,
+      "min_confidence": 0.3,
+      "min_lift": 1.2,
+      "frequent_itemsets": 265,
+      "rules_generated": 625,
+      "outcome_consequent_rules": 105,
+      "final_rules": 52,
+      "negative_zero_rules": 0,
+      "low_positive_rules": 24,
+      "high_positive_rules": 28
+    },
+    {
+      "parameter_tested": "min_confidence",
+      "min_support": 0.015,
+      "min_confidence": 0.3,
+      "min_lift": 1.2,
+      "frequent_itemsets": 998,
+      "rules_generated": 2970,
+      "outcome_consequent_rules": 428,
+      "final_rules": 227,
+      "negative_zero_rules": 3,
+      "low_positive_rules": 101,
+      "high_positive_rules": 123
+    },
+    {
+      "parameter_tested": "min_confidence",
+      "min_support": 0.015,
+      "min_confidence": 0.4,
+      "min_lift": 1.2,
+      "frequent_itemsets": 998,
+      "rules_generated": 1587,
+      "outcome_consequent_rules": 332,
+      "final_rules": 224,
+      "negative_zero_rules": 0,
+      "low_positive_rules": 101,
+      "high_positive_rules": 123
+    },
+    {
+      "parameter_tested": "min_confidence",
+      "min_support": 0.015,
+      "min_confidence": 0.5,
+      "min_lift": 1.2,
+      "frequent_itemsets": 998,
+      "rules_generated": 837,
+      "outcome_consequent_rules": 237,
+      "final_rules": 224,
+      "negative_zero_rules": 0,
+      "low_positive_rules": 101,
+      "high_positive_rules": 123
+    }
+  ],
+  "verification": {
+    "one_hot_rows": 4037,
+    "one_hot_columns": 18,
+    "one_hot_missing_cells": 0,
+    "one_hot_row_sum_equals_expected": true,
+    "one_hot_each_row_has_one_outcome": true,
+    "all_entities_are_individual_countries": true,
+    "missing_values_in_transaction_inputs": 0,
+    "duplicate_country_year_rows": 0,
+    "no_outcome_item_in_antecedents": true,
+    "all_consequents_are_single_outcome": true,
+    "all_filtered_rules_meet_thresholds": true,
+    "filtered_metrics_max_abs_error": 4.440892098500626e-16,
+    "n_observations_exact_match": true,
+    "random_seed": 42,
+    "executed_on_uploaded_data": true,
+    "saved_reference_rules_loaded": false
+  },
+  "limitations": [
+    "Complete-case deletion retains 4,037 of 11,250 raw rows (35.88%), covering 165 of 214 countries and 1992\u20132025; missingness is not random and excludes earlier years and countries with incomplete reporting.",
+    "Rules describe lagged associations in the complete-case sample, not causal effects or out-of-sample predictive performance.",
+    "Minimum support 1.5% yields at least 61 observations per rule; rare contraction rules are sensitive to modest data changes (3 Negative/Zero consequent rule(s) in this execution).",
+    "Quantile cutoffs are estimated from the uploaded complete-case sample and collapse within-category magnitude, including extreme macroeconomic values in the top categories.",
+    "Apriori produces many nested/overlapping rules; the ranked table should be read with that overlap and with support/dominance diagnostics in mind.",
+    "Missing values were excluded rather than encoded as economic levels; complete-case selection can bias results toward better-reporting economies and later decades.",
+    "Historical World Bank values include revisions and provisional latest-year observations; the analysis is descriptive and not causal."
+  ]
+}
