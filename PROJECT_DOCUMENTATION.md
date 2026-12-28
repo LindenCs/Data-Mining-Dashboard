@@ -335,7 +335,7 @@ All analytical pages are locked until a successful execution whose upload signat
 
 ### UI color palette
 
-The interface uses a clean light theme with an **indigo-violet primary, warm amber accent, and soft lavender neutral background**:
+The interface uses a clean light theme with an **indigo-violet palette, lavender accents, and soft lavender neutral background**:
 
 | Token | Color | Usage |
 | --- | --- | --- |
@@ -345,13 +345,13 @@ The interface uses a clean light theme with an **indigo-violet primary, warm amb
 | Ink / Navy | `#231F3D` | Primary text, headings |
 | Primary | `#5B3FA3` | Buttons, active tabs, primary accents |
 | Primary dark | `#46307F` | Primary hover / strong violet accents |
+| Indigo deep | `#3A2B66` | Deep indigo chart series, error accents, Negative/Zero outcome |
+| Accent | `#8E77C7` | Warnings, secondary chart series |
+| Accent light | `#B9A6E3` | Missingness indicators, soft chart accents |
 | Muted | `#64607A` | Secondary text, captions |
 | Border | `#E1DDF0` | Card and input borders |
-| Accent amber | `#B45309` | Warnings, Low Positive outcome, missingness indicators |
-| Accent red | `#B42318` | Errors, Negative/Zero outcome |
-| Accent blue | `#2563EB` | Secondary chart comparison color |
 
-Hero/brand gradients use `#1B1633 → #342657 → #5B3FA3` and `#231F3D → #3A2B66`; chart text/gridlines use `#4A4563`, `#5A5570`, and `#ECE9F6`. The Streamlit theme in `.streamlit/config.toml` matches (`primaryColor = #5B3FA3`, `backgroundColor = #F5F4FA`, `textColor = #231F3D`).
+Hero/brand gradients use `#1B1633 → #342657 → #5B3FA3` and `#231F3D → #3A2B66`; chart text/gridlines use `#4A4563`, `#5A5570`, and `#ECE9F6`. Status pills, callout accents, alerts, and all chart series use indigo, violet, lavender, and neutral tones within this palette. The Streamlit theme in `.streamlit/config.toml` matches (`primaryColor = #5B3FA3`, `backgroundColor = #F5F4FA`, `textColor = #231F3D`).
 
 ## 8. Running the project
 
@@ -384,7 +384,7 @@ Test module: `tests/test_kdd_workflow.py` — 6 tests covering:
 5. Clean AppTest startup has 0 metrics and locked result pages; 1–2 uploads remain `Waiting for uploads` with disabled button; invalid files show errors and disabled button; renamed valid files reach `Ready to process` with enabled button.
 6. Full UI upload/process renders all pages without exceptions; DB and results are generated; replacing one file clears results and DB; degenerate replacement fails with 0 DB rows and locked pages.
 
-Latest recorded test outcome: **Ran 6 tests in 29.593s — OK**, saved in `docs/verification/test_run_output.txt` (all 6 tests pass). UI behavior is verified headlessly with Streamlit `AppTest`; AppTest emits benign `missing ScriptRunContext` warnings in bare test mode.
+Latest recorded test outcome: **Ran 6 tests in 60.188s — OK**, saved in `docs/verification/test_run_output.txt` (all 6 tests pass). UI behavior is verified headlessly with Streamlit `AppTest`; AppTest emits benign `missing ScriptRunContext` warnings in bare test mode.
 
 ### Development verification
 

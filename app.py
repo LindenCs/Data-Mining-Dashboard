@@ -45,10 +45,10 @@ st.markdown("""
         --border: #E1DDF0;
         --primary: #5B3FA3;
         --primary-dark: #46307F;
+        --indigo-deep: #3A2B66;
+        --accent: #8E77C7;
+        --accent-light: #B9A6E3;
         --navy: #231F3D;
-        --amber: #B45309;
-        --red: #B42318;
-        --blue: #2563EB;
     }
     html, body, [class*="css"] {
         font-family: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -131,6 +131,25 @@ st.markdown("""
         padding: 10px 12px;
         border: 1px solid var(--border);
     }
+    div[data-testid="stFileUploaderDropzone"] {
+        background: var(--surface-soft);
+        border: 1px dashed var(--border);
+        border-radius: 10px;
+    }
+    div[data-testid="stFileUploaderDropzone"] button {
+        background: var(--surface);
+        border-color: var(--border);
+        color: var(--primary);
+    }
+    div[data-testid="stFileUploaderDropzone"] button:hover {
+        border-color: var(--primary);
+        color: var(--primary-dark);
+    }
+    a { color: var(--primary); }
+    [data-testid="stHeaderActionElements"] a,
+    [data-testid="stHeaderActionElements"] svg { color: var(--accent) !important; }
+    [data-testid="stSkipToContent"] { color: var(--primary-dark) !important; }
+    div[class*="st-key-kdd_process_button"] { margin-top: 8px; }
     hr { border-color: var(--border); }
 
     /* Application-owned presentation classes */
@@ -219,9 +238,9 @@ st.markdown("""
         white-space: nowrap;
     }
     .pill.ok { background: #ECE7FA; color: #46307F; }
-    .pill.warn { background: #FDF1DE; color: #92400E; }
+    .pill.warn { background: #F1EBFA; color: #5B3FA3; }
     .pill.neutral { background: #EFEDF7; color: #5A5570; }
-    .pill.danger { background: #FDECEA; color: #B42318; }
+    .pill.danger { background: #E9E0F6; color: #3A2B66; }
     .callout {
         background: var(--surface);
         border: 1px solid var(--border);
@@ -230,8 +249,8 @@ st.markdown("""
         padding: 14px 16px;
         margin: 10px 0 14px 0;
     }
-    .callout.warning { border-left-color: var(--amber); }
-    .callout.danger { border-left-color: var(--red); }
+    .callout.warning { border-left-color: var(--accent); background: #FCFAFF; }
+    .callout.danger { border-left-color: var(--indigo-deep); background: #F9F6FD; }
     .callout .callout-title {
         font-size: 0.82rem;
         font-weight: 700;
@@ -246,7 +265,9 @@ st.markdown("""
         border: 1px solid var(--border);
         border-radius: 12px;
         padding: 18px 20px;
-        height: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
         box-shadow: 0 1px 2px rgba(35, 31, 61, 0.05);
     }
     .surface-card h4 {
@@ -262,12 +283,12 @@ st.markdown("""
         border: 1px solid var(--border);
         border-radius: 12px;
         padding: 15px 16px;
-        height: 100%;
+        box-sizing: border-box;
     }
     .metric-def-card .metric-name {
-        font-size: 0.78rem;
+        font-size: 0.72rem;
         font-weight: 700;
-        letter-spacing: 0.06em;
+        letter-spacing: 0.015em;
         text-transform: uppercase;
         color: var(--primary);
         margin-bottom: 5px;
@@ -287,12 +308,24 @@ st.markdown("""
         border: 1px solid var(--border);
         border-radius: 12px;
         padding: 16px 17px;
-        height: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
         box-shadow: 0 1px 2px rgba(35, 31, 61, 0.05);
     }
     .workflow-card .step { color: #8B86A3; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; }
     .workflow-card h4 { margin: 5px 0 5px 0; font-size: 0.97rem; }
-    .workflow-card p { color: #5A5570; font-size: 0.82rem; margin: 0 0 9px 0; }
+    .workflow-card p { color: #5A5570; font-size: 0.82rem; margin: 0 0 9px 0; flex: 1 1 auto; }
+    .card-grid {
+        display: grid;
+        gap: 16px;
+        align-items: stretch;
+        margin-bottom: 6px;
+    }
+    .card-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card-grid-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .lifecycle-grid { margin-bottom: 16px; }
     .section-note { color: var(--muted); font-size: 0.9rem; margin-top: -4px; margin-bottom: 12px; }
     .table-caption { color: var(--muted); font-size: 0.82rem; margin-top: 4px; margin-bottom: 12px; }
     .tag {
@@ -305,10 +338,15 @@ st.markdown("""
         font-weight: 600;
         margin: 0 4px 4px 0;
     }
+    @media (max-width: 1100px) {
+        .card-grid-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
     @media (max-width: 900px) {
         .block-container { padding-left: 1.1rem; padding-right: 1.1rem; }
         .hero { padding: 22px 20px 24px 20px; border-radius: 12px; }
         .hero h1 { font-size: 1.55rem; line-height: 1.22; }
+        .card-grid-3 { grid-template-columns: 1fr; }
+        .card-grid-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; }
         [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
             flex: 1 1 calc(50% - 0.5rem) !important;
@@ -322,6 +360,7 @@ st.markdown("""
         [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
             flex-basis: 100% !important;
         }
+        .card-grid-6 { grid-template-columns: 1fr; }
         .metric-def-card, .workflow-card, .surface-card { height: auto; }
     }
 </style>
@@ -1079,8 +1118,8 @@ OUTCOME_LABELS = {
 }
 
 OUTCOME_COLORS = {
-    "Negative/Zero Growth": "#B42318",
-    "Low Positive Growth": "#B45309",
+    "Negative/Zero Growth": "#3A2B66",
+    "Low Positive Growth": "#9C86CF",
     "High Positive Growth": "#5B3FA3",
 }
 
@@ -1256,16 +1295,13 @@ def summary_card(title, items, intro=None):
 
 
 def workflow_card(step, title, description, status, tone):
-    st.markdown(
-        f"""
-        <div class="workflow-card">
-            <div class="step">{html.escape(step)}</div>
-            <h4>{html.escape(title)}</h4>
-            <p>{html.escape(description)}</p>
-            <span class="pill {html.escape(tone)}">{html.escape(status)}</span>
-        </div>
-        """,
-        unsafe_allow_html=True,
+    return (
+        f'<div class="workflow-card">'
+        f'<div class="step">{html.escape(step)}</div>'
+        f'<h4>{html.escape(title)}</h4>'
+        f'<p>{html.escape(description)}</p>'
+        f'<span class="pill {html.escape(tone)}">{html.escape(status)}</span>'
+        f'</div>'
     )
 
 
@@ -1283,8 +1319,10 @@ def metric_def_card(name, formula, description):
 
 
 def render_missing_artifacts(section_name, errors, expected_dir):
-    st.warning(
-        f"{section_name} results are currently unavailable. The dashboard will display them automatically when the saved artifacts are present."
+    info_callout(
+        "Artifacts unavailable",
+        f"{section_name} results will display when the required artifacts are present.",
+        tone="warning",
     )
     st.caption(f"Expected artifact directory: `{expected_dir}`")
     if errors:
@@ -1693,14 +1731,12 @@ def _execution_summary_payload(results):
     return kdd.execution_summary_payload(results)
 
 
-def _render_locked_page(eyebrow, title, subtitle):
-    page_header(eyebrow, title, subtitle)
+def _render_locked_page():
     status = st.session_state.kdd_status
     info_callout(
         "No analytical results available yet",
-        "The dashboard starts analytically empty. Upload all three official datasets on Executive Overview and click "
-        "Process KDD Workflow. This page will only display outputs generated by that successful execution. "
-        f"Current workflow status: <strong>{html.escape(status)}</strong>.",
+        "Upload all three official datasets on Executive Overview and run Process KDD Workflow. "
+        f"Current status: <strong>{html.escape(status)}</strong>.",
         tone="warning",
     )
 
@@ -1746,11 +1782,6 @@ with st.sidebar:
         """,
         unsafe_allow_html=True,
     )
-    st.caption(
-        "The dashboard remains analytically empty until all three official datasets pass validation and processing succeeds. "
-        "Saved reference models are reused for inference only; Apriori executes on the uploaded data each time. "
-        "The Economic Analysis Mart covers 1960–2025 in the upload workflow."
-    )
 
 
 # ============================================================
@@ -1759,8 +1790,8 @@ with st.sidebar:
 
 def _render_required_dataset_cards(validation):
     role_status = (validation or {}).get("roles", {})
-    columns = st.columns(3)
-    for column, role in zip(columns, ["historical", "inflation", "private_sector_credit"]):
+    cards = []
+    for role in ["historical", "inflation", "private_sector_credit"]:
         spec = kdd.ROLE_SPECS[role]
         status_info = role_status.get(role, {})
         provided = bool(status_info.get("provided"))
@@ -1785,51 +1816,44 @@ def _render_required_dataset_cards(validation):
         error_html = ""
         if errors:
             error_html = (
-                '<ul style="margin-top:8px;color:#B42318;">'
+                '<ul style="margin-top:8px;color:#46307F;">'
                 + "".join(f"<li>{html.escape(str(error))}</li>" for error in errors[:5])
                 + "</ul>"
             )
-        with column:
-            st.markdown(
-                f"""
-                <div class="surface-card">
-                    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
-                        <h4 style="margin:0;">{html.escape(spec["label"])}</h4>
-                        <span class="pill {tone}">{label}</span>
-                    </div>
-                    <p style="margin-top:8px;">{html.escape(spec["description"])}</p>
-                    <div class="table-caption"><strong>Official file:</strong> {html.escape(expected_name)}<br>
-                    File names may be changed; contents and schema are validated.</div>
-                    {file_line}
-                    {error_html}
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
+        cards.append(
+            f'<div class="surface-card">'
+            f'<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">'
+            f'<h4 style="margin:0;">{html.escape(spec["label"])}</h4>'
+            f'<span class="pill {tone}">{label}</span></div>'
+            f'<p style="margin-top:8px;">{html.escape(spec["description"])}</p>'
+            f'<div style="margin-top:auto;padding-top:12px;">'
+            f'<div class="table-caption"><strong>Official file:</strong> {html.escape(expected_name)}</div>'
+            f'{file_line}{error_html}</div></div>'
+        )
+    st.markdown(f'<div class="card-grid card-grid-3">{"".join(cards)}</div>', unsafe_allow_html=True)
 
 
 def render_overview():
     page_header(
         "Upload-driven KDD workflow",
         "Economic Growth Knowledge Discovery Dashboard",
-        "Upload the three official project datasets to validate, preprocess, transform, mine, evaluate, and load results into the warehouse and data mart. No analytical results are displayed before a successful processing run.",
+        "Upload the three official datasets to run the complete KDD workflow and populate the warehouse and data mart.",
     )
 
     st.markdown("## Project objective")
     summary_card(
         "What this dashboard does",
         [
-            "Performs the complete KDD process on the three project datasets: selection, preprocessing, transformation, mining, and interpretation/evaluation.",
-            "Reuses the saved reference classification pipeline and fitted models for inference on the uploaded panel without retraining.",
-            "Executes Apriori fresh on the uploaded historical data every time processing runs, using the established discretization and threshold methodology.",
-            "Populates the SQLite warehouse and Economic Analysis Data Mart from the current successful execution only; missing values remain distinct from zero.",
-            "Keeps the dashboard analytically empty until the user uploads all three official datasets and explicitly runs processing.",
+            "Runs the complete KDD workflow on the uploaded datasets: selection, preprocessing, transformation, mining, and interpretation.",
+            "Reuses the saved reference classification models for inference only; no retraining.",
+            "Executes Apriori fresh on the uploaded data each run.",
+            "Populates the SQLite warehouse and Economic Analysis Data Mart from the current successful execution; missing values remain NULL, not zero.",
         ],
     )
 
     st.markdown("## Required datasets")
     st.markdown(
-        '<div class="section-note">Upload all three files together. Validation checks actual content, structure, indicator identity, identifiers, and coverage; renamed files with correct contents are accepted.</div>',
+        '<div class="section-note">Upload all three files together. Files are validated by content, not filename.</div>',
         unsafe_allow_html=True,
     )
     uploaded_files = st.file_uploader(
@@ -1848,10 +1872,7 @@ def render_overview():
     status = st.session_state.kdd_status
     if status == STATUS_COMPLETED:
         status_title = "Workflow status: Completed"
-        status_body = (
-            "The uploaded datasets passed validation and the complete KDD workflow executed successfully. "
-            "Results on all pages below are generated from this current execution."
-        )
+        status_body = "Validation and execution succeeded. Results below are generated from this execution."
         status_tone = "teal"
     elif status == STATUS_FAILED:
         status_title = "Workflow status: Failed"
@@ -1860,39 +1881,36 @@ def render_overview():
         status_tone = "danger"
     elif status == STATUS_READY:
         status_title = "Workflow status: Ready to process"
-        status_body = "All three official datasets are present and validated. Click Process KDD Workflow to run the KDD stages."
+        status_body = "All three datasets are validated. Click Process KDD Workflow to run the KDD stages."
         status_tone = "warning"
     elif status == STATUS_PROCESSING:
         status_title = "Workflow status: Processing"
-        status_body = "The KDD workflow is executing on the uploaded files."
+        status_body = "Executing the KDD workflow on the uploaded files."
         status_tone = "warning"
     else:
         status_title = "Workflow status: Waiting for uploads"
         if validation.get("file_count", 0):
             status_body = (
                 f"{validation.get('file_count', 0)} of 3 required datasets uploaded. "
-                "Processing stays disabled until exactly the three required datasets pass content validation."
+                "Processing is disabled until all three pass validation."
             )
         else:
-            status_body = "Upload the three official datasets above. Processing is disabled until all three pass content validation."
+            status_body = "Upload the three official datasets above to enable processing."
         status_tone = "warning"
 
     st.markdown("## Execution lifecycle")
     info_callout(status_title, status_body, tone=status_tone)
-    step_columns = st.columns(6)
-    for column, step in zip(step_columns, LIFECYCLE_STEPS):
+    step_cards = []
+    for step in LIFECYCLE_STEPS:
         active = step == status
         step_tone = _status_tone(step) if active else "neutral"
-        with column:
-            st.markdown(
-                f"""
-                <div class="metric-def-card" style="min-height:86px;">
-                    <div class="metric-name">{html.escape(step)}</div>
-                    <span class="pill {step_tone}">{"Current" if active else "Lifecycle"}</span>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
+        step_cards.append(
+            f'<div class="metric-def-card">'
+            f'<div class="metric-name">{html.escape(step)}</div>'
+            f'<span class="pill {step_tone}">{"Current" if active else "Lifecycle"}</span>'
+            f'</div>'
+        )
+    st.markdown(f'<div class="card-grid card-grid-6 lifecycle-grid">{"".join(step_cards)}</div>', unsafe_allow_html=True)
 
     if validation.get("errors"):
         with st.expander("Dataset validation errors", expanded=True):
@@ -1901,13 +1919,13 @@ def render_overview():
     if validation.get("files") and validation.get("file_count", 0) == 3 and not validation.get("all_valid"):
         info_callout(
             "Validation failed",
-            "At least one uploaded file does not match the required dataset contents. Review the per-dataset errors above and replace the affected file.",
+            "One or more uploaded files do not match the required datasets. Review the errors above and replace invalid files.",
             tone="danger",
         )
     elif validation.get("file_count", 0) in (1, 2):
         info_callout(
             "Incomplete upload set",
-            "One or two uploaded datasets are not sufficient. Processing is blocked until all three required datasets are present and valid.",
+            "Upload all three required datasets to enable processing.",
             tone="warning",
         )
 
@@ -1918,10 +1936,6 @@ def render_overview():
         disabled=not can_process,
         key="kdd_process_button",
     )
-    st.caption(
-        "Processing is enabled only after all three official datasets pass content validation. "
-        "Replacing any uploaded file invalidates previous results and requires processing again."
-    )
     if process_clicked and can_process:
         _execute_uploaded_files(uploaded_files)
 
@@ -1931,8 +1945,7 @@ def render_overview():
         info_callout(
             "Results unlocked for this execution",
             f"Execution <strong>{html.escape(str(results['execution_id']))}</strong> completed at "
-            f"{html.escape(str(results['completed_at']))}. Use the navigation to explore stages, classification, "
-            "association rules, interpretation, and the populated warehouse/data mart.",
+            f"{html.escape(str(results['completed_at']))}. All pages now show outputs from this execution.",
             tone="teal",
         )
         integration = results["transformation"]["integration_structure"]
@@ -1963,7 +1976,7 @@ def render_data_preparation():
         "Selection, preprocessing, data-quality treatment, and analytical transformation outputs generated from the current uploaded datasets and execution.",
     )
     if not _results_ready():
-        _render_locked_page("KDD stages 1–3", "Data Preparation and Transformation", "Selection, preprocessing, and transformation outputs are generated only after a successful execution.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     selection = results["selection"]
@@ -2161,7 +2174,6 @@ def render_data_preparation():
             f"Analytical integrated table contains {integration['rows']:,} country-year rows across {integration['years']} years; measures are GDP Growth, Inflation, and Private Sector Credit.",
             f"Classification uses {len(transformation['classification_structure']['features'])} raw lagged predictors with the saved preprocessing pipeline and chronological train/validation/test splits.",
             f"Association mining uses {len(association['item_order'])} binary items per transaction; {association['report']['dataset']['analysis_rows']:,} complete-case rows were available for Apriori.",
-            "All transformations are derived from the uploaded datasets; no development-time analytical table is displayed as a current result.",
         ],
     )
 
@@ -2177,7 +2189,7 @@ def render_uploaded_kdd():
         "Provenance, stage completion, verification checks, and downloadable outputs from the current uploaded-data execution.",
     )
     if not _results_ready():
-        _render_locked_page("Execution summary", "End-to-End KDD Pipeline", "Execution provenance and outputs appear after the uploaded datasets pass validation and processing succeeds.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     meta = results["pipeline_meta"]
@@ -2186,7 +2198,6 @@ def render_uploaded_kdd():
     verification = results["verification"]
 
     st.markdown("## Stage completion")
-    stage_columns = st.columns(3)
     stage_cards = [
         ("Stage 1", "Data Selection", "Indicators, attributes, entities, periods, and identifiers selected from uploaded content.", "Completed"),
         ("Stage 2", "Data Preprocessing", "Missing values, duplicates, outliers, consistency, identifier checks, unusable rows, and quality reporting executed.", "Completed"),
@@ -2195,11 +2206,12 @@ def render_uploaded_kdd():
         ("Stage 4B", "Association-rule mining", f"Apriori executed fresh on uploaded data: {association['report']['counts']['filtered_ranked_rules']:,} filtered rules.", "Completed"),
         ("Stage 5", "Interpretation & Evaluation", "Findings, limitations, and implications generated from current execution outputs.", "Completed"),
     ]
-    for index, (step, title, description, status_text) in enumerate(stage_cards):
-        with stage_columns[index % 3]:
+    for row_start in (0, 3):
+        row_cards = "".join(
             workflow_card(step, title, description, status_text, "ok")
-            if index == 2:
-                st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
+            for step, title, description, status_text in stage_cards[row_start:row_start + 3]
+        )
+        st.markdown(f'<div class="card-grid card-grid-3">{row_cards}</div>', unsafe_allow_html=True)
 
     st.markdown("## Execution provenance")
     provenance = [
@@ -2331,7 +2343,7 @@ def render_warehouse_mart():
         "SQLite tables, dimensions, facts, views, integrity checks, and queries populated from the current successful execution.",
     )
     if not _results_ready():
-        _render_locked_page("Storage layer", "Warehouse and Economic Analysis Data Mart", "Warehouse and data mart records are populated only by a current successful execution.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     databases = results["databases"]
@@ -2339,7 +2351,11 @@ def render_warehouse_mart():
     warehouse_path = Path(databases["warehouse_path"])
     mart_path = Path(databases["mart_path"])
     if not warehouse_path.exists() or not mart_path.exists():
-        st.error("The execution database files are missing from the expected location. Reprocess the uploaded datasets.")
+        info_callout(
+            "Database files unavailable",
+            "The execution databases are missing from the expected location. Reprocess the uploaded datasets.",
+            tone="danger",
+        )
         return
 
     warehouse_tab, mart_tab = st.tabs(["Warehouse", "Economic Analysis Data Mart"])
@@ -2385,8 +2401,8 @@ def render_warehouse_mart():
         st.markdown("### Warehouse fact preview (first 100 rows)")
         st.dataframe(fact_preview, width="stretch", hide_index=True)
         st.caption(
-            "Warehouse preserves all uploaded source entities in staging tables and preserves missing measure values as NULL in fact_economic_indicators. "
-            "The warehouse file is generated from this execution only."
+            "Source staging tables preserve all uploaded entities; missing fact measures remain NULL. "
+            "The database file is generated from this execution only."
         )
         st.download_button("Download warehouse SQLite database", data=warehouse_path.read_bytes(), file_name="business_warehouse.db", mime="application/x-sqlite3", key="download_warehouse_db")
 
@@ -2438,8 +2454,7 @@ def render_warehouse_mart():
         with st.expander("Dimension summary"):
             st.dataframe(dim_country, width="stretch", hide_index=True)
         st.caption(
-            "The mart uses a separate SQLite database with primary keys, foreign keys, integrity constraints, and views populated from the current integrated execution table. "
-            "Missing values remain NULL and are not converted to zero."
+            "The mart is rebuilt from the current integrated execution table. Missing values remain NULL, not zero."
         )
         st.download_button("Download Economic Analysis Mart SQLite database", data=mart_path.read_bytes(), file_name="economic_analysis_mart.db", mime="application/x-sqlite3", key="download_mart_db")
 
@@ -2455,7 +2470,7 @@ def render_classification():
         "Saved reference preprocessing pipeline and fitted classification models evaluated on the uploaded historical panel without retraining.",
     )
     if not _results_ready():
-        _render_locked_page("Saved model inference", "Classification Evaluation", "Classification metrics, predictions, and feature importances are shown only after a successful upload-driven execution.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     classification = results["classification"]
@@ -2469,8 +2484,8 @@ def render_classification():
 
     info_callout(
         "Saved models reused for inference only",
-        f"The saved preprocessing pipeline and fitted models were loaded read-only and applied to the uploaded panel's eight documented lagged predictors. "
-        f"No model training or fitting occurred during this execution (model_retrained={info['model_retrained']}). "
+        f"The saved preprocessing pipeline and fitted models were loaded read-only; no retraining occurred "
+        f"(model_retrained={info['model_retrained']}). "
         f"Reference-selected model: <strong>{html.escape(selected_label)}</strong>.",
         tone="teal",
     )
@@ -2511,10 +2526,6 @@ def render_classification():
     comparison["_model"] = comparison["Model"].map(model_order).fillna(9)
     comparison = comparison.sort_values(["_split", "_model"]).drop(columns=["_split", "_model"]).reset_index(drop=True)
     st.dataframe(comparison, width="stretch", hide_index=True)
-    st.caption(
-        "Metrics are computed from predictions of the saved models on the uploaded panel's chronological splits. "
-        "The majority baseline is recomputed from the current uploaded training split for comparison."
-    )
 
     st.markdown("## Confusion matrices and classification reports")
     model_choice = st.selectbox(
@@ -2572,7 +2583,7 @@ def render_classification():
     st.dataframe(predictions.head(200), width="stretch", hide_index=True)
     st.caption(
         f"Showing up to 200 of {len(predictions):,} filtered {SPLIT_LABELS[prediction_split].lower()} predictions; "
-        "download the full current split below. These are model-based predictions, distinct from descriptive association rules."
+        "download the full current split below."
     )
     st.download_button(
         "Download filtered predictions (CSV)",
@@ -2611,10 +2622,6 @@ def render_classification():
     show_plot(fig)
     st.dataframe(fi_display, width="stretch", hide_index=True)
     st.caption(info["feature_importance_notes"])
-    st.caption(
-        "Prediction models use the uploaded panel's eight raw lagged features transformed by the saved training-only pipeline; "
-        "association rules on the Association Rules page are descriptive patterns mined separately from complete-case uploaded rows."
-    )
 
 
 # ============================================================
@@ -2628,7 +2635,7 @@ def render_association():
         "Frequent itemsets and outcome-consequent association rules mined from the uploaded historical panel during the current execution.",
     )
     if not _results_ready():
-        _render_locked_page("Fresh Apriori execution", "Association Rules", "Association rules are mined fresh from the uploaded datasets only after a successful processing run.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     association = results["association"]
@@ -2639,8 +2646,7 @@ def render_association():
         "Apriori executed on the uploaded data",
         f"Rules were generated in this execution from {report['dataset']['analysis_rows']:,} complete-case rows using "
         f"min support {config['min_support']}, min confidence {config['min_confidence']}, and min lift {config['min_lift']} "
-        f"(mlxtend {config['library']['mlxtend']}). Saved development-time rules were not loaded "
-        f"(saved_reference_rules_loaded={config['saved_reference_rules_loaded']}).",
+        f"(mlxtend {config['library']['mlxtend']}). Saved reference rules were not loaded.",
         tone="teal",
     )
     metric_columns = st.columns(5)
@@ -2759,7 +2765,7 @@ def render_association():
         })
         st.dataframe(display, width="stretch", hide_index=True)
     else:
-        st.info("No filtered rules match the current filter settings.")
+        st.markdown('<div class="section-note">No filtered rules match the current filter settings.</div>', unsafe_allow_html=True)
     st.download_button(
         "Download all filtered ranked rules (CSV)",
         data=rules.to_csv(index=False).encode("utf-8"),
@@ -2792,15 +2798,7 @@ def render_association():
     st.dataframe(transactions.head(100), width="stretch", hide_index=True)
     st.caption(
         f"Showing first 100 of {len(transactions):,} complete-case transactions; each row has "
-        f"{len(association['item_order'])} one-hot items across five indicators plus the outcome. "
-        "Association rules are descriptive patterns and do not establish causation."
-    )
-    verification = report.get("verification", {})
-    st.caption(
-        f"Execution verification: fresh mining={verification.get('executed_on_uploaded_data')}, "
-        f"saved reference rules loaded={verification.get('saved_reference_rules_loaded')}, "
-        f"metrics max abs error={verification.get('filtered_metrics_max_abs_error')}, "
-        f"N observations exact match={verification.get('n_observations_exact_match')}."
+        f"{len(association['item_order'])} one-hot items across five indicators plus the outcome."
     )
 
 
@@ -2815,7 +2813,7 @@ def render_interpretation():
         "Findings, limitations, and implications derived dynamically from the current successful execution's data-quality, classification, and association outputs.",
     )
     if not _results_ready():
-        _render_locked_page("KDD stage 5", "Interpretation and Evaluation", "Interpretation and evaluation findings are generated only from a current successful execution.")
+        _render_locked_page()
         return
     results = st.session_state.kdd_results
     interpretation = results["interpretation"]
@@ -2829,7 +2827,6 @@ def render_interpretation():
     selected_test = classification["metrics"][selected_model]["test"]
 
     st.markdown("## Evaluation and interpretation visual summary")
-    st.caption("Charts are computed from the current execution outputs only; they summarize the generated findings and do not add new analytical results.")
 
     evaluation_columns = st.columns(2)
     with evaluation_columns[0]:
@@ -2852,7 +2849,7 @@ def render_interpretation():
                     name="Validation",
                     x=metric_names,
                     y=validation_values,
-                    marker_color="#2563EB",
+                    marker_color="#A78BDB",
                     text=[f"{value:.3f}" for value in validation_values],
                     textposition="outside",
                     cliponaxis=False,
@@ -2880,15 +2877,14 @@ def render_interpretation():
         fig.update_yaxes(title_text="Score", range=[0, 1.12], tickformat=".2f")
         fig.update_xaxes(title_text="")
         show_plot(fig)
-        st.caption("Validation and test scores are inferred from the saved model on the uploaded historical panel's chronological splits.")
 
     with evaluation_columns[1]:
         model_order_chart = ["baseline_majority", "decision_tree", "random_forest"]
         model_labels_chart = [MODEL_LABELS.get(model, model) for model in model_order_chart]
         model_test_blocks = [classification["metrics"][model]["test"] for model in model_order_chart]
         comparison_metrics = [
-            ("Accuracy", "accuracy", "#94A3B8"),
-            ("Balanced accuracy", "balanced_accuracy", "#D97706"),
+            ("Accuracy", "accuracy", "#B7B2C9"),
+            ("Balanced accuracy", "balanced_accuracy", "#8E77C7"),
             ("Macro F1", "macro_f1", "#5B3FA3"),
         ]
         fig = go.Figure()
@@ -2908,7 +2904,6 @@ def render_interpretation():
         fig.update_yaxes(title_text="Score", range=[0, 1.12], tickformat=".2f")
         fig.update_xaxes(title_text="")
         show_plot(fig)
-        st.caption("Higher balanced accuracy and macro F1 indicate stronger minority-class performance than the majority baseline.")
 
     pattern_columns = st.columns(2)
     with pattern_columns[0]:
@@ -2918,7 +2913,7 @@ def render_interpretation():
         association_rows = int(association["report"]["dataset"]["analysis_rows"])
         coverage_labels = ["Complete-case association rows", "Usable historical rows", "Historical raw rows"]
         coverage_values = [association_rows, usable_rows, raw_rows]
-        coverage_colors = ["#B45309", "#5B3FA3", "#2563EB"]
+        coverage_colors = ["#3A2B66", "#5B3FA3", "#A78BDB"]
         coverage_pct = [value / raw_rows * 100 if raw_rows else 0 for value in coverage_values]
         fig = go.Figure(
             data=go.Bar(
@@ -2937,10 +2932,6 @@ def render_interpretation():
         fig.update_xaxes(title_text="Rows", range=[0, raw_rows * 1.28])
         fig.update_yaxes(title_text="")
         show_plot(fig)
-        st.caption(
-            f"Association mining uses {association_rows:,} complete-case rows ({association_rows / raw_rows * 100:.1f}% of raw rows), "
-            "while classification uses the usable historical panel; outlier-flagged rows remain retained."
-        )
 
     with pattern_columns[1]:
         feature_frame = classification["feature_importance"].get(selected_model)
@@ -2951,7 +2942,7 @@ def render_interpretation():
             feature_chart = (nonzero_features if len(nonzero_features) else feature_chart.sort_values("importance", ascending=False)).head(8).iloc[::-1]
             feature_labels = [display_feature_name(value) for value in feature_chart["feature"]]
             feature_colors = [
-                "#B45309" if str(kind) == "missingness_indicator" else "#5B3FA3"
+                "#A78BDB" if str(kind) == "missingness_indicator" else "#5B3FA3"
                 for kind in feature_chart["feature_kind"]
             ]
             feature_custom = [
@@ -2981,9 +2972,9 @@ def render_interpretation():
             fig.update_xaxes(title_text="Importance", showgrid=True, gridcolor="#ECE9F6", range=[0, max(max_importance * 1.28, 0.05)])
             fig.update_yaxes(title_text="", automargin=True)
             show_plot(fig)
-            st.caption("Violet = economic feature; amber = missingness indicator. Zero-importance features are omitted from this chart.")
+            st.caption("Violet = economic feature; lavender = missingness indicator. Zero-importance features are omitted.")
         else:
-            st.info("Feature importance is unavailable for the selected model.")
+            st.markdown('<div class="section-note">Feature importance is unavailable for the selected model.</div>', unsafe_allow_html=True)
 
     st.markdown("## Association-rule interpretation visuals")
     association_columns = st.columns([0.85, 1.35])
@@ -3025,9 +3016,8 @@ def render_interpretation():
             style_plot(fig, height=390, legend=True)
             fig.update_layout(legend=dict(orientation="h", y=-0.04, x=0.5, xanchor="center"))
             show_plot(fig)
-            st.caption("Outcome labels are the consequents retained after support, confidence, lift, and outcome filtering.")
         else:
-            st.info("No filtered association rules are available for the current execution.")
+            st.markdown('<div class="section-note">No filtered association rules are available for the current execution.</div>', unsafe_allow_html=True)
 
     with association_columns[1]:
         top_rules = association["top_rules"].sort_values("rank_overall").head(8).iloc[::-1].copy()
@@ -3079,9 +3069,8 @@ def render_interpretation():
             fig.update_xaxes(title_text="Lift", range=[0, max_lift * 1.20])
             fig.update_yaxes(title_text="", automargin=True)
             show_plot(fig)
-            st.caption("Bars show the highest-ranked filtered rules from the current Apriori run; color reflects the outcome category.")
         else:
-            st.info("No ranked association rules are available for the current execution.")
+            st.markdown('<div class="section-note">No ranked association rules are available for the current execution.</div>', unsafe_allow_html=True)
 
     st.markdown("## Generated findings")
     summary_card("Data quality and preprocessing findings", interpretation["data_quality_findings"])
@@ -3116,10 +3105,6 @@ def render_interpretation():
         top_display["confidence"] = (top_display["confidence"].astype(float) * 100).round(2)
         top_display["lift"] = top_display["lift"].astype(float).round(3)
         st.dataframe(top_display, width="stretch", hide_index=True)
-        st.caption(f"Top {len(top_display)} filtered rules from the current Apriori execution.")
-    st.caption(
-        "All findings above are generated from the current uploaded datasets and execution outputs; they are not hardcoded development-time results."
-    )
 
 
 # ============================================================
@@ -3142,6 +3127,4 @@ elif selected_page == "Interpretation & Evaluation":
     render_interpretation()
 
 st.divider()
-st.caption(
-    "Economic Analytics Dashboard | Upload-driven KDD workflow | Results remain empty until the three official datasets are validated and processing succeeds."
-)
+st.caption("Economic Analytics Dashboard · Upload-driven KDD workflow")

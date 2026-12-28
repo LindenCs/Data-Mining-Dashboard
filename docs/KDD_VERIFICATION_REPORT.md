@@ -99,7 +99,7 @@ The separate official WDI GDP growth file (`NY.GDP.MKTP.KD.ZG`) is intentionally
 
 ## 5. Automated tests — actual execution results
 
-Command `venv/Scripts/python.exe -m unittest discover -s tests -v` was executed after the final cleanup, Interpretation & Evaluation visualization enhancement, and UI palette update (latest run). Result: **Ran 6 tests in 29.593s — OK**.
+Command `venv/Scripts/python.exe -m unittest discover -s tests -v` was executed after the final cleanup, Interpretation & Evaluation visualization enhancement, and UI palette/layout refinement (latest run). Result: **Ran 6 tests in 60.188s — OK**.
 
 | Test | Outcome | Verified behavior |
 | --- | --- | --- |

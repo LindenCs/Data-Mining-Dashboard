@@ -101,7 +101,7 @@ Updated `requirements.txt` after auditing all Python imports across application,
 ### Automated test suite
 
 - Command: `venv/Scripts/python.exe -m unittest discover -s tests -v`
-- Result: **Ran 6 tests in 29.593s — OK** (latest run after palette/documentation update, saved to `docs/verification/test_run_output.txt`)
+- Result: **Ran 6 tests in 60.188s — OK** (latest run after UI palette and layout refinement, saved to `docs/verification/test_run_output.txt`)
 - Saved output: `docs/verification/test_run_output.txt`
 - Covered: clean dashboard state, partial-upload blocking, invalid-file rejection, renamed-file acceptance, full KDD processing, saved-model inference only, fresh Apriori generation, warehouse/mart integrity, dynamic interpretation, replacement invalidation, failed-execution stale-result prevention, reference artifact immutability.
 
